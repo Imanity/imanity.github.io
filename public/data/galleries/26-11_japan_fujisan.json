@@ -1,0 +1,468 @@
+{
+  "version": 1,
+  "id": "26-11_japan_fujisan",
+  "title": "26.11_japan_fujisan",
+  "photos": [
+    {
+      "id": "26-11_japan_fujisan-b0ff0a1cad4b",
+      "title": "紅葉と富士山",
+      "description": "紅葉と富士山@田貫湖畔",
+      "takenAt": "2026.11.23",
+      "tags": [
+        "japan",
+        "autumn",
+        "mountain"
+      ],
+      "location": {
+        "label": "静岡県 富士宮市 田貫湖",
+        "latitude": 35.3416341,
+        "longitude": 138.5622847,
+        "country": "japan"
+      },
+      "sourceHash": "b0ff0a1cad4b5fde77005c1e409d0108a3becd3829d4107d717314a1e2b55f99",
+      "aiReview": {
+        "score": 81,
+        "comments": {
+          "zh-CN": "上方、左侧和下方的枫叶围出一个不规则的窗口，富士山的雪顶正落在开口里，近处的叶片与远处的山体拉开了明显的空间层次。阳光透过部分叶片，点亮了橙红色，冷蓝的天空和山体则让秋色更鲜明。第一眼很抓人，但画面里最亮、最饱和的部分集中在前景，偏暗的富士山虽然轮廓清楚，视线却容易被下方密集的红叶拉走。最值得改进的是取景时少纳入一些底部的红叶，让山体多一点呼吸空间，也让视线更容易停在雪顶。",
+          "en": "Maple leaves along the top, left, and bottom form an irregular opening around Mount Fuji’s snowy summit. The separation between the nearby leaves and the distant mountain gives the scene real depth. Sunlight filters through some of the leaves, lighting up their reds and oranges against the cool blues of the sky and mountain. The image makes a strong first impression, but the brightest, most saturated areas are in the foreground. Fuji’s silhouette is clear, yet the dense red leaves below keep pulling the eye away. The most effective improvement would be to frame out some of that lower foliage, giving the mountain more breathing room and letting the eye linger on the summit.",
+          "ja": "上と左、下を囲むカエデの葉が不規則な窓をつくり、その隙間に富士山の雪を頂いた山頂が収まっています。手前の葉と遠くの山の距離が感じられ、画面に奥行きがあります。日差しが一部の葉を透かして赤や橙を明るく照らし、空と山の冷たい青が紅葉の色を引き立てています。第一印象は鮮やかですが、最も明るく色の強い部分が手前に集まっています。富士山の輪郭ははっきりしていても、画面下の密集した赤い葉に視線が引き戻されます。最も効果的な改善は、構図を調整して下の紅葉を少し減らすことです。山の周りに余白が生まれ、雪の山頂に視線が留まりやすくなります。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "967eaaffb75a13039794380c5ecdb97333f55dcfb737c9b4301e615f93e9ed0a",
+        "evaluatedAt": "2026-11-25T08:27:50.986Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-11_japan_fujisan/00001.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "紅葉と富士山"
+      }
+    },
+    {
+      "id": "26-11_japan_fujisan-ac899a130834",
+      "title": "紅葉と富士山",
+      "description": "紅葉と富士山@河口湖",
+      "takenAt": "2026.11.21",
+      "tags": [
+        "japan",
+        "mountain",
+        "autumn"
+      ],
+      "location": {
+        "label": "山梨县 富士河口湖町 産屋ヶ崎",
+        "latitude": 35.5129284,
+        "longitude": 138.7661862,
+        "country": "japan"
+      },
+      "sourceHash": "ac899a1308346103692fa1f6fcd35b9da1b91c0a608d6a03555490ef7f0387cd",
+      "aiReview": {
+        "score": 83,
+        "comments": {
+          "zh-CN": "红枫围出一个不规则的窗口，清楚地把视线引向富士山。阳光照亮了雪峰的一侧，另一侧的蓝色阴影勾勒出山脊，让接近画面中央的主峰很有立体感。暖红、橙黄的枫叶与冷蓝的天空和湖水形成鲜明对比，秋意浓，第一眼也很抓人。最值得改进的是下方前景的分量。大团深红叶片遮住了不少湖面，也和雪峰争夺注意力。如果取景时能让下方的枝叶少占一点画面，多露出一段连贯的湖面，从近处枫叶到远处山峰的层次会更清楚。",
+          "en": "The maples form an irregular window that draws the eye to Mount Fuji. Sunlight catches one side of the snowy summit, while blue shadow on the other defines the ridge and gives the nearly centered peak a strong sense of volume. Warm reds and yellow-oranges stand out against the cool blue sky and lake, making the autumn scene immediately striking. The main improvement would be to reduce the visual weight of the lower foreground. The dense mass of dark red leaves obscures much of the lake and competes with the summit for attention. Framing with fewer leaves along the bottom and a more continuous strip of water would make the depth from the nearby maples to the distant peak clearer.",
+          "ja": "紅葉が不規則な窓のように富士山を囲み、自然と山頂に目が向きます。雪をまとった山頂の片側に日が当たり、反対側の青い影が稜線を際立たせることで、画面のほぼ中央にある山頂に立体感が生まれています。紅葉の暖かな赤や黄橙色と、空や湖の冷たい青の対比が鮮やかで、秋らしさがひと目で伝わります。最も改善したいのは、画面下部の前景の重さです。濃い赤の葉が密集して湖面を大きく隠し、山頂からも視線を奪っています。構図を調整して下部の葉を少し減らし、湖面が帯状につながって見えるようにすると、手前の紅葉から遠くの山頂までの奥行きがより明確になります。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "28abe3284d3ede4fb9cc2ae3acf0a7e53a61c3f4f3972fc0ca2b5cbfae91a327",
+        "evaluatedAt": "2026-11-25T08:28:10.826Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-11_japan_fujisan/00002.jpg",
+        "width": 1920,
+        "height": 1536,
+        "alt": "紅葉と富士山"
+      }
+    },
+    {
+      "id": "26-11_japan_fujisan-8df783fd4cc3",
+      "title": "天空の鳥居",
+      "description": "富士山遙拝所",
+      "takenAt": "26.11.21",
+      "tags": [
+        "japan",
+        "mountain",
+        "autumn",
+        "shrine"
+      ],
+      "location": {
+        "label": "山梨县 富士河口湖町 富士山遙拝所",
+        "latitude": 35.5350725,
+        "longitude": 138.777988,
+        "country": "japan"
+      },
+      "sourceHash": "8df783fd4cc31cbdf7eaf00404768cead99a1afab10aef1eb0196e744f5817e2",
+      "aiReview": {
+        "score": 82,
+        "comments": {
+          "zh-CN": "右上方的富士山峰与左下方的朱红鸟居形成对角呼应，层叠的山脊和谷地村落拉开了纵深，也衬出富士山的体量。侧光勾勒出雪面的沟壑，掠过山脊的薄云带来动感。冷蓝的山体与暖褐的秋林形成鲜明对比，让这处熟悉的景观带有鲜明的季节感。最值得改进的是鸟居的明暗分离：背光下的朱红偏暗，容易融进杂枝。略微局部提亮鸟居，就能让这个前景支点更清晰，使视线在它与雪峰之间更自然地往返。",
+          "en": "Mount Fuji’s summit in the upper right and the vermilion torii in the lower left balance each other diagonally. The layered ridges and valley settlement give the scene depth and convey the mountain’s scale. Side light picks out the gullies in the snow, and wisps of cloud along the ridge add movement. Cool blues against the warm browns of the autumn woods give this familiar view a distinct sense of season. The biggest improvement would be to separate the torii tonally from its surroundings. Its shaded red blends into the tangle of branches. A slight local lift would make it a clearer foreground anchor and let the eye travel more naturally between the gate and the snowy summit.",
+          "ja": "右上の富士山頂と左下の朱色の鳥居が対角線上で釣り合い、幾重にも重なる尾根と谷あいの集落が奥行きを生み、富士山の大きさを伝えています。斜めからの光が雪面の溝を浮かび上がらせ、稜線をかすめる薄雲が動きを添えています。山肌の冷たい青と秋の林の暖かな茶色が対照をなし、見慣れた富士山にも季節の表情が感じられます。最も改善効果が大きいのは、鳥居を明暗で背景から引き立たせることです。陰になった朱色が入り組んだ枝に溶け込み気味なので、鳥居だけをわずかに明るくすると、前景の支点がはっきりし、山頂との間を視線がより自然に行き来します。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "5ecc552c759fa157c94d4f7a8b23781996e324e4039df5b28552504e3f70189a",
+        "evaluatedAt": "2026-11-25T08:28:29.616Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-11_japan_fujisan/00003.jpg",
+        "width": 1920,
+        "height": 1920,
+        "alt": "天空の鳥居"
+      }
+    },
+    {
+      "id": "26-11_japan_fujisan-99401db2b2ce",
+      "title": "天空の鳥居",
+      "description": "富士山遙拝所",
+      "takenAt": "26.11.21",
+      "tags": [
+        "japan",
+        "mountain",
+        "autumn",
+        "shrine"
+      ],
+      "location": {
+        "label": "山梨县 富士河口湖町 富士山遙拝所",
+        "latitude": 35.5350725,
+        "longitude": 138.777988,
+        "country": "japan"
+      },
+      "sourceHash": "99401db2b2ced216480c16db756818ed4176a7450d3510b078660f023b7544b8",
+      "aiReview": {
+        "score": 82,
+        "comments": {
+          "zh-CN": "左下的朱红鸟居与右上的富士山雪峰形成对角呼应，层叠的林坡拉开了前景与远山的距离，云带则把视线引向山顶。侧光勾勒出雪面的纹理，朱红与冷蓝的对比醒目，让鸟居和山峰都容易辨认，也赋予画面鲜明的场所感。最值得改进的是前景的明暗：鸟居正面偏暗，与背后的林坡有些融在一起。局部略提亮鸟居，就能让它更好地平衡明亮的雪峰，同时保留光线的层次。",
+          "en": "The vermilion torii at lower left balances Mount Fuji’s snowy summit at upper right. The layered wooded slopes give the scene depth, and the band of clouds leads the eye toward the peak. Side light brings out texture in the snow, while the contrast between vermilion and cool blue makes both subjects easy to read and gives the image a strong sense of place. The most worthwhile improvement is in the foreground tones. The shaded face of the torii blends slightly into the wooded slope behind it. A subtle local lift would help the gate balance the bright summit while preserving the tonal depth.",
+          "ja": "左下の朱色の鳥居と右上の富士山の雪峰が対角線上で釣り合い、幾重にも重なる樹林の斜面が奥行きを生んでいます。帯状の雲も自然に山頂へと視線を導きます。斜めからの光が雪面の起伏を描き出し、朱色と冷たい青の対比が二つの主役を際立たせ、この場所ならではの印象を残します。最も改善したいのは前景の明るさです。影になった鳥居の正面が背後の斜面にやや溶け込んでいます。鳥居だけをわずかに明るくすれば、明暗の階調を保ちながら、明るい雪峰との釣り合いがさらに良くなります。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "5df3957655c94ef96360f4b3823867631fee24a33c61946d87cfeb0b583e0261",
+        "evaluatedAt": "2026-11-25T08:28:45.630Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-11_japan_fujisan/00004.jpg",
+        "width": 1920,
+        "height": 1536,
+        "alt": "天空の鳥居"
+      }
+    },
+    {
+      "id": "26-11_japan_fujisan-2505ecf3627d",
+      "title": "秋の青木ヶ原樹海",
+      "description": "紅葉台からの青木ヶ原樹海",
+      "takenAt": "26.11.21",
+      "tags": [
+        "japan",
+        "panorama",
+        "mountain",
+        "autumn"
+      ],
+      "location": {
+        "label": "山梨县 鸣泽村 紅葉台",
+        "latitude": 35.4840515,
+        "longitude": 138.6792612,
+        "country": "japan"
+      },
+      "sourceHash": "2505ecf3627d8d65f786f685d727f3310d95a582b90773c21d5098eb2d872351",
+      "aiReview": {
+        "score": 79,
+        "comments": {
+          "zh-CN": "富士山的雪顶稳稳落在画面中央偏上的位置，右侧舒展的云带让对称的山形多了一点动势。近处的红褐色秋叶、中景的林海和远处的雪峰层次清楚，暖色秋叶与冷蓝的天空相互衬托。侧光勾出了雪顶的沟壑，但前景大面积的树冠陷在阴影里，细碎的枝叶让画面下部显得沉重，削弱了雪峰的视觉冲击力。最值得尝试的是从底部略裁一截，保留一带秋色，让视线更快落到雪顶。",
+          "en": "Fuji’s snowy summit anchors the upper center of the frame, and the sweep of clouds to the right gives the symmetrical mountain some movement. The rust-colored leaves, the forest beyond, and the distant snow peak create clear layers, with the warm foliage set against the cool blue sky. Side light picks out the gullies in the snow, but much of the foreground canopy sits in shadow, and the tangle of branches weighs down the bottom of the frame and takes some impact away from the summit. The most worthwhile change would be a slight crop from the bottom, keeping a band of fall color so the eye reaches the summit sooner.",
+          "ja": "富士山の雪をまとった山頂が画面中央のやや上に据わり、右へ伸びる雲が左右対称の山容に動きを添えています。手前の赤茶色の紅葉、中景の樹海、遠くの雪峰が明確な層をなし、紅葉の暖色が空の冷たい青に映えます。横からの光が雪面の溝を浮かび上がらせる一方、手前の樹冠の多くは影に沈み、入り組んだ枝葉が画面下部を重くして、山頂の印象を弱めています。いちばん試したいのは、紅葉の帯を残しながら下端を少し切り詰め、視線がよりすっと山頂に向かうようにすることです。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "72bba18d06f1553d4ae4612fee7d7bfe4e2a2885f6a3034954b3fe445870c1c0",
+        "evaluatedAt": "2026-11-25T08:29:03.417Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-11_japan_fujisan/00005.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": "秋の青木ヶ原樹海"
+      }
+    },
+    {
+      "id": "26-11_japan_fujisan-0103fe93d8f9",
+      "title": "紅葉と富士山",
+      "description": "紅葉と富士山@河口湖",
+      "takenAt": "26.11.22",
+      "tags": [
+        "japan",
+        "autumn",
+        "mountain",
+        "lake"
+      ],
+      "location": {
+        "label": "山梨县 富士河口湖町 もみじトンネル",
+        "latitude": 35.5147972,
+        "longitude": 138.7380981,
+        "country": "japan"
+      },
+      "sourceHash": "0103fe93d8f9815dbdda38838dadf950fd580647e21a2e20a5cd74c4eee426bd",
+      "aiReview": {
+        "score": 84,
+        "comments": {
+          "zh-CN": "近乎居中的富士山被两侧的枫枝框住，湖面和对岸林带在下方形成稳定的横向层次。侧光刻画出积雪的纹理与山脊的起伏，红橙色的枫叶与冷蓝的天空和湖水相衬，让秋意鲜明，也保留了雪峰的沉静感。最值得改进的是上缘树冠的分量。尤其是右上方，大片暗叶略显压迫，也分散了对山顶的注意力。可以试着从上方略裁一点，保留两侧红叶的框景，让视线更快落到雪峰上。",
+          "en": "Maple branches frame the nearly centered Mount Fuji, while the lake and wooded far shore form steady horizontal layers below. Side light reveals texture in the snow and defines the ridges. The red and orange leaves against the cool blue sky and water make the autumn color vivid while preserving the quiet presence of the snowy peak. The strongest improvement would be to reduce the visual weight of the canopy along the top edge. The broad mass of dark leaves, particularly at upper right, feels heavy and competes with the summit. A slight crop from the top could bring the eye to the peak sooner while keeping the red leaves on both sides as a frame.",
+          "ja": "ほぼ中央に据えた富士山を左右のカエデの枝が縁取り、湖面と対岸の林が画面下部に安定した水平の層をつくっています。斜めから差す光が雪の質感と稜線の起伏を浮かび上がらせ、赤や橙の葉が空と湖の冷たい青に映えます。秋の鮮やかさと雪を頂く山の静けさが同居しています。最も改善の余地があるのは、画面上端を覆う枝葉の重さです。特に右上の暗い葉のかたまりにはやや圧迫感があり、山頂から視線をそらします。上を少しだけ切り詰めると、左右の紅葉の縁取りを残しながら、雪の山頂へ視線が向かいやすくなります。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "47cae496533a3752eef9b7a6243ad7e669a20028838cd5a56b9980e551239930",
+        "evaluatedAt": "2026-11-25T08:29:20.993Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-11_japan_fujisan/00006.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "紅葉と富士山"
+      }
+    },
+    {
+      "id": "26-11_japan_fujisan-11139ff853ee",
+      "title": "朝霧高原",
+      "description": "朝霧高原からの富士山",
+      "takenAt": "26.11.22",
+      "tags": [
+        "japan",
+        "mountain",
+        "autumn"
+      ],
+      "location": {
+        "label": "静冈县 富士宫市 朝霧高原",
+        "latitude": 35.4313023,
+        "longitude": 138.5960484,
+        "country": "japan"
+      },
+      "sourceHash": "11139ff853ee5d82553518deb14ea783d6ad6b5e3eb0396023083119f9a015ec",
+      "aiReview": {
+        "score": 81,
+        "comments": {
+          "zh-CN": "居中的富士山稳住了画面，前景的金色芒草与深蓝的山坡拉开了层次，也让雪峰显得更冷、更亮。清晰的日光保留了雪脊和草穗的纹理，掠过山顶的云给静态的山体添了一点动感。画面开阔，冷暖对比鲜明，但上方大片几乎无云的蓝天削弱了雪峰的视觉分量。最值得尝试的是略裁掉顶部的天空，保留横向的云带和前景的草浪，让视线更快落到雪峰上。",
+          "en": "Mount Fuji anchors the center of the frame. The golden grasses stand apart from the deep blue slopes, adding depth and making the snowy summit feel colder and brighter. Clear daylight brings out detail in the snow ridges and seed heads, while the cloud drifting across the summit adds a hint of movement. The scene feels expansive and the warm–cool contrast is vivid, but the broad stretch of almost cloudless sky above weakens the peak’s visual presence. The most worthwhile change would be to crop a little from the top, keeping the horizontal band of clouds and the sweep of grass so the eye reaches the summit sooner.",
+          "ja": "画面中央の富士山が構図を安定させています。手前の金色のススキと濃い青の山肌が奥行きを生み、雪をまとった山頂の冷たさと明るさを際立たせています。澄んだ日差しが雪の稜線やススキの穂の質感を描き出し、山頂を横切る雲が静かな山の姿にわずかな動きを添えています。広がりがあり、暖色と寒色の対比も鮮やかですが、上部に広がるほぼ雲のない青空が、雪峰の存在感をやや弱めています。最も効果的なのは、横に伸びる雲と手前のススキの広がりを残しながら、上端を少しトリミングして、視線が自然に雪峰へ向かうようにすることです。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "ed8788fc65085f6b8d96ae8376884d6fce09bcbd14aa536f945eb5cd79e972cc",
+        "evaluatedAt": "2026-11-25T08:29:37.750Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-11_japan_fujisan/00007.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": "朝霧高原"
+      }
+    },
+    {
+      "id": "26-11_japan_fujisan-1ae8d67ca40f",
+      "title": "管中豹を窺う",
+      "description": "溶岩樹型 @ 道の駅 朝霧高原",
+      "takenAt": "26.11.22",
+      "tags": [
+        "japan",
+        "mountain",
+        "autumn"
+      ],
+      "location": {
+        "label": "静冈县 富士宫市 道の駅 朝霧高原",
+        "latitude": 35.4119452,
+        "longitude": 138.5907805,
+        "country": "japan"
+      },
+      "sourceHash": "1ae8d67ca40f5a87277208b735f2d7a78258fc8f5ad8f8255d127112ce363baa",
+      "aiReview": {
+        "score": 83,
+        "comments": {
+          "zh-CN": "不规则的岩洞口把视线引向雪峰，让熟悉的富士山多了一种从暗处向外窥望的临场感。阳光照亮雪坡，山体的沟壑依然清晰，洞壁的暗部也保留了粗粝的质感。蓝天与暖金色的秋叶形成鲜明对比，底部泛着蓝光的硬币则是一个耐看的细节。最值得改进的是洞口下半部虚化的灌木，它占据的面积偏大，遮住了部分雪坡，也削弱了山体的轮廓。如果拍摄时能稍微抬高机位，同时保留洞口的框景，富士山的形态会更鲜明，画面的冲击力也会更强。",
+          "en": "The irregular rock opening leads the eye to the snowy summit and makes a familiar view of Mount Fuji feel like a discovery from the shadows. Sunlight brings out the gullies in the snow, while the dark rock still holds its rough texture. Golden autumn foliage contrasts vividly with the blue sky, and the coins catching blue light at the bottom reward a closer look. The biggest improvement would be to reduce the space taken up by the blurred shrubs in the lower half of the opening. They hide part of the snowy slope and weaken the mountain’s outline. A slightly higher camera position, if it still preserved the rock frame, could give Fuji a clearer shape and the image more impact.",
+          "ja": "不規則な岩の穴が雪を頂いた山頂へと視線を導き、見慣れた富士山にも、暗がりからのぞいて初めて見つけたような臨場感があります。日差しを受けた雪面には山肌の谷筋がはっきりと見え、暗い岩壁にもざらついた質感が残っています。青空と黄金色の紅葉の対比が鮮やかで、画面下で青く光る硬貨も、じっくり見ると目を引く細部です。最も改善したいのは、穴の下半分を大きく占めるぼけた茂みです。雪の斜面を一部隠し、山の輪郭を弱めています。岩の縁取りを保てる範囲でカメラの位置を少し上げられれば、富士山の姿がより明瞭になり、画面の迫力も増すでしょう。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "15d1c7fb7e657c55586407ec4fde3aaca4c582fb2c16c1ac9576ffddf289f4ad",
+        "evaluatedAt": "2026-11-25T08:29:55.697Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-11_japan_fujisan/00008.jpg",
+        "width": 1920,
+        "height": 1281,
+        "alt": "管中豹を窺う"
+      }
+    },
+    {
+      "id": "26-11_japan_fujisan-8ce66a235825",
+      "title": "田貫湖",
+      "description": "田貫湖からの富士山",
+      "takenAt": "26.11.23",
+      "tags": [
+        "japan",
+        "dawn-glow",
+        "mountain"
+      ],
+      "location": {
+        "label": "静冈县 富士宫市 田貫湖",
+        "latitude": 35.3445814,
+        "longitude": 138.5586476,
+        "country": "japan"
+      },
+      "sourceHash": "8ce66a235825a0c0c2ba7fec72401878fea286247fb22fc8dfc0f328fc5a303f",
+      "aiReview": {
+        "score": 82,
+        "comments": {
+          "zh-CN": "偏左的富士山与右侧的低太阳形成平衡，山坡的斜线把视线引向暖光。冷蓝的湖面衬出金色倒影，几只游鸭和身后的水纹为安静的山景带来细微的动感，也给画面添了几分生气。最值得改善的是太阳下方过亮的倒影，它容易先于雪顶抓住视线。适度压低倒影周围的高光，保留中心的亮度，能让富士山更稳地成为画面的主角。",
+          "en": "Mount Fuji on the left balances the low sun on the right, and the descending slope leads the eye into the warm light. The cool blue lake sets off the golden reflection, while the ducks and their wakes bring quiet movement and life to the scene. The main improvement would be to soften the bright reflection beneath the sun, which tends to catch the eye before the snowy summit does. Toning down the highlights around the reflection while keeping its core bright would give Fuji a clearer lead.",
+          "ja": "左寄りの富士山と右の低い太陽が釣り合い、山の稜線が視線を暖かな光へと導いています。青みのある湖面に金色の反射が映え、カモとその航跡が静かな風景にささやかな動きと生命感を添えています。いちばん改善したいのは、雪をかぶった山頂より先に目を引きやすい、太陽直下の強い反射です。反射の芯の明るさを残しつつ周囲のハイライトを少し抑えると、富士山の主役としての存在感がよりはっきりします。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "320f9393fafe847d0cc1c736f0926e85c4a7af4416776b42d8b99757fa28a3a4",
+        "evaluatedAt": "2026-11-25T08:30:11.167Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-11_japan_fujisan/00009.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": "田貫湖"
+      }
+    },
+    {
+      "id": "26-11_japan_fujisan-439a824e196a",
+      "title": "白糸ノ滝",
+      "description": "白糸ノ滝",
+      "takenAt": "26.11.23",
+      "tags": [
+        "japan",
+        "waterfall",
+        "autumn"
+      ],
+      "location": {
+        "label": "静冈县 富士宫市 白糸ノ滝",
+        "latitude": 35.3125338,
+        "longitude": 138.5875297,
+        "country": "japan"
+      },
+      "sourceHash": "439a824e196ad6ff4611a889aba700885de26c8ad183613ebd3f9cbfd52e5375",
+      "aiReview": {
+        "score": 81,
+        "comments": {
+          "zh-CN": "前景溪流把视线引向横贯画面的瀑布，层次清楚。丝绸般的水流与粗粝的岩壁形成对比，秋叶的暖色点缀着大片绿意。水雾中的淡彩虹为开阔的场景增添了一个耐看的细节。最值得改善的是瀑布两侧的明暗平衡。左侧主瀑亮得几乎看不出纹理，右侧几股细流又隐入阴影，削弱了整道水帘的气势。适度压低左侧高光、局部提亮右侧细瀑，能让主体更完整，也能保留林间光影的层次。",
+          "en": "The foreground stream leads the eye toward the falls spanning the frame, giving the scene a clear sense of depth. Silky water contrasts with the rough rock face, while warm autumn foliage punctuates the greens. A faint rainbow in the spray rewards a closer look. The main improvement would be to balance the light across the falls. The main cascade on the left is bright enough to lose most of its texture, while several thinner streams on the right recede into shadow, diminishing the impact of the full curtain of water. Gently lowering the highlights on the left and selectively lifting the thinner falls on the right would make the subject read more clearly while preserving the play of light and shade in the woods.",
+          "ja": "手前の流れが画面を横切る滝へと視線を導き、奥行きを感じさせます。絹のようになめらかな水と荒々しい岩肌が対照的で、紅葉の暖色が緑の中でアクセントになっています。水しぶきに浮かぶ淡い虹も、じっくり眺めたくなる細部です。最も改善したいのは、滝の左右の明暗バランスです。左の主瀑は明るく、水の質感がほとんど見えません。一方、右側の細い流れは何本かが影に溶け込み、水のカーテン全体の迫力が弱まっています。左のハイライトを少し抑え、右の細い流れだけをわずかに明るくすると、森の光と影の表情を残しながら、滝全体の存在感を引き出せます。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "a8a8e5c142e62137ff868a05882ed588205ed1085ef391e3a61e33c0fcceb901",
+        "evaluatedAt": "2026-11-25T08:30:29.900Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-11_japan_fujisan/00010.jpg",
+        "width": 1920,
+        "height": 1200,
+        "alt": "白糸ノ滝"
+      }
+    },
+    {
+      "id": "26-11_japan_fujisan-558f452a4477",
+      "title": "白糸ノ滝",
+      "description": "白糸ノ滝",
+      "takenAt": "26.11.23",
+      "tags": [
+        "japan",
+        "mountain",
+        "autumn",
+        "waterfall"
+      ],
+      "location": {
+        "label": "静冈县 富士宫市 白糸ノ滝",
+        "latitude": 35.3122668,
+        "longitude": 138.5872829,
+        "country": "japan"
+      },
+      "sourceHash": "558f452a44771bb13756ec6556ab931abb25f9900ec7c3cefaf2d3df9a4196e0",
+      "aiReview": {
+        "score": 82,
+        "comments": {
+          "zh-CN": "右上方的雪顶与左下方的瀑布形成对角呼应，层叠的秋林把两个主体连在一起，拉开了画面的纵深。冷蓝的天空和暖橙、暗红的树叶对比鲜明，潭边若隐若现的彩虹也耐看。直射阳光让雪峰格外醒目，却让大半瀑布落在阴影里，加上右下角大片暗色枝叶，画面的视觉重心偏向山峰。最值得改进的是局部提亮瀑布和紧邻的岩壁，让水流的层次更清楚，也让瀑布更有分量。",
+          "en": "The snowy summit at upper right and the falls at lower left form a diagonal, with layers of autumn woodland linking them and giving the scene depth. The cool blue sky contrasts with the warm oranges and muted reds of the leaves, and the faint rainbow by the pool rewards a longer look. Direct sun makes the summit stand out while leaving much of the falls in shade. The dark foliage at lower right further shifts the visual weight toward the mountain. The most worthwhile improvement would be to lift the shadows selectively on the falls and adjacent rock face so the separate streams read more clearly and carry more weight in the frame.",
+          "ja": "右上の雪を頂いた山と左下の滝が対角線上で呼応し、その間に重なる秋の森が二つの主役をつないで奥行きを生んでいます。冷たい青空と、橙やくすんだ赤に色づいた葉の対比が鮮やかで、滝つぼにうっすらかかる虹も見入ってしまう細部です。直射日光で山頂が際立つ一方、滝の大半は日陰に沈み、右下を占める暗い枝葉もあって、視線が山に偏ります。最も効果的な改善は、滝とそのすぐ脇の岩肌の shadows を部分的に持ち上げ、水筋を見分けやすくして、滝の存在感を高めることです。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "93c7392aefe0678d2b3bfe5f89dc7ab9bafd4caab07f62e4b435d0102a037aa6",
+        "evaluatedAt": "2026-11-25T08:30:47.915Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-11_japan_fujisan/00011.jpg",
+        "width": 1920,
+        "height": 1920,
+        "alt": "白糸ノ滝"
+      }
+    },
+    {
+      "id": "26-11_japan_fujisan-4cc6c7cd5cb1",
+      "title": "富士山麓の新幹線",
+      "description": "東海道新幹線",
+      "takenAt": "26.11.23",
+      "tags": [
+        "japan",
+        "mountain",
+        "ocean"
+      ],
+      "location": {
+        "label": "静冈县 富士市 東海道新幹線 富士川橋梁",
+        "latitude": 35.13544,
+        "longitude": 138.6290288,
+        "country": "japan"
+      },
+      "sourceHash": "4cc6c7cd5cb19e1f8fa7c72c88184e77811b894fb0d468e9bc03643bdfe93d34",
+      "aiReview": {
+        "score": 82,
+        "comments": {
+          "zh-CN": "宽幅构图把河面、铁桥和富士山铺成清楚的层次。偏左的雪峰与从右侧驶入的新干线形成呼应，给静止的山景带来动感。晴朗的日光保留了雪面的纹理，蓝天和深蓝的河水让画面色调统一，白色的雪顶与车身成为两处亮点。最值得改进的是列车入画的时机。钢桁架切碎了车身的轮廓，车头也不够醒目。若能抓住车头落在两根斜撑之间的瞬间，观者会更快读出列车的方向，也更容易感受到它与富士山之间一动一静的对比。",
+          "en": "The wide frame gives the river, steel bridge, and Mount Fuji distinct layers. The snow-covered summit on the left balances the Shinkansen entering from the right, bringing movement to the still landscape. Clear daylight preserves texture in the snow, while the blue sky and deeper blue river tie the palette together and let the white summit and train stand out. The biggest improvement would come from timing. The steel truss breaks up the train’s silhouette, and the nose is easy to miss. Catching it between two diagonal braces would make the direction of travel easier to read and sharpen the contrast between the moving train and the still mountain.",
+          "ja": "横長の構図の中で、川、鉄橋、富士山が明快な層をなしています。左寄りの雪をかぶった山頂と、右から入ってくる新幹線が釣り合い、静かな風景に動きを加えています。晴天の光で雪面の細かな起伏が見え、青空と深い青の川が色調をまとめる中、山頂と車体の白が際立ちます。最も改善の余地があるのは、シャッターを切るタイミングです。鉄橋のトラスが車体の輪郭を分断し、先頭車両がやや目に留まりにくくなっています。先頭部が斜材と斜材の間に収まる瞬間を捉えれば、進行方向がひと目で伝わり、走る列車と静かな富士山の対比もより鮮明になります。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "7be2e9909176038bd581e9b5656815e85d48b83eff443892e6049ac9a303a454",
+        "evaluatedAt": "2026-11-25T08:31:05.545Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-11_japan_fujisan/00012.jpg",
+        "width": 1920,
+        "height": 960,
+        "alt": "富士山麓の新幹線"
+      }
+    }
+  ]
+}
