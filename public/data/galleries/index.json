@@ -136,6 +136,11 @@
       "id": "26-11_japan_fujisan",
       "title": "26.11_japan_fujisan",
       "config": "/data/galleries/26-11_japan_fujisan.json"
+    },
+    {
+      "id": "26-11_japan_tokyo",
+      "title": "26.11_japan_tokyo",
+      "config": "/data/galleries/26-11_japan_tokyo.json"
     }
   ]
 }

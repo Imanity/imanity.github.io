@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "id": "26-11_japan_tokyo",
+  "title": "26.11_japan_tokyo",
+  "photos": [
+    {
+      "id": "26-11_japan_tokyo-39bad841884a",
+      "title": "朝焼けの中のスカイツリー",
+      "description": "家からのスカイツリー",
+      "takenAt": "26.11.14",
+      "tags": [
+        "japan",
+        "dawn-glow"
+      ],
+      "location": {
+        "label": "東京都 文京区 千駄木",
+        "latitude": 35.7321064,
+        "longitude": 139.759317,
+        "country": "japan"
+      },
+      "sourceHash": "39bad841884a4bc80c1033e7456f8c8e03722d0021ab8d656379e6a2aed2f413",
+      "aiReview": {
+        "score": 83,
+        "comments": {
+          "zh-CN": "居中的晴空塔为竖幅构图稳稳立住了中轴，左侧透过云层的日光打破了对称。浅金到琥珀色的过渡自然，层层云纹也让大片天空有了节奏。逆光勾出的塔尖和观景台轮廓清楚，塔身下段却渐渐融入暗色天际线，削弱了主体的辨识度。最值得改进的是略微提亮塔身下段，让它从背景中分离出来，同时保留剪影的力度。",
+          "en": "The centered Skytree gives the vertical frame a strong axis, and sunlight filtering through the clouds to the left breaks the symmetry. The shift from pale gold to amber feels natural, and the layers of cloud give the broad sky a rhythm. Backlighting crisply defines the spire and observation decks, but the lower shaft fades into the dark skyline and loses definition. The most effective improvement would be to lift the shadows slightly on the lower shaft so it separates from the background while keeping the silhouette bold.",
+          "ja": "中央の東京スカイツリーが縦構図にしっかりとした軸をつくり、左側で雲を透かす日差しが左右対称を崩しています。淡い金色から琥珀色への移ろいは自然で、幾層にも重なる雲が広い空にリズムを与えています。逆光で尖塔と展望台の輪郭がくっきり浮かぶ一方、塔の下部は暗い街並みに溶け込み、輪郭が見えにくくなっています。最も効果的な改善は、塔の下部のシャドウをわずかに持ち上げ、シルエットの力強さを保ちながら背景との境目を見せることです。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "b0dcc8749a9416146cccab30a23cb868dedd8e1f392fbb1469c2e05cd8148a13",
+        "evaluatedAt": "2026-11-26T17:26:25.266Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-11_japan_tokyo/00001.jpg",
+        "width": 1440,
+        "height": 1920,
+        "alt": "朝焼けの中のスカイツリー"
+      }
+    },
+    {
+      "id": "26-11_japan_tokyo-917535f7fb90",
+      "title": "スカイツリーの懸日",
+      "description": "家からのスカイツリー",
+      "takenAt": "26.11.14",
+      "tags": [
+        "japan",
+        "dawn-glow"
+      ],
+      "location": {
+        "label": "東京都 文京区 千駄木",
+        "latitude": 35.7321064,
+        "longitude": 139.759317,
+        "country": "japan"
+      },
+      "sourceHash": "917535f7fb90385feded3211dbaacc677c1a8022ba7f406c9da7c48d333db8a0",
+      "aiReview": {
+        "score": 82,
+        "comments": {
+          "zh-CN": "竖幅构图让东京晴空塔从低处的屋顶间拔起，塔尖几乎正对太阳，给居中的主体一个明确的视觉重心。层层云纹打破了中轴的对称，琥珀色的逆光和远近深浅不同的楼影也给画面带来纵深。最值得改进的是太阳周围的高光：白亮的区域偏大，吞掉了部分云纹，也让塔尖的轮廓变得模糊。如果重拍，可以试着稍微降低曝光，保住光晕边缘的层次，让塔尖更清楚地从亮处显现。",
+          "en": "The vertical frame lets Tokyo Skytree rise from the low rooftops, with the sun almost directly above its tip giving the centered subject a clear focal point. Layered clouds break the symmetry, while the amber backlight and receding building silhouettes give the scene depth. The biggest improvement would be in the highlights around the sun. The white patch is broad enough to swallow some cloud texture and soften the outline of the spire. On a reshoot, try a slightly lower exposure to retain gradation at the edge of the glow and give the tip more definition.",
+          "ja": "縦構図の中で、東京スカイツリーが低い屋並みからすっと伸びています。塔の先端のほぼ真上に太陽があり、中央に置いた主役へ自然に視線が向かいます。幾重にも重なる雲が左右の対称性を崩し、琥珀色の逆光と建物のシルエットの濃淡が奥行きを生んでいます。いちばん改善したいのは、太陽の周りのハイライトです。白く飛んだ範囲が広く、雲の模様が一部消え、塔の先端の輪郭も曖昧になっています。撮り直すなら、露出を少し下げて、光のにじみの縁に階調を残し、塔の先端をもう少しくっきり見せたいところです。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "18981e4d7058189e7b3dec70d8a3e18c12eda15b5e71cd06e19e614cd31bf1f3",
+        "evaluatedAt": "2026-11-26T17:26:40.675Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-11_japan_tokyo/00002.jpg",
+        "width": 1440,
+        "height": 1920,
+        "alt": "スカイツリーの懸日"
+      }
+    }
+  ]
+}
