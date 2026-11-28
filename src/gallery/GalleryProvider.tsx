@@ -9,6 +9,7 @@ import {
 } from 'react'
 import type { Photo } from '@imanity/tabi-gallery'
 import { parsePhotoAiReview } from '@imanity/tabi-gallery'
+import { useI18n } from '../i18n/I18nProvider'
 
 type GalleryManifestEntry = {
   id: string
@@ -46,6 +47,19 @@ type GalleryContextValue = {
   loading: boolean
   photos: Photo[]
   reload: () => void
+  /** Maps a tag or country in any language (or its ID) to the current language. */
+  localizeTag: (tag: string) => string
+}
+
+type RawGallery = {
+  entry: GalleryManifestEntry
+  value: unknown
+}
+
+/** Fetched once; photos are re-derived from it when the language changes. */
+type RawGalleryData = {
+  taxonomy: GalleryTaxonomy
+  galleries: RawGallery[]
 }
 
 const GalleryContext = createContext<GalleryContextValue | null>(null)
@@ -150,8 +164,7 @@ function parseTaxonomy(value: unknown): GalleryTaxonomy {
   }
 }
 
-function getPreferredLocale(taxonomy: GalleryTaxonomy) {
-  const requested = document.documentElement.lang || navigator.language
+function getPreferredLocale(taxonomy: GalleryTaxonomy, requested: string) {
   const exact = taxonomy.locales.find(
     (locale) => locale.toLocaleLowerCase() === requested.toLocaleLowerCase(),
   )
@@ -339,9 +352,10 @@ async function fetchJson(url: string, signal: AbortSignal) {
 }
 
 export function GalleryProvider({ children }: { children: ReactNode }) {
-  const [galleries, setGalleries] = useState<LoadedGallery[]>([])
+  const { locale } = useI18n()
+  const [raw, setRaw] = useState<RawGalleryData | null>(null)
   const [loading, setLoading] = useState(true)
-  const [error, setError] = useState<string | null>(null)
+  const [loadError, setLoadError] = useState<string | null>(null)
   const [reloadVersion, setReloadVersion] = useState(0)
 
   const reload = useCallback(() => setReloadVersion((version) => version + 1), [])
@@ -351,41 +365,25 @@ export function GalleryProvider({ children }: { children: ReactNode }) {
 
     async function load() {
       setLoading(true)
-      setError(null)
+      setLoadError(null)
 
       try {
         const manifestUrl = `${import.meta.env.BASE_URL}data/galleries/index.json`
         const manifest = parseManifest(await fetchJson(manifestUrl, controller.signal))
         const taxonomyUrl = getPublicUrl(manifest.taxonomy, manifestUrl)
         const taxonomy = parseTaxonomy(await fetchJson(taxonomyUrl, controller.signal))
-        const locale = getPreferredLocale(taxonomy)
-        const loaded = await Promise.all(
-          manifest.galleries.map(async (entry) => {
-            const configUrl = getPublicUrl(entry.config, manifestUrl)
-            return parseGallery(
-              await fetchJson(configUrl, controller.signal),
-              entry,
-              taxonomy,
-              locale,
-            )
-          }),
+        const galleries = await Promise.all(
+          manifest.galleries.map(async (entry) => ({
+            entry,
+            value: await fetchJson(getPublicUrl(entry.config, manifestUrl), controller.signal),
+          })),
         )
-        const photoIds = new Set<string>()
 
-        for (const gallery of loaded) {
-          for (const photo of gallery.photos) {
-            if (photoIds.has(photo.id)) {
-              throw new Error(`Duplicate photo ID across galleries: ${photo.id}.`)
-            }
-            photoIds.add(photo.id)
-          }
-        }
-
-        setGalleries(loaded)
-      } catch (loadError) {
+        setRaw({ taxonomy, galleries })
+      } catch (error) {
         if (!controller.signal.aborted) {
-          setGalleries([])
-          setError(loadError instanceof Error ? loadError.message : String(loadError))
+          setRaw(null)
+          setLoadError(error instanceof Error ? error.message : String(error))
         }
       } finally {
         if (!controller.signal.aborted) {
@@ -398,10 +396,53 @@ export function GalleryProvider({ children }: { children: ReactNode }) {
     return () => controller.abort()
   }, [reloadVersion])
 
+  const taxonomyLocale = raw ? getPreferredLocale(raw.taxonomy, locale) : locale
+  const parsed = useMemo(() => {
+    if (!raw) {
+      return { galleries: [] as LoadedGallery[], error: null }
+    }
+
+    try {
+      const loaded = raw.galleries.map(({ entry, value }) =>
+        parseGallery(value, entry, raw.taxonomy, taxonomyLocale),
+      )
+      const photoIds = new Set<string>()
+
+      for (const gallery of loaded) {
+        for (const photo of gallery.photos) {
+          if (photoIds.has(photo.id)) {
+            throw new Error(`Duplicate photo ID across galleries: ${photo.id}.`)
+          }
+          photoIds.add(photo.id)
+        }
+      }
+
+      return { galleries: loaded, error: null }
+    } catch (error) {
+      return {
+        galleries: [] as LoadedGallery[],
+        error: error instanceof Error ? error.message : String(error),
+      }
+    }
+  }, [raw, taxonomyLocale])
+  const localizeTag = useCallback(
+    (tag: string) =>
+      raw
+        ? localizeTaxonomyValue(
+            [...raw.taxonomy.tags, ...raw.taxonomy.countries],
+            tag,
+            taxonomyLocale,
+            raw.taxonomy.defaultLocale,
+          )
+        : tag,
+    [raw, taxonomyLocale],
+  )
+  const { galleries } = parsed
+  const error = loadError ?? parsed.error
   const photos = useMemo(() => galleries.flatMap((gallery) => gallery.photos), [galleries])
   const value = useMemo(
-    () => ({ error, galleries, loading, photos, reload }),
-    [error, galleries, loading, photos, reload],
+    () => ({ error, galleries, loading, localizeTag, photos, reload }),
+    [error, galleries, loading, localizeTag, photos, reload],
   )
 
   return <GalleryContext.Provider value={value}>{children}</GalleryContext.Provider>

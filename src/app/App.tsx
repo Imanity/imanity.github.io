@@ -1,17 +1,16 @@
 import { useEffect, useMemo, useState } from 'react'
 import { SiteLayout } from '../components/layout/SiteLayout'
+import { findProject } from '../content/projects'
 import { useGallery } from '../gallery/GalleryProvider'
-import {
-  getPhotoIdFromPath,
-  photoDetailRoute,
-  resolveRoute,
-} from './routes'
+import { useI18n } from '../i18n/I18nProvider'
+import { getPhotoIdFromPath, getProjectSlugFromPath, resolveRoute } from './routes'
 
 const getLocationKey = () =>
   `${window.location.pathname || '/'}${window.location.search}${window.location.hash}`
 
 export function App() {
   const { photos } = useGallery()
+  const { t } = useI18n()
   const [locationKey, setLocationKey] = useState(getLocationKey)
   const path = useMemo(
     () => new URL(locationKey, window.location.origin).pathname,
@@ -83,18 +82,16 @@ export function App() {
   useEffect(() => {
     const photoId = getPhotoIdFromPath(path)
     const photo = photoId ? photos.find((item) => item.id === photoId) : null
-    const title = photo?.title ?? activeRoute.title
+    const project = findProject(getProjectSlugFromPath(path))
+    const title = photo?.title ?? project?.name ?? t.routes[activeRoute.id].title
 
     document.title = activeRoute.path === '/' ? "RJ's Page" : `${title} | RJ's Page`
-  }, [activeRoute, path, photos])
+  }, [activeRoute, path, photos, t])
 
   const Page = activeRoute.component
 
   return (
-    <SiteLayout
-      activePath={activeRoute.path === photoDetailRoute.path ? '/photos' : activeRoute.path}
-      onNavigate={navigate}
-    >
+    <SiteLayout activePath={activeRoute.navPath ?? activeRoute.path} onNavigate={navigate}>
       <Page key={locationKey} />
     </SiteLayout>
   )

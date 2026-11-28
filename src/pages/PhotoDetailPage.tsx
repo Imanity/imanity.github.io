@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowRight } from 'lucide-react'
 import { getPhotoIdFromPath } from '../app/routes'
 import { PageHeader } from '../components/ui/PageHeader'
 import { useGallery } from '../gallery/GalleryProvider'
+import { useI18n } from '../i18n/I18nProvider'
 
 function getPhotoHref(id: string) {
   return `/photos/${encodeURIComponent(id)}`
@@ -10,20 +11,25 @@ function getPhotoHref(id: string) {
 
 export function PhotoDetailPage() {
   const { error, loading, photos, reload } = useGallery()
+  const { locale, t } = useI18n()
   const photoId = getPhotoIdFromPath(window.location.pathname)
   const photoIndex = photos.findIndex((photo) => photo.id === photoId)
   const photo = photos[photoIndex]
 
   if (loading) {
-    return <p className="gallery-load-state">正在加载照片……</p>
+    return <p className="gallery-load-state">{t.photos.loading}</p>
   }
 
   if (error) {
     return (
       <section className="page-stack">
-        <PageHeader eyebrow="Unable to load" title="照片配置加载失败" description={error} />
+        <PageHeader
+          eyebrow={t.photoDetail.errorEyebrow}
+          title={t.photoDetail.errorTitle}
+          description={error}
+        />
         <button className="photo-back-link" onClick={reload} type="button">
-          重新加载
+          {t.common.reload}
         </button>
       </section>
     )
@@ -33,13 +39,13 @@ export function PhotoDetailPage() {
     return (
       <section className="page-stack">
         <PageHeader
-          eyebrow="Photo not found"
-          title="没有找到这张照片"
-          description="照片可能已被移动或删除。"
+          eyebrow={t.photoDetail.notFoundEyebrow}
+          title={t.photoDetail.notFoundTitle}
+          description={t.photoDetail.notFoundDescription}
         />
         <a className="photo-back-link" href="/photos">
           <ArrowLeft aria-hidden="true" size={18} />
-          返回照片集
+          {t.photoDetail.back}
         </a>
       </section>
     )
@@ -50,10 +56,10 @@ export function PhotoDetailPage() {
 
   return (
     <section className="photo-detail-page">
-      <nav className="photo-detail-toolbar" aria-label="照片导航">
+      <nav className="photo-detail-toolbar" aria-label={t.photoDetail.navLabel}>
         <a className="photo-back-link" href="/photos">
           <ArrowLeft aria-hidden="true" size={18} />
-          返回照片集
+          {t.photoDetail.back}
         </a>
         <span className="photo-counter">
           <strong>{photoIndex + 1}</strong> / {photos.length}
@@ -62,10 +68,11 @@ export function PhotoDetailPage() {
 
       <PhotoDetail
         getTagHref={(tag) => `/photos?tag=${encodeURIComponent(tag)}`}
+        locale={locale}
         photo={photo}
       />
 
-      <nav className="photo-sequence" aria-label="上一张和下一张照片">
+      <nav className="photo-sequence" aria-label={t.photoDetail.sequenceLabel}>
         {previousPhoto ? (
           <a className="photo-sequence-card" href={getPhotoHref(previousPhoto.id)}>
             <ArrowLeft aria-hidden="true" size={18} />
@@ -78,7 +85,7 @@ export function PhotoDetailPage() {
               width={previousPhoto.image.width}
             />
             <span>
-              <small>上一张</small>
+              <small>{t.photoDetail.previous}</small>
               {previousPhoto.title}
             </span>
           </a>
@@ -88,7 +95,7 @@ export function PhotoDetailPage() {
         {nextPhoto ? (
           <a className="photo-sequence-card" href={getPhotoHref(nextPhoto.id)}>
             <span>
-              <small>下一张</small>
+              <small>{t.photoDetail.next}</small>
               {nextPhoto.title}
             </span>
             <img

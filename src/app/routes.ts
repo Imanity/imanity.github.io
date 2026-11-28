@@ -1,61 +1,52 @@
 import type { ComponentType } from 'react'
+import type { Messages } from '../i18n/messages'
 import { About } from '../pages/About'
 import { HomePage } from '../pages/Home'
 import { NotFound } from '../pages/NotFound'
 import { PhotoDetailPage } from '../pages/PhotoDetailPage'
 import { Photos } from '../pages/Photos'
+import { ProjectDetailPage } from '../pages/ProjectDetailPage'
 import { Projects } from '../pages/Projects'
 
 export type AppRoute = {
   path: string
-  label: string
-  title: string
+  /** Key into the route names in src/i18n/messages.ts */
+  id: keyof Messages['routes']
   component: ComponentType
+  /** 导航栏中高亮的路径，详情页指向所属列表 */
+  navPath?: string
 }
 
 export const routes: AppRoute[] = [
-  {
-    path: '/',
-    label: '主页',
-    title: '主页',
-    component: HomePage,
-  },
-  {
-    path: '/photos',
-    label: '照片',
-    title: '照片',
-    component: Photos,
-  },
-  {
-    path: '/projects',
-    label: '项目',
-    title: '项目',
-    component: Projects,
-  },
-  {
-    path: '/about',
-    label: '简介',
-    title: '个人简介',
-    component: About,
-  },
+  { path: '/', id: 'home', component: HomePage },
+  { path: '/photos', id: 'photos', component: Photos },
+  { path: '/projects', id: 'projects', component: Projects },
+  { path: '/about', id: 'about', component: About },
 ]
 
 export const notFoundRoute: AppRoute = {
   path: '*',
-  label: '404',
-  title: '未找到',
+  id: 'notFound',
   component: NotFound,
 }
 
 export const photoDetailRoute: AppRoute = {
   path: '/photos/:photoId',
-  label: '照片详情',
-  title: '照片详情',
+  id: 'photoDetail',
   component: PhotoDetailPage,
+  navPath: '/photos',
 }
 
-export function getPhotoIdFromPath(path: string) {
-  const match = path.match(/^\/photos\/([^/]+)\/?$/)
+export const projectDetailRoute: AppRoute = {
+  path: '/projects/:slug',
+  id: 'projectDetail',
+  component: ProjectDetailPage,
+  navPath: '/projects',
+}
+
+/** "/photos/abc" + "photos" -> "abc" */
+function getDetailParam(path: string, section: string) {
+  const match = path.match(new RegExp(`^/${section}/([^/]+)/?$`))
 
   if (!match) {
     return null
@@ -68,9 +59,28 @@ export function getPhotoIdFromPath(path: string) {
   }
 }
 
+export function getPhotoIdFromPath(path: string) {
+  return getDetailParam(path, 'photos')
+}
+
+export function getProjectSlugFromPath(path: string) {
+  return getDetailParam(path, 'projects')
+}
+
 export function resolveRoute(path: string) {
-  return (
-    routes.find((route) => route.path === path) ??
-    (getPhotoIdFromPath(path) ? photoDetailRoute : notFoundRoute)
-  )
+  const route = routes.find((item) => item.path === path)
+
+  if (route) {
+    return route
+  }
+
+  if (getPhotoIdFromPath(path)) {
+    return photoDetailRoute
+  }
+
+  if (getProjectSlugFromPath(path)) {
+    return projectDetailRoute
+  }
+
+  return notFoundRoute
 }

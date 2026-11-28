@@ -2,11 +2,11 @@ import { useEffect, useMemo, useState } from 'react'
 import { ArrowRight, ArrowUpRight, Clock, Mail, MapPin } from 'lucide-react'
 import { formatPhotoDateTime, type Photo } from '@imanity/tabi-gallery'
 import { GithubIcon } from '../components/ui/GithubIcon'
-import { formatPeriod, profile } from '../content/profile'
-import { projects, projectStatusLabel } from '../content/projects'
+import { profile } from '../content/profile'
+import { projects } from '../content/projects'
 import { type LoadedGallery, useGallery } from '../gallery/GalleryProvider'
-import { getGalleryStats } from '../gallery/galleryStats'
 import { createRandomPhotoRanks, sortPhotos } from '../gallery/sortPhotos'
+import { useI18n } from '../i18n/I18nProvider'
 
 const RECENT_PHOTO_COUNT = 6
 
@@ -114,17 +114,24 @@ function useLocalTime(timeZone: string) {
 
 export function HomePage() {
   const { galleries, loading, photos } = useGallery()
+  const { formatPeriod, locale, localize, t } = useI18n()
   const localTime = useLocalTime(profile.timeZone)
+  const profileText = localize(profile.text)
   const randomRanks = useMemo(() => createRandomPhotoRanks(photos), [photos])
-  const collage = useMemo(() => pickCollagePhotos(photos), [photos])
+  // Photos are re-created when the language changes; reshuffle only when the photo set changes.
+  const photoSetKey = useMemo(() => photos.map((photo) => photo.id).join('|'), [photos])
+  const collageIds = useMemo(() => pickCollagePhotos(photos).map((photo) => photo.id), [photoSetKey])
+  const collage = useMemo(() => {
+    const byId = new Map(photos.map((photo) => [photo.id, photo]))
+    return collageIds.flatMap((id) => byId.get(id) ?? [])
+  }, [collageIds, photos])
   const recent = useMemo(
     () => pickRecentPhotos(photos, galleries, randomRanks),
     [galleries, photos, randomRanks],
   )
-  const stats = useMemo(() => getGalleryStats(photos, galleries), [galleries, photos])
   const [firstName, ...restOfName] = profile.name.split(' ')
   const current = profile.experiences[0]
-  const statValue = (value: number) => (loading ? '—' : value)
+  const currentText = current ? localize(current.text) : null
 
   return (
     <div className="home">
@@ -133,27 +140,27 @@ export function HomePage() {
           <p className="status-pill">
             <span aria-hidden="true" className="status-pill-dot" />
             <span>
-              {profile.city} · 当地时间{' '}
+              {profileText.city} · {t.home.localTime}{' '}
               <time dateTime={localTime.dateTime}>{localTime.display}</time>
             </span>
           </p>
 
           <h1 className="hero-heading" id="hero-title">
-            <span className="hero-greeting">你好，我是</span>
+            <span className="hero-greeting">{t.home.greeting}</span>
             <span className="hero-name">
               {firstName} <em>{restOfName.join(' ')}</em>
             </span>
           </h1>
 
-          <p className="hero-lead">{profile.intro}</p>
+          <p className="hero-lead">{profileText.intro}</p>
 
           <div className="hero-actions">
             <a className="button button-primary" href="/photos">
-              浏览照片
+              {t.home.browsePhotos}
               <ArrowRight aria-hidden="true" size={17} strokeWidth={2} />
             </a>
             <a className="button button-ghost" href="/about">
-              关于我
+              {t.home.aboutMe}
             </a>
             <div className="hero-socials">
               <a
@@ -167,7 +174,7 @@ export function HomePage() {
                 <GithubIcon size={18} />
               </a>
               <a
-                aria-label="发送邮件"
+                aria-label={t.common.sendEmail}
                 className="icon-button"
                 href={`mailto:${profile.links.email}`}
                 title="Email"
@@ -185,7 +192,7 @@ export function HomePage() {
             ))}
           </div>
         ) : collage.length > 0 ? (
-          <div aria-label="随机挑选的照片" className="hero-collage" role="group">
+          <div aria-label={t.home.collageLabel} className="hero-collage" role="group">
             {collage.map((photo) => (
               <a className="collage-tile" href={getPhotoHref(photo)} key={photo.id}>
                 <img
@@ -206,33 +213,14 @@ export function HomePage() {
         ) : null}
       </section>
 
-      <dl className="stats">
-        <div className="stat">
-          <dt>张照片</dt>
-          <dd>{statValue(stats.photoCount)}</dd>
-        </div>
-        <div className="stat">
-          <dt>个拍摄地点</dt>
-          <dd>{statValue(stats.placeCount)}</dd>
-        </div>
-        <div className="stat">
-          <dt>{stats.countries.length > 0 ? stats.countries.join(' · ') : '个国家'}</dt>
-          <dd>{statValue(stats.countries.length)}</dd>
-        </div>
-        <div className="stat">
-          <dt>本相册</dt>
-          <dd>{statValue(stats.albumCount)}</dd>
-        </div>
-      </dl>
-
       <section className="section" aria-labelledby="recent-title">
         <header className="section-head">
           <div>
-            <p className="eyebrow">Recently</p>
-            <h2 id="recent-title">最近拍摄</h2>
+            <p className="eyebrow">{t.home.recentEyebrow}</p>
+            <h2 id="recent-title">{t.home.recentTitle}</h2>
           </div>
           <a className="link-arrow" href="/photos">
-            查看全部照片
+            {t.home.seeAllPhotos}
             <ArrowRight aria-hidden="true" size={16} strokeWidth={2} />
           </a>
         </header>
@@ -245,7 +233,7 @@ export function HomePage() {
                 </div>
               ))
             : recent.map((photo) => {
-                const takenAt = formatPhotoDateTime(photo.takenAt)
+                const takenAt = formatPhotoDateTime(photo.takenAt, locale)
 
                 return (
                   <a className="photo-tile" href={getPhotoHref(photo)} key={photo.id}>
@@ -281,35 +269,35 @@ export function HomePage() {
       <section className="section" aria-labelledby="now-title">
         <header className="section-head">
           <div>
-            <p className="eyebrow">Now</p>
-            <h2 id="now-title">近况</h2>
+            <p className="eyebrow">{t.home.nowEyebrow}</p>
+            <h2 id="now-title">{t.home.nowTitle}</h2>
           </div>
         </header>
 
         <div className="home-now">
-          {current ? (
+          {current && currentText ? (
             <a className="card now-card" href="/about">
               <span aria-hidden="true" className="card-corner">
                 <ArrowUpRight size={16} strokeWidth={2} />
               </span>
-              <p className="label">目前</p>
-              <h3>{current.title}</h3>
-              <p className="now-card-role">{current.organization}</p>
+              <p className="label">{t.home.current}</p>
+              <h3>{currentText.title}</h3>
+              <p className="now-card-role">{currentText.organization}</p>
               <p className="now-card-meta">
                 <span>
                   <Clock aria-hidden="true" size={14} strokeWidth={2} />
                   {formatPeriod(current.period)}
                 </span>
-                {current.location ? (
+                {currentText.location ? (
                   <span>
                     <MapPin aria-hidden="true" size={14} strokeWidth={2} />
-                    {current.location}
+                    {currentText.location}
                   </span>
                 ) : null}
               </p>
-              {current.highlights.length > 0 ? (
+              {currentText.highlights.length > 0 ? (
                 <ul className="chip-list">
-                  {current.highlights.map((highlight) => (
+                  {currentText.highlights.map((highlight) => (
                     <li className="chip" key={highlight}>
                       {highlight}
                     </li>
@@ -323,16 +311,16 @@ export function HomePage() {
             <span aria-hidden="true" className="card-corner">
               <ArrowUpRight size={16} strokeWidth={2} />
             </span>
-            <p className="label">项目</p>
+            <p className="label">{t.home.projects}</p>
             <ul className="project-rows">
               {projects.map((project) => (
-                <li key={project.name}>
+                <li key={project.slug}>
                   <div>
                     <strong>{project.name}</strong>
-                    <small>{project.summary}</small>
+                    <small>{localize(project.text).summary}</small>
                   </div>
                   <span className="status" data-status={project.status}>
-                    {projectStatusLabel[project.status]}
+                    {t.projects.status[project.status]}
                   </span>
                 </li>
               ))}

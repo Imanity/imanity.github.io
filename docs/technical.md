@@ -23,6 +23,7 @@ src/
 ├─ components/   站点布局和通用 UI
 ├─ content/      个人资料与项目数据
 ├─ gallery/      图库 JSON 加载、校验与共享状态
+├─ i18n/         语言检测、界面文案（中日英）与 I18nProvider
 ├─ pages/        首页、照片、项目、简介和 404 页面
 └─ styles/       全站样式
 public/
@@ -41,11 +42,23 @@ public/
 
 照片详情使用 `/photos/:photoId` 动态路径。照片卡片链接到对应详情；详情页支持全屏原图、可跳转标签、格式化拍摄时间、Leaflet 地点地图，以及带缩略图的上一张/下一张导航。标签跳转采用 `/photos?tag=<标签>`，照片列表会用该参数初始化筛选状态。
 
-有 `aiReview` 的照片在详情页显示默认折叠的“AI 评价”，展开后展示 0–100 分和评价文字。新增评价在一次调用中生成 `comments.zh-CN`、`comments.en` 和 `comments.ja`，三语共用同一分数。详情组件按 `locale` 属性或 `<html lang>` 选择文本，并响应页面语言变化；数据加载保留所有翻译。旧的 `comment: string` 继续显示，可通过管理器补评生成三语。全站其他文案和语言选择器尚待后续统一接入 i18n。照片瀑布流采用 ResizeObserver 测量的网格，确保数组前部照片出现在首行，而非按 CSS 多栏先填满左列。
+有 `aiReview` 的照片在详情页显示默认折叠的“AI 评价”，展开后展示 0–100 分和评价文字。新增评价在一次调用中生成 `comments.zh-CN`、`comments.en` 和 `comments.ja`，三语共用同一分数。详情组件按 `locale` 属性或 `<html lang>` 选择文本，并响应页面语言变化；数据加载保留所有翻译。旧的 `comment: string` 继续显示，可通过管理器补评生成三语。照片瀑布流采用 ResizeObserver 测量的网格，确保数组前部照片出现在首行，而非按 CSS 多栏先填满左列。
 
 全站在 `html` 上设置 `scrollbar-gutter: stable`，为占位式垂直滚动条预留空间，避免照片加载、筛选或页面切换时因滚动条显隐导致内容横向偏移。
 
-项目没有引入专用路由库。新增页面时，需要同时新增页面组件并更新 `src/app/routes.ts`。
+项目详情使用 `/projects/:slug` 动态路径。项目卡片整卡链接到详情，主要链接（在线地址或站内页面）单独作为按钮；详情页展示状态、时间、概述、关键数字、主要功能、实现、数据来源、技术栈与链接，并提供上一个/下一个项目导航。外部链接在新标签页打开。
+
+项目没有引入专用路由库。新增页面时，需要同时新增页面组件并更新 `src/app/routes.ts`；详情类路由通过 `navPath` 指定导航栏中高亮的所属列表。
+
+### 多语言
+
+全站支持简体中文（`zh-CN`）、日语（`ja`）和英语（`en`）。`src/main.tsx` 在挂载前调用 `detectLocale()`：先读 localStorage 的 `locale`，再按 `navigator.languages` 匹配，其余语言一律用英语；随后设置 `<html lang>` 并交给 `I18nProvider`。页头的语言按钮显示语言图标与当前语言（中 / 日 / EN，手机上只显示图标），点开是自定义菜单（`role="menu"` + `menuitemradio`）：打开时焦点落在当前语言，方向键、Home/End 移动，Esc 关闭并把焦点还给按钮，点击外部关闭；鼠标悬停时焦点跟随，同一时间只高亮一项。切换时先更新 `<html lang>`，再保存选择并重新渲染，不刷新页面。
+
+- 界面文案集中在 `src/i18n/messages.ts`，以中文版本的结构为类型，日语和英语必须提供同样的键；带数量或变量的文案写成函数。路由名通过 `routes.ts` 中的 `id` 对应 `messages.routes`。
+- 内容（`profile.ts`、`projects.ts`）中需要翻译的字段使用 `Localized<T>`（按 locale 为键的对象），页面通过 `useI18n().localize()` 取当前语言；时间段的“至今”由 `formatPeriod` 按语言替换，列表（如照片页的国家）用 `Intl.ListFormat` 连接。
+- 照片本身的标题、描述和地点名称不翻译。标签和国家名来自词表：`GalleryProvider` 只下载一次原始配置，按当前语言重新解析照片；`localizeTag` 把任意语言或 ID 写成的标签换成当前语言，因此 `/photos?tag=山` 在英文下也会选中 Mountain。切换语言时照片浏览区重新挂载，已选筛选随之清空。
+- 照片组件来自 `@imanity/tabi-gallery`，本站把当前 locale 显式传给各组件，日期格式也随之变化。
+- 日语页面在 `:root:lang(ja)` 下使用 Inter（拉丁字母）+ 苹果设备的冬青黑体，其他平台用自托管的 Noto Sans JP（`@fontsource-variable/noto-sans-jp`，按 unicode-range 切片，只下载页面用到的字；中文和英文页面不引用它，因此不会下载）。日文字体排在系统字体和中文字体之前，避免汉字显示为中文字形。排版上正文加 0.03em 字距并使用 `line-break: strict`，标题与按钮、标签等界面文字开启 `palt` 比例字宽，标题和导语用 `word-break: auto-phrase` 按词组断行。
 
 ### GitHub Pages 路由回退
 
@@ -53,8 +66,10 @@ GitHub Pages 直接访问 `/photos` 等路径时会先返回 `public/404.html`�
 
 ## 内容维护
 
-- 个人资料：`src/content/profile.ts`
-- 项目列表：`src/content/projects.ts`
+- 界面文案：`src/i18n/messages.ts`（中日英三份，键必须一致）
+- 个人资料：`src/content/profile.ts`（`text` 与每段经历的 `text` 按语言填写）
+- 项目列表与详情：`src/content/projects.ts`（`slug` 决定详情页地址，`links` 的第一项为主要入口；`text`、链接名与截图说明按语言填写）
+- 项目截图：`public/assets/projects/<slug>.webp`（1440×900 视口截图，WebP），在 `projects.ts` 的 `image` 中登记尺寸、替代文字与图注
 - 图库清单：`public/data/galleries/index.json`
 - 照片配置：`public/data/galleries/*.json`
 - 标签和国家词表：`public/data/gallery-taxonomy.json`

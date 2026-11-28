@@ -16,22 +16,27 @@ import {
   sortPhotos,
   type PhotoSortOrder,
 } from '../gallery/sortPhotos'
+import { useI18n } from '../i18n/I18nProvider'
 
-const sortOptions: Array<{ value: PhotoSortOrder; label: string; description?: string }> = [
-  { value: 'default', label: '默认', description: '高分优先，在相近分数间随机排列' },
-  { value: 'score-desc', label: '评分', description: '按评分从高到低排列，未评分照片位于最后' },
-  { value: 'random', label: '随机' },
-  { value: 'taken-at-desc', label: '最新' },
-  { value: 'taken-at-asc', label: '最早' },
-]
+const sortOrders: PhotoSortOrder[] = ['default', 'score-desc', 'random', 'taken-at-desc', 'taken-at-asc']
 
 export function Photos() {
-  const { error, loading, photos, reload } = useGallery()
+  const { locale } = useI18n()
+  const { loading } = useGallery()
+
+  // Tag names change with the language, so start the filters afresh after a switch;
+  // tags from the URL can only be translated once the taxonomy has loaded.
+  return <PhotoBrowser key={`${locale}:${loading ? 'loading' : 'ready'}`} />
+}
+
+function PhotoBrowser() {
+  const { error, loading, localizeTag, photos, reload } = useGallery()
+  const { formatList, locale, t } = useI18n()
   const [sortOrder, setSortOrder] = useState<PhotoSortOrder>(() => {
     try {
       const saved = sessionStorage.getItem('gallery:sort-order')
       if (saved === 'score-weighted') return 'default'
-      if (sortOptions.some(option => option.value === saved)) return saved as PhotoSortOrder
+      if (sortOrders.some((order) => order === saved)) return saved as PhotoSortOrder
     } catch { /* Use the default without storage. */ }
     return 'default'
   })
@@ -41,7 +46,9 @@ export function Photos() {
       new URLSearchParams(window.location.search)
         .getAll('tag')
         .map((tag) => tag.trim())
-        .filter(Boolean),
+        .filter(Boolean)
+        // A shared link may carry the tag in another language.
+        .map(localizeTag),
     ),
   ]
   const {
@@ -65,21 +72,20 @@ export function Photos() {
     search.selectedTags.length > 0 || search.selectedPhotoIds.length > 0
   const description =
     !loading && !error && stats.photoCount > 0
-      ? `${stats.photoCount} 张照片，拍摄于 ${stats.placeCount} 个地点${
-          stats.countries.length > 0 ? `，足迹遍及${stats.countries.join('、')}` : ''
-        }。可以在地图上点选地点，或按标签筛选。`
+      ? t.photos.description(stats.photoCount, stats.placeCount, formatList(stats.countries))
       : undefined
+  const sortHints: Partial<Record<PhotoSortOrder, string>> = t.photos.sortHints
 
   return (
     <section className="page-stack photos-page">
-      <PageHeader description={description} eyebrow="Photographs" title="照片" />
+      <PageHeader description={description} eyebrow={t.photos.eyebrow} title={t.photos.title} />
 
-      {loading ? <p className="gallery-load-state">正在加载照片……</p> : null}
+      {loading ? <p className="gallery-load-state">{t.photos.loading}</p> : null}
       {error ? (
         <div className="gallery-load-state gallery-load-error" role="alert">
-          <p>照片配置加载失败：{error}</p>
+          <p>{t.photos.loadError(error)}</p>
           <button className="button button-ghost" onClick={reload} type="button">
-            重新加载
+            {t.common.reload}
           </button>
         </div>
       ) : null}
@@ -90,56 +96,61 @@ export function Photos() {
             <header className="photo-results-heading">
               <p>
                 <strong>{results.length}</strong>
-                <span>/ {photos.length} 张照片</span>
+                <span>{t.photos.total(photos.length)}</span>
               </p>
               <div className="photo-results-controls">
                 {hasFilters ? (
                   <button className="text-button" onClick={clearSearch} type="button">
-                    清除全部筛选
+                    {t.photos.clearFilters}
                   </button>
                 ) : null}
-                <div aria-label="照片排序" className="segmented" role="group">
-                  {sortOptions.map((option) => (
+                <div aria-label={t.photos.sortLabel} className="segmented" role="group">
+                  {sortOrders.map((order) => (
                     <button
-                      aria-pressed={sortOrder === option.value}
-                      key={option.value}
-                      title={option.description}
+                      aria-pressed={sortOrder === order}
+                      key={order}
+                      title={sortHints[order]}
                       onClick={() => {
-                        setSortOrder(option.value)
-                        try { sessionStorage.setItem('gallery:sort-order', option.value) } catch { /* Optional persistence. */ }
+                        setSortOrder(order)
+                        try { sessionStorage.setItem('gallery:sort-order', order) } catch { /* Optional persistence. */ }
                       }}
                       type="button"
                     >
-                      {option.label}
+                      {t.photos.sort[order]}
                     </button>
                   ))}
                 </div>
                 {sortOrder === 'random' || sortOrder === 'default' ? (
-                  <button className="text-button" onClick={() => setSeed(renewPhotoSortSeed())} type="button">换一组</button>
+                  <button className="text-button" onClick={() => setSeed(renewPhotoSortSeed())} type="button">
+                    {t.photos.shuffle}
+                  </button>
                 ) : null}
               </div>
             </header>
 
             <PhotoMasonry
               getPhotoHref={(photo) => `/photos/${encodeURIComponent(photo.id)}`}
+              locale={locale}
               photos={sortedResults}
             />
           </div>
 
-          <aside className="photo-sidebar" aria-label="照片筛选">
+          <aside className="photo-sidebar" aria-label={t.photos.filtersLabel}>
             <PhotoMapFilter
+              locale={locale}
               onClear={clearMapSelection}
               onSelectPhotos={selectMapPhotos}
               photos={photos}
               selectedPhotoIds={search.selectedPhotoIds}
-              title="地点"
+              title={t.photos.mapTitle}
             />
             <PhotoTagFilter
+              locale={locale}
               onClear={clearTags}
               onToggle={toggleTag}
               selectedTags={search.selectedTags}
               tags={facets.tags}
-              title="标签"
+              title={t.photos.tagsTitle}
             />
           </aside>
         </div>

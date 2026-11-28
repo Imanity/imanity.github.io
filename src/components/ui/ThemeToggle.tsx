@@ -1,5 +1,6 @@
 import { Moon, Sun } from 'lucide-react'
 import { useEffect, useState } from 'react'
+import { useI18n } from '../../i18n/I18nProvider'
 
 type Theme = 'light' | 'dark'
 
@@ -17,6 +18,7 @@ function getEffectiveTheme(): Theme {
 }
 
 export function ThemeToggle() {
+  const { t } = useI18n()
   const [theme, setTheme] = useState<Theme>(getEffectiveTheme)
 
   useEffect(() => {
@@ -39,7 +41,7 @@ export function ThemeToggle() {
     setTheme(next)
   }
 
-  const label = theme === 'dark' ? '切换到浅色模式' : '切换到深色模式'
+  const label = theme === 'dark' ? t.theme.toLight : t.theme.toDark
 
   return (
     <button aria-label={label} className="icon-button" onClick={toggle} title={label} type="button">
