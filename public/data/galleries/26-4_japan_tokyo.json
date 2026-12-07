@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "26-4_japan_tokyo",
+  "title": "26.4_japan_tokyo",
+  "photos": [
+    {
+      "id": "26-4_japan_tokyo-d669e9f3f16e",
+      "title": "夕焼け",
+      "description": "夕焼け@上野恩賜公園",
+      "takenAt": "26.4.5",
+      "tags": [
+        "japan",
+        "sunset",
+        "cherry-blossoms",
+        "lake"
+      ],
+      "location": {
+        "label": "东京都 台东区 上野恩賜公園",
+        "latitude": 35.7113387,
+        "longitude": 139.7725403,
+        "country": "japan"
+      },
+      "sourceHash": "d669e9f3f16eb1f2f3dab4c86676cc5998b7ab51e9d44ed751530419be10c82a",
+      "aiReview": {
+        "score": 86,
+        "comments": {
+          "zh-CN": "左侧最高的楼和它在水中的完整倒影稳住了画面，右侧亮着暖金色灯光的传统屋顶则在一排高楼间提供了一个小而鲜明的视觉落点。暮光从珊瑚红渐变到淡紫色，倒映在平静的水面上，让城市天际线既有戏剧性，又显得安静。最值得改进的是岸边的亮度层次。芦苇带偏暗，后方的花树也容易被淹没在阴影里。可以局部轻提花树的中间调，让这一层细节在高楼与倒影之间显现出来。",
+          "en": "The tallest tower on the left and its full reflection anchor the composition, while the warm gold of the traditional roof on the right gives the eye a small, distinct point to settle on among the high-rises. Twilight shifts from coral to mauve and carries into the still water, giving the city skyline both drama and calm. The biggest opportunity is tonal separation along the shore. The reeds form a dark band, and the flowering trees behind them are easy to lose in shadow. A slight local lift in the trees’ midtones would bring out that layer of detail between the towers and their reflections.",
+          "ja": "左側で最も高いビルと、水面に全体が映り込んだその姿が構図を支えています。右側では、暖かな金色に照らされた伝統的な屋根が、高層ビルの並びの中で小さいながらもはっきりと目を引きます。コーラルから淡い紫へ移ろう夕空の色が静かな水面にも広がり、街並みに劇的な表情と静けさを与えています。最も改善の余地があるのは、岸辺の明暗の分離です。アシの帯が暗く、その奥の花をつけた木々も影に埋もれがちです。木々の中間調だけを少し明るくすると、ビル群とその映り込みの間にあるこの層の細部が見えやすくなります。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "edb825213f60cf0bd0b7b2c794ea1fa098a30af52a545b1bf9beaccdf9d67531",
+        "evaluatedAt": "2026-12-07T17:16:20.770Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-4_japan_tokyo/00001.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "夕焼け"
+      }
+    }
+  ]
+}

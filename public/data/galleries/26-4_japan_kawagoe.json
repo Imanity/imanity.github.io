@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "id": "26-4_japan_kawagoe",
+  "title": "26.4_japan_kawagoe",
+  "photos": [
+    {
+      "id": "26-4_japan_kawagoe-874bce54fa4a",
+      "title": "新河岸川の桜",
+      "description": "新河岸川の桜",
+      "takenAt": "26.4.2",
+      "tags": [
+        "japan",
+        "cherry-blossoms"
+      ],
+      "location": {
+        "label": "埼玉县 川越市 新河岸川の桜",
+        "latitude": 35.9281088,
+        "longitude": 139.4886339,
+        "country": "japan"
+      },
+      "sourceHash": "874bce54fa4a6b4514f3651458500309f611fd78070fc938ba59d00561a9826b",
+      "aiReview": {
+        "score": 82,
+        "comments": {
+          "zh-CN": "竖幅构图让弯曲的河岸把视线引向小船，低垂的樱枝和水中的倒影又把画面上下连在一起。阴天的漫射光保留了花瓣的细节，淡粉色的樱花与绿色河岸自然相衬，船上人物的蓝衣在水面附近格外醒目。小船给静谧的春景添了一点动感，也让满树樱花有了尺度。最值得改进的是左上角：亮天空、电线和近处的枝条分散了注意力，让本就偏小的船更难成为第一眼的焦点。略收紧左上方的取景，同时保留河道的弧线和倒影，会让这张氛围鲜明的照片更集中。",
+          "en": "The vertical frame lets the curving banks lead the eye to the boat, while the overhanging blossoms and their reflections tie the upper and lower halves together. Soft overcast light preserves detail in the petals, the pale pink blossoms sit naturally against the green banks, and the blue clothing aboard the boat stands out against the water. The boat brings a little motion to the quiet spring scene and gives the flowering trees a sense of scale. The upper left is the main area to improve. Bright sky, utility wires, and foreground twigs compete for attention, making the already small boat harder to notice at first glance. A slightly tighter frame at the upper left, with the river’s curve and reflections intact, would give this evocative scene a clearer focal point.",
+          "ja": "縦位置の構図では、曲がる川岸が小舟へと視線を導き、せり出した桜の枝と水面の映り込みが画面の上下をつないでいます。曇り空の柔らかな光が花びらの細部を残し、淡いピンクの桜と土手の緑が自然に調和しています。舟に乗る人の青い服も、水面を背景に目を引きます。小舟は静かな春景色にささやかな動きを添え、桜の木々の大きさも伝えています。最も見直したいのは左上です。明るい空や電線、手前の細枝に視線が散り、画面の中で小さな舟にひと目で気づきにくくなっています。川の曲線と映り込みを残しながら左上を少し詰めると、情緒のある風景の中で小舟がより明確な焦点になります。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "e9071e348c25ebc3e0426b0f1803b4f8bb1ed402621bd897f1f25befbb9b7653",
+        "evaluatedAt": "2026-12-07T17:08:25.346Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-4_japan_kawagoe/00002.jpg",
+        "width": 1440,
+        "height": 1920,
+        "alt": "新河岸川の桜"
+      }
+    },
+    {
+      "id": "26-4_japan_kawagoe-8ac0eac47f9b",
+      "title": "新河岸川の桜",
+      "description": "新河岸川の桜",
+      "takenAt": "26.4.2",
+      "tags": [
+        "japan",
+        "cherry-blossoms"
+      ],
+      "location": {
+        "label": "埼玉县 川越市 新河岸川の桜",
+        "latitude": 35.9281088,
+        "longitude": 139.4886339,
+        "country": "japan"
+      },
+      "sourceHash": "8ac0eac47f9b014a0426b4392556413a3f6f387029613d7fc34a52660e3d14ac",
+      "aiReview": {
+        "score": 86,
+        "comments": {
+          "zh-CN": "弯曲的河道把视线引向画面下方偏左的小舟，右侧虚化的近景樱花和头顶层叠的花枝让画面有了纵深。柔和的光线保留了浅色花瓣的层次，粉白的樱花与青绿的河岸相衬，亮粉色灯笼也为画面增添了几处鲜明的色彩。撑篙人的身影和水中细碎的倒影，让这片繁密的春景有了安静的叙事感。最值得改进的是主体的突出程度。小舟在画面里偏小，醒目的灯笼和右下方的木平台都容易分走注意力。若能稍微收紧取景，减弱木平台的存在感，同时保留河道的弯势，小舟就能更稳地成为全图的视觉中心。",
+          "en": "The curving canal leads the eye to the boat just left of center in the lower frame. Soft foreground blossoms on the right and layers of branches overhead give the scene depth. Gentle light preserves detail in the pale petals, the pink-white blossoms sit well against the green banks, and the vivid pink lanterns add strong accents. The standing boatman and the broken reflections lend a quiet sense of narrative to the abundance of spring detail. The main improvement would be to give the boat more visual weight. It is fairly small in the frame, and both the bright lanterns and the wooden platform at lower right draw attention away from it. A slightly tighter framing that reduces the platform’s presence while keeping the bend in the canal would make the boat a clearer focal point.",
+          "ja": "緩やかに曲がる水路が、画面下部のやや左にある小舟へと視線を導きます。右手前のぼけた桜と、頭上に幾重にも重なる枝が奥行きを生んでいます。柔らかな光が淡い花びらの階調を残し、白に近い桜色が岸辺の緑によく映えています。鮮やかなピンクの提灯も色のアクセントになっています。竿を操る船頭の姿と、さざ波に揺れる映り込みが、花に満ちた春景色に静かな物語を感じさせます。最も改善したいのは、主役である小舟の存在感です。画面の中では舟がやや小さく、鮮やかな提灯や右下の木の船着き場にも視線が向きます。水路の曲がりを残しつつ、船着き場の存在感を抑えるように少し画角を詰めると、小舟がより明確な視線の中心になります。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "601fd763185fc9d6330f7d95276e621a0041ccacd2750e8d8bb84696047e9158",
+        "evaluatedAt": "2026-12-07T17:08:43.286Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-4_japan_kawagoe/00003.jpg",
+        "width": 1440,
+        "height": 1920,
+        "alt": "新河岸川の桜"
+      }
+    }
+  ]
+}

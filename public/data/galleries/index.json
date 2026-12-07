@@ -141,6 +141,26 @@
       "id": "26-11_japan_tokyo",
       "title": "26.11_japan_tokyo",
       "config": "/data/galleries/26-11_japan_tokyo.json"
+    },
+    {
+      "id": "26-4_japan_ibaraki",
+      "title": "26.4_japan_ibaraki",
+      "config": "/data/galleries/26-4_japan_ibaraki.json"
+    },
+    {
+      "id": "26-3_japan_izu",
+      "title": "26.3_japan_izu",
+      "config": "/data/galleries/26-3_japan_izu.json"
+    },
+    {
+      "id": "26-4_japan_kawagoe",
+      "title": "26.4_japan_kawagoe",
+      "config": "/data/galleries/26-4_japan_kawagoe.json"
+    },
+    {
+      "id": "26-4_japan_tokyo",
+      "title": "26.4_japan_tokyo",
+      "config": "/data/galleries/26-4_japan_tokyo.json"
     }
   ]
 }

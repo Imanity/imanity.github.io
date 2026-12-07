@@ -1,0 +1,233 @@
+{
+  "version": 1,
+  "id": "26-4_japan_ibaraki",
+  "title": "26.4_japan_ibaraki",
+  "photos": [
+    {
+      "id": "26-4_japan_ibaraki-6f3b18d88238",
+      "title": "神磯の鳥居",
+      "description": "大洗磯前神社",
+      "takenAt": "26.4.21",
+      "tags": [
+        "japan",
+        "ocean",
+        "shrine",
+        "dawn-glow"
+      ],
+      "location": {
+        "label": "茨城县 大洗町 大洗磯前神社",
+        "latitude": 36.3151597,
+        "longitude": 140.5888867,
+        "country": "japan"
+      },
+      "sourceHash": "6f3b18d88238e544ab930d3862eb6811d88b0e6335b83f0fb7f52570dea4d51a",
+      "aiReview": {
+        "score": 87,
+        "comments": {
+          "zh-CN": "偏右的鸟居与左侧最亮的天光彼此呼应，层层礁石将视线引向主体。天空的暖粉色自然过渡到海面的冷蓝色，柔和的微光保留了暮色般的低调氛围。长曝光让漫过礁石的海水如帘垂落，鸟居清晰、静止的轮廓让画面有了鲜明的视觉中心，也带来沉静而有张力的观感。最值得改进的是鸟居与地平线的间距。横梁顶沿离地平线太近，两条线在视觉上几乎贴在一起。拍摄时稍微调整机位高度，拉开两者的距离，会让鸟居的剪影更鲜明。",
+          "en": "The torii on the right balances the brightest part of the sky on the left, and the layers of rock lead the eye toward the gate. The warm pink sky gives way naturally to the cool blue sea, and the soft, low light keeps the scene subdued. The long exposure turns the water spilling over the rocks into soft curtains. Against that motion, the gate’s crisp, still silhouette gives the image a clear focal point and a quiet tension. The main improvement would be to give the gate more breathing room against the horizon. The top crossbeam sits so close to it that the two lines nearly touch visually. A small change in camera height could separate them and give the silhouette more presence.",
+          "ja": "右寄りの鳥居と左側の空の明るい部分が釣り合い、幾重にも連なる岩礁が鳥居へと視線を導いています。空の暖かなピンクから海の涼やかな青へと自然に移り変わり、ほのかな光が画面全体を落ち着いたトーンにまとめています。長時間露光で岩から流れ落ちる波が柔らかな幕のように写り、その動きの中で、静止した鳥居のくっきりした輪郭が視線を引きつけ、静けさの中に緊張感を生んでいます。最も改善したいのは、鳥居と水平線の間隔です。笠木の上端が水平線に近く、二つの線がほとんど接して見えます。撮影時にカメラの高さを少し変えて間隔を広げると、鳥居のシルエットがさらに際立ちます。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "e5773043a85c406341973ca6d523ddebff3402eecfc49605c89eee71aab189b9",
+        "evaluatedAt": "2026-12-07T16:18:48.707Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-4_japan_ibaraki/00001.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "神磯の鳥居"
+      }
+    },
+    {
+      "id": "26-4_japan_ibaraki-7f9c6bafaa8f",
+      "title": "神磯の鳥居",
+      "description": "大洗磯前神社",
+      "takenAt": "26.4.21",
+      "tags": [
+        "japan",
+        "ocean",
+        "shrine",
+        "dawn-glow"
+      ],
+      "location": {
+        "label": "茨城县 大洗町 大洗磯前神社",
+        "latitude": 36.3151597,
+        "longitude": 140.5888867,
+        "country": "japan"
+      },
+      "sourceHash": "7f9c6bafaa8f43fbf1f7489fe980ec2455cfbf812ed345db407d191a0e398b66",
+      "aiReview": {
+        "score": 87,
+        "comments": {
+          "zh-CN": "左侧紧贴海平面的太阳和腾起的浪花，与右侧静立的鸟居形成有力的平衡。暖橙色的天光映衬着冷蓝色的海水，逆光勾出飞沫的细节，而前景泡沫的纹理把视线引向礁石。浪头的动势与鸟居的静穆相互衬托，是画面最打动人的地方。最值得改进的是鸟居与背景的分离度。鸟居的顶梁几乎贴着地平线，深色立柱又容易融进海面。若拍摄条件允许，稍微降低机位，让顶梁完整地落在天空上，鸟居的轮廓会更鲜明。",
+          "en": "The low sun and rising spray on the left balance the still torii on the right. Warm orange light sets off the cool blue water, backlighting picks out individual droplets, and the textured foreground foam draws the eye toward the rocks. The contrast between the force of the wave and the stillness of the gate gives the photograph its impact. The main improvement would be clearer separation between the torii and its background. The top beam nearly touches the horizon, and the dark posts tend to merge with the sea. If conditions allowed, a slightly lower viewpoint could place the whole top beam against the sky and give the gate a clearer silhouette.",
+          "ja": "左側の低い太陽と吹き上がる波しぶきが、右側に静かに立つ鳥居と釣り合っています。暖かなオレンジ色の光が冷たい青の海を引き立て、逆光が飛沫の一粒一粒を浮かび上がらせています。手前の泡の模様は、視線を岩場へと導きます。波の勢いと鳥居の静けさの対比が、この写真の印象を強めています。いちばん改善したいのは、鳥居の輪郭の見え方です。上の横木が水平線にほとんど接し、暗い柱も海面に溶け込みがちです。撮影条件が許せば、カメラの位置を少し下げて横木全体を空に抜くと、鳥居のシルエットがより明瞭になります。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "c9afd000952d9584e6ba992e69f94b4550fef23df2f7066c79da8a5cbfe3bf64",
+        "evaluatedAt": "2026-12-07T16:19:04.713Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-4_japan_ibaraki/00002.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "神磯の鳥居"
+      }
+    },
+    {
+      "id": "26-4_japan_ibaraki-e08aa0c4e595",
+      "title": "釣り人",
+      "description": "海門橋",
+      "takenAt": "26.4.21",
+      "tags": [
+        "japan",
+        "ocean"
+      ],
+      "location": {
+        "label": "茨城县 常陆那珂市 海門橋",
+        "latitude": 36.3354037,
+        "longitude": 140.5908394,
+        "country": "japan"
+      },
+      "sourceHash": "e08aa0c4e595b6e5f4faba6759f86748ade92fcda859ad85c1b9752beace3e34",
+      "aiReview": {
+        "score": 83,
+        "comments": {
+          "zh-CN": "弯曲的浪线从右下方把视线带向远处，两位垂钓者的剪影一前一后，拉开了空间，也让画面有了节奏。逆光让水面和湿沙泛起细碎的金光，右侧的深色沙滩压住了画面的亮度。克制的金棕色调把这些明暗统一起来，两根细细的鱼竿也让人物的动作依然清楚。浪在动，人几乎静止，这种反差让画面有一种安静的张力。最值得改进的是左侧水面的反光，几处密集的亮斑会把视线从人物身上拉开。局部稍压这些高光，既能保留水面的闪烁，也能让两道剪影更突出。",
+          "en": "The curving surf leads the eye from the lower right into the distance, while the two anglers’ silhouettes give the frame depth and rhythm. Backlight scatters gold across the water and wet sand, and the darker beach on the right balances that brightness. The restrained golden-brown palette holds the tones together, and the thin fishing rods still make the figures’ activity clear. The moving surf and nearly motionless anglers create a quiet tension. The main improvement would be to soften the glare on the left, where several clusters of bright reflections pull attention away from the figures. Toning down those highlights locally would keep the water shimmering while giving the silhouettes more presence.",
+          "ja": "右下から奥へと弧を描く波打ち際が視線を導き、手前と奥に立つ釣り人のシルエットが、画面に奥行きとリズムを生んでいます。逆光を受けた水面と濡れた砂は金色にきらめき、右側の暗い砂浜がその明るさを受け止めています。金色から茶色にかけての抑えた色調が明暗をまとめ、細い釣り竿のおかげで人物が何をしているかも伝わります。動く波とほとんど動かない釣り人の対比に、静かな緊張感があります。いちばん改善したいのは、左側の水面の反射です。明るい反射が密集する箇所に視線が引かれ、人物の存在感が弱まっています。その部分のハイライトを少し抑えると、水面のきらめきを残しながら、二人のシルエットがより際立ちます。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "f81ca25eaf83bd28145c08364371098e29af20eab4f85b5bc171d868260144a6",
+        "evaluatedAt": "2026-12-07T16:19:21.543Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-4_japan_ibaraki/00003.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "釣り人"
+      }
+    },
+    {
+      "id": "26-4_japan_ibaraki-95b5675550c7",
+      "title": "ネモフィラ畑",
+      "description": "国営ひたち海浜公園",
+      "takenAt": "26.4.21",
+      "tags": [
+        "japan",
+        "flower"
+      ],
+      "location": {
+        "label": "茨城县 常陆那珂市 国営ひたち海浜公園",
+        "latitude": 36.4037637,
+        "longitude": 140.6008172,
+        "country": "japan"
+      },
+      "sourceHash": "95b5675550c7e9b22fd33693bcf69e462cf816c3a9639806ef3aec1bbb0259b1",
+      "aiReview": {
+        "score": 83,
+        "comments": {
+          "zh-CN": "低机位让前景的花瓣清晰可辨，花朵沿着缓坡逐渐汇成一片蓝色，画面因此有了纵深。右侧松树舒展的枝冠牢牢抓住视线，左侧开阔的天空为它留出了呼吸空间。阴天的柔光保留了花瓣的层次，花海与天空的冷蓝彼此呼应，深绿的松树则让画面有了重心，营造出静谧而开阔的氛围。最值得改进的是松树下部的暗部层次：树干和内侧枝条几乎融成一团，削弱了主体的形态。局部略提阴影，就能让枝干更清楚，同时保留松树的沉稳感。",
+          "en": "The low viewpoint makes individual foreground petals easy to pick out, then gives the frame depth as the flowers merge into a sweep of blue up the gentle slope. The pine’s spreading canopy holds the eye on the right, with open sky on the left giving it room to breathe. Soft overcast light preserves the gradation in the petals. The cool blues of the field and sky echo each other, while the deep green pine gives the image weight and helps create a quiet, expansive mood. The most worthwhile improvement is in the shadows beneath the canopy. The trunk and inner branches nearly merge into one dark mass, weakening the shape of the main subject. A slight local lift would make the branching structure clearer while preserving the pine’s visual weight.",
+          "ja": "低い視点から撮ることで、手前の花びら一枚一枚が見え、緩やかな斜面の奥に向かって花が青い広がりへと溶け合うにつれ、画面に奥行きが生まれています。右側に大きく枝を広げた松が視線を引きつけ、左側の開けた空が構図に余白を与えています。曇り空の柔らかな光は花びらの微妙な色の濃淡を残しています。花畑と空の涼しげな青が響き合い、松の深緑が画面を引き締め、静けさと広がりを感じさせます。最も改善の余地があるのは、松の枝葉の下の暗部です。幹と内側の枝が一つの黒いかたまりに見えかけていて、主役である松の形が伝わりにくくなっています。その部分の影をわずかに持ち上げると、松の存在感を保ちながら、枝ぶりがよりはっきり見えるでしょう。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "0a313964274dee5f7f1695d897b23701a68f1b1a602d1a9d45cbe6dbdf6ce82f",
+        "evaluatedAt": "2026-12-07T16:19:39.422Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-4_japan_ibaraki/00004.jpg",
+        "width": 1920,
+        "height": 1283,
+        "alt": "ネモフィラ畑"
+      }
+    },
+    {
+      "id": "26-4_japan_ibaraki-1e34365a3cf8",
+      "title": "ネモフィラ畑",
+      "description": "国営ひたち海浜公園",
+      "takenAt": "26.4.21",
+      "tags": [
+        "japan",
+        "flower"
+      ],
+      "location": {
+        "label": "茨城县 常陆那珂市 国営ひたち海浜公園",
+        "latitude": 36.4037637,
+        "longitude": 140.6008172,
+        "country": "japan"
+      },
+      "sourceHash": "1e34365a3cf86ce22c506b39b5be23a4e2aafd0f7acb82f12000266bbc614bb4",
+      "aiReview": {
+        "score": 81,
+        "comments": {
+          "zh-CN": "松树横展的枝冠稳稳撑住画面，蓝色花毯从近处清晰可辨的花朵延伸到远坡，拉出了纵深。深绿的松针和明亮的蓝花让主体鲜明，淡蓝的天空又呼应了花田的色调，让画面既醒目又安静。柔和的光保留了花瓣与松针的纹理，但树冠下方的阴影太重，树干和几根低枝几乎融在一起。最值得改进的是局部稍提树干周围的阴影，让枝干的走向更清楚，同时保留树荫的分量。",
+          "en": "The pine’s spreading canopy anchors the composition, while the carpet of blue flowers creates depth as individual blooms give way to a sweep of color on the distant slope. The dark green needles stand out against the bright flowers, and the pale blue sky echoes the field, giving the scene both impact and calm. Soft light preserves texture in the petals and needles, but the shadow beneath the canopy is so deep that the trunk and several low branches nearly merge. The most valuable improvement would be to lift the shadows slightly around the trunk so the branching structure reads more clearly while the shade retains its weight.",
+          "ja": "横に大きく広がる松の樹冠が構図を支え、手前では一輪ずつ見える青い花が、遠くの斜面では一面の色の広がりとなって奥行きを生んでいます。松葉の深緑が明るい花の青に映え、淡い青空が花畑の色と響き合うことで、目を引きながらも静けさのある一枚になっています。柔らかな光で花びらや松葉の質感は残っていますが、樹冠の下は影が深く、幹と低い枝の一部が重なって見えます。最も改善効果が大きいのは、幹の周りの暗部だけをわずかに持ち上げ、木陰の深さを保ちながら枝の伸び方を見えやすくすることです。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "1d2feef570d9b4edda40f9acabdecaeaf84e1ca2298cfd475e8dd60c9b2ace60",
+        "evaluatedAt": "2026-12-07T16:19:54.633Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-4_japan_ibaraki/00005.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "ネモフィラ畑"
+      }
+    },
+    {
+      "id": "26-4_japan_ibaraki-9751b287f8f1",
+      "title": "ネモフィラ",
+      "description": "国営ひたち海浜公園",
+      "takenAt": "26.4.21",
+      "tags": [
+        "japan",
+        "flower"
+      ],
+      "location": {
+        "label": "茨城县 常陆那珂市 国営ひたち海浜公園",
+        "latitude": 36.4037637,
+        "longitude": 140.6008172,
+        "country": "japan"
+      },
+      "sourceHash": "9751b287f8f143f77bb8622bac4e1cdb7afb68ea8f1374b2eab81c6593c6b71d",
+      "aiReview": {
+        "score": 80,
+        "comments": {
+          "zh-CN": "俯拍让花朵铺满画面，大小错落的花冠形成鲜明的节奏，四边被截断的花朵让花丛仿佛还在画外延伸。柔和的光线保留了花瓣的细脉和从白色花心到蓝色边缘的渐变，深绿叶片衬得蓝色更鲜明。整片花丛很有吸引力，但亮度和大小相近的花朵遍布画面，视线扫过之后很难找到落点。最值得改进的是调整取景，让一小簇花紧邻较暗的叶隙，形成更明确的视觉重心，同时保留满幅花海的感觉。",
+          "en": "The overhead framing fills the image with flowers. Blossoms of varying sizes create a distinct rhythm, and those cut by the edges make the patch feel as though it continues beyond the frame. Soft light preserves the fine petal veins and the gradation from white centers to blue rims, while dark green foliage makes the blues stand out. The mass of flowers draws the eye in, but so many blooms are similar in size and brightness that it’s hard to find a place for the eye to settle. The most worthwhile improvement would be to reframe around a small cluster beside a darker gap in the foliage, giving the eye a clearer landing point while preserving the feeling of flowers filling the frame.",
+          "ja": "真上から花で画面を埋め、大きさの異なる花がリズムを生んでいます。四辺で見切れた花からは、花の群れが画面の外まで続いているように感じられます。柔らかな光が花びらの細かな筋と、白い中心から青い縁へのグラデーションを残し、濃い緑の葉が青を引き立てています。花の群れ全体には目を引く力がありますが、明るさも大きさも似た花が画面全体に散らばり、視線の落ち着く場所が見つかりにくいです。最も改善したいのはフレーミングです。葉の間の暗い隙間に接する小さな花のまとまりを軸に構図を組むと、花が画面いっぱいに広がる印象を保ちながら、視線の落ち着く場所をつくれます。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "7f28cd025f36355efff0041687bd213fb632e7c1ba9cdbe0725af164427379b1",
+        "evaluatedAt": "2026-12-07T16:20:10.676Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-4_japan_ibaraki/00006.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "ネモフィラ"
+      }
+    }
+  ]
+}

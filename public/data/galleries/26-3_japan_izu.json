@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "id": "26-3_japan_izu",
+  "title": "26.3_japan_izu",
+  "photos": [
+    {
+      "id": "26-3_japan_izu-f7d98b3a8f58",
+      "title": "夕日@千貫門",
+      "description": "夕日@千貫門",
+      "takenAt": "26.3.22",
+      "tags": [
+        "japan",
+        "ocean",
+        "sunset"
+      ],
+      "location": {
+        "label": "静冈县 松崎町 千貫門",
+        "latitude": 34.7191369,
+        "longitude": 138.742497,
+        "country": "japan"
+      },
+      "sourceHash": "f7d98b3a8f58a374ddb9b3cc6bcf6b4b91c8f1f696a37e847e995e95d5e5521a",
+      "aiReview": {
+        "score": 88,
+        "comments": {
+          "zh-CN": "太阳恰好贴着海蚀拱门的内缘，形成清晰的星芒，把岩洞变成了画面最鲜明的焦点。右侧厚重的岩体与左侧开阔的海天形成平衡，斜入画面的浪线把视线从卵石滩带向水面的金色倒影。天空从淡紫过渡到桃色，衬出暖金色的反光，远处的宁静与近处浪花的动感也让画面更有感染力。最值得改进的是略微裁掉顶部的一部分天空。上方留白稍多，适度收紧能让拱门与倒影的联系更集中，同时保留左侧的开阔感。",
+          "en": "The sun catches the inner edge of the sea arch at just the right moment, turning the opening into a striking focal point with a crisp starburst. The open sea and sky on the left balance the weight of the rock on the right, while the diagonal surf leads the eye from the pebble beach toward the golden reflection. The lavender-to-peach sky sets off that warm light, and the movement of the foreground waves gives the quiet horizon more emotional pull. The most worthwhile improvement would be a modest crop from the top. There’s slightly too much empty sky overhead, and trimming it would bring the arch and reflection into closer visual focus while preserving the openness on the left.",
+          "ja": "太陽が海食洞門の内縁にちょうどかかり、くっきりとした光芒が開口部を強い視線の焦点にしています。右側の岩の重厚感を左側の開けた海と空が受け止め、斜めに走る波打ち際が、玉石の浜から水面の金色の反射へと視線を導きます。淡い紫から桃色へ移ろう空が暖かな反射光を引き立て、静かな水平線に手前の波の動きが加わることで、余韻のある一枚になっています。最も改善の余地があるのは、上部の空を少しだけ切り詰めることです。上の余白がやや広いので、軽くトリミングすると、左側の開放感を保ちながら、洞門と反射光のつながりがより際立ちます。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "d5d245f354e09ce5a56982a4a335415cb48f5726a81dc6660063131ef4a018b1",
+        "evaluatedAt": "2026-12-07T16:46:47.686Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-3_japan_izu/00002.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "夕日@千貫門"
+      }
+    },
+    {
+      "id": "26-3_japan_izu-f82fb8cb40ee",
+      "title": "愛の鐘と銀河",
+      "description": "愛の鐘 モニュメント@ユウスゲ公園",
+      "takenAt": "26.3.23",
+      "tags": [
+        "japan",
+        "astrophotography"
+      ],
+      "location": {
+        "label": "静冈县 南伊豆町 ユウスゲ公園",
+        "latitude": 34.6074119,
+        "longitude": 138.8283277,
+        "country": "japan"
+      },
+      "sourceHash": "f82fb8cb40ee6576b25d7f50508bf41c0d4b335606e672cd00eab9bf04d36797",
+      "aiReview": {
+        "score": 82,
+        "comments": {
+          "zh-CN": "偏左的石环和悬钟，与右上方银河最明亮的一段形成有力的对角呼应。低机位放大了石环，让星空有了尺度感，也让这处夜景有了鲜明的辨识度。左侧天空的冷蓝过渡到银河的暖褐与淡紫，色彩克制，银河的暗尘带依然清晰，画面有一种安静的开阔感。最值得改进的是前景的明暗层次。钟身和石环内缘在阴影里略显含混，环内地平线上的紫白灯点反而更先抓住视线。后期可以轻提钟身和石环内缘的亮度，同时压低那几处灯点，让视线从钟自然移向银河。",
+          "en": "The stone ring and hanging bell on the left form a strong diagonal with the brightest stretch of the Milky Way in the upper right. The low viewpoint makes the ring feel monumental, giving the sky a sense of scale and the nightscape a distinct identity. Cool blues on the left give way to warm browns and faint violets in the Milky Way. The restrained color and clearly visible dust lanes give the scene a quiet sense of space. The biggest improvement would come from refining the foreground tones. The bell and inner rim recede into shadow, while the purple-white lights on the horizon inside the ring catch the eye first. Gently lifting the bell and inner rim and dimming those lights would let the eye move naturally from the bell to the Milky Way.",
+          "ja": "左寄りの石の輪とそこに吊られた鐘が、右上の天の川で最も明るい部分と対角線上で呼応しています。低い視点から石の輪を大きく写すことで、星空のスケールが伝わり、この夜景ならではの個性も生まれています。左側の冷たい青から、天の川の温かみのある褐色や淡い紫への移ろいは控えめで、暗黒帯もはっきり見え、静かな広がりを感じさせます。最も改善の余地があるのは、手前の明暗です。鐘と輪の内縁は影に沈みがちで、輪の中に見える地平線の紫がかった白い灯りに先に目が向きます。鐘と内縁をわずかに明るくし、灯りを抑えると、視線が鐘から天の川へ自然に流れます。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "63890047c27d7ea73ce407c86dce9b272ffe32b6fa080017bd83b98d1acb0836",
+        "evaluatedAt": "2026-12-07T16:47:04.989Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-3_japan_izu/00003.jpg",
+        "width": 1920,
+        "height": 1319,
+        "alt": "愛の鐘と銀河"
+      }
+    },
+    {
+      "id": "26-3_japan_izu-e84450d61305",
+      "title": "銀河の下の灯台",
+      "description": "春の天の川@爪木埼灯台",
+      "takenAt": "26.3.23",
+      "tags": [
+        "japan",
+        "astrophotography"
+      ],
+      "location": {
+        "label": "静冈县 下田市 爪木埼灯台",
+        "latitude": 34.658928,
+        "longitude": 138.9866745,
+        "country": "japan"
+      },
+      "sourceHash": "e84450d6130587525401eb3f89939c3a3d425e5ca5f7066b62acbb140a041f72",
+      "aiReview": {
+        "score": 87,
+        "comments": {
+          "zh-CN": "小径把视线引向画面中央的灯塔，斜贯夜空的银河则打破了构图的对称感。灯塔的光束让白塔在密集的星点间依然醒目。冷蓝的夜空、地平线淡淡的粉紫和银河核心的暖色过渡自然，保留了海边夜色的静谧。前景的人影为灯塔提供了尺度参照，也让辽阔的星空更有感染力。最值得改进的是压低小径上的红光。它在暗处格外扎眼，稍微减弱就能保留人物的存在感，让视线更顺畅地沿着小径走向灯塔。",
+          "en": "The path leads the eye to the centered lighthouse, while the Milky Way cuts diagonally across the sky and breaks the symmetry. The beacon’s beams keep the white tower prominent against the dense star field. The cool blue sky, faint pink-violet horizon, and warmer galactic core blend naturally, preserving the quiet of the coast at night. The foreground figure gives the tower a sense of scale and makes the expanse of sky more striking. The most worthwhile improvement would be to tone down the red spill on the path. It stands out sharply in the dark, and reducing it slightly would keep the figure visible while letting the eye travel more smoothly toward the lighthouse.",
+          "ja": "小道が画面中央の灯台へと視線を導き、夜空を斜めに横切る天の川が構図の対称性を崩しています。灯台の光の筋が、無数の星を背景に白い塔を際立たせています。夜空の青、水平線の淡い赤紫、天の川の中心部の暖色が自然につながり、夜の海辺の静けさが伝わります。手前の人物は灯台の大きさを伝え、星空の広がりをいっそう印象づけています。最も改善したいのは、小道に漏れた赤い光です。暗い前景の中でひときわ目を引くので、少し抑えると、人物の存在感を残しつつ、視線がより自然に灯台へ向かいます。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "90a7aac0877de7361f15b3b935d5b219712579eaadef5c97f20c00fed24f97a7",
+        "evaluatedAt": "2026-12-07T16:47:20.025Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-3_japan_izu/00004.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "銀河の下の灯台"
+      }
+    },
+    {
+      "id": "26-3_japan_izu-69a41abccfb9",
+      "title": "海上の日の出",
+      "description": "日の出@恵比須島",
+      "takenAt": "26.3.23",
+      "tags": [
+        "japan",
+        "ocean",
+        "dawn-glow"
+      ],
+      "location": {
+        "label": "静冈县 下田市 恵比須島",
+        "latitude": 34.6511705,
+        "longitude": 138.9650774,
+        "country": "japan"
+      },
+      "sourceHash": "69a41abccfb94358fbe63051f86f8ccdffcc8b30496f35b7aeb5722003a47b8a",
+      "aiReview": {
+        "score": 81,
+        "comments": {
+          "zh-CN": "竖幅把天空、海面和礁石分出清晰的层次。太阳偏右，船身略偏左，两者形成一条自然的对角线，船尾的水痕也给安静的画面添了一点动感。珊瑚粉的天空与偏冷的蓝灰色海面相衬，逆光勾出船身和桅杆的轮廓，让小船在明亮的太阳之下依然有分量。最值得改进的是前景。礁石间那块浅色物体在暗部格外显眼，容易把视线从船上拉走。拍摄时稍微调整机位，让它避开画面，同时保留礁石的层次，会让这张照片的宁静感更完整。",
+          "en": "The vertical frame gives the sky, sea, and rocks distinct layers. The sun sits to the right and the boat slightly to the left, forming a natural diagonal, while the wake brings a little motion to an otherwise quiet scene. The coral-pink sky plays against the cooler blue-gray water, and the backlight outlines the hull and mast, giving the boat presence beneath the bright sun. The foreground is where the image could most improve. A pale object stands out among the dark rocks and pulls the eye away from the boat. A slight shift in viewpoint to leave it out while keeping the layers of rock would preserve the scene’s sense of calm.",
+          "ja": "縦位置の構図で、空、海、岩場の重なりがはっきりと伝わります。右寄りの太陽とやや左寄りの船が自然な対角線をつくり、船の引き波が静かな画面にわずかな動きを添えています。コーラルピンクの空は青みがかった灰色の海とよく響き合い、逆光が船体とマストの輪郭を浮かび上がらせることで、明るい太陽の下でも船に存在感があります。最も改善の余地があるのは手前です。暗い岩の間にある白っぽい物が目立ち、船から視線をそらします。岩場の重なりを残しつつ、その物が画面に入らないよう撮影位置を少しずらすと、情景の静けさがより伝わります。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "0f1b5aa8eb25898f977c7f6f72849256cec56d90bba4d2d8e7161a812c819b54",
+        "evaluatedAt": "2026-12-07T16:47:36.281Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-3_japan_izu/00005.jpg",
+        "width": 1203,
+        "height": 1920,
+        "alt": "海上の日の出"
+      }
+    },
+    {
+      "id": "26-3_japan_izu-b0202dd58495",
+      "title": "海上の日の出",
+      "description": "日の出@恵比須島",
+      "takenAt": "26.3.23",
+      "tags": [
+        "japan",
+        "ocean",
+        "dawn-glow"
+      ],
+      "location": {
+        "label": "静冈县 下田市 恵比須島",
+        "latitude": 34.6511705,
+        "longitude": 138.9650774,
+        "country": "japan"
+      },
+      "sourceHash": "b0202dd584957cb4eeb6a83dfd4d8e2dbfd390e8809a310e1ad3bfc4a6a47a6f",
+      "aiReview": {
+        "score": 83,
+        "comments": {
+          "zh-CN": "太阳与海面上的倒影在竖幅中形成一条明亮的中轴。飞鸟恰好出现在太阳左下方，清楚的剪影和下压的双翼打破了对称，也为静谧的海景增添了动感。饱和的橙色从太阳周围的亮橙过渡到地平线附近的深橙，与水面细碎的反光相呼应，黑色礁石则稳住了前景。最值得改进的是顶部留白。可以试着从上方略裁一点，让飞鸟和太阳的呼应更紧凑，同时保留下方完整的反光。光线和飞鸟入画的时机让照片有很强的感染力，但顶部的空白略微削弱了这个瞬间的张力。",
+          "en": "The sun and its reflection form a bright central axis in the vertical frame. The bird sits just below and to the left of the sun, its clear silhouette and downstroke breaking the symmetry and bringing movement to the quiet seascape. The saturated orange deepens toward the horizon and carries into the flecks of light on the water, while the black rocks anchor the foreground. The main improvement would be to trim a little from the top. That would tighten the grouping of the bird and sun while preserving the full reflection below. The light and the timing of the bird’s passage give the image real impact, though the extra space at the top slightly dilutes the tension of the moment.",
+          "ja": "太陽と海面の反射が、縦構図の中央に明るい軸をつくっています。太陽の左下を飛ぶ鳥は、翼を振り下ろした姿がシルエットではっきりと見え、対称性を崩して静かな海景に動きを添えています。鮮やかなオレンジは地平線に向かって深まり、水面の細かなきらめきにも受け継がれています。黒い岩場が手前を引き締めているのも効果的です。いちばん見直したいのは上部の余白です。上端を少し詰めると、下の反射をすべて残しながら、鳥と太陽のまとまりがよくなりそうです。光と鳥を捉えたタイミングが強い印象を残す一方、上部の余白がその瞬間の緊張感をわずかに弱めています。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "f1ab62d6e7250f89ede47bf21d39203d450d322c51f2c6f797b7b8f74e814b89",
+        "evaluatedAt": "2026-12-07T16:47:52.852Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-3_japan_izu/00006.jpg",
+        "width": 1440,
+        "height": 1920,
+        "alt": "海上の日の出"
+      }
+    }
+  ]
+}
