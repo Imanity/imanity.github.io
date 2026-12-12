@@ -1,0 +1,847 @@
+{
+  "version": 1,
+  "id": "26-5_japan_miyako",
+  "title": "26.5_japan_miyako",
+  "photos": [
+    {
+      "id": "26-5_japan_miyako-61097c5fe991",
+      "title": "猫",
+      "description": "猫@宫古岛",
+      "takenAt": "26.5.1",
+      "tags": [
+        "japan",
+        "animals"
+      ],
+      "location": {
+        "label": "冲绳县 宫古岛市 宮古サンセットビーチ",
+        "latitude": 24.7962019,
+        "longitude": 125.2577019,
+        "country": "japan"
+      },
+      "sourceHash": "61097c5fe991ba41fca547ccdc8f3b83d14f49f330d4a2387c9a11d6c5bd9d95",
+      "aiReview": {
+        "score": 80,
+        "comments": {
+          "zh-CN": "橘白猫迈步向镜头走来，竖起的尾巴撑起了竖幅构图，专注的眼神让这个寻常瞬间有了张力。柔和的光线保留了毛发和沙地的纹理，暖橘色在偏冷的浅色沙地和深绿叶片之间很醒目。最值得改进的是前景的比例。画面下方大面积虚化的沙地削弱了猫迎面走来的冲击力。底边略裁一些，给前爪留出余地，视线就能更快落到猫的眼睛上。",
+          "en": "The orange-and-white cat strides toward the camera, its raised tail making good use of the vertical frame and its intent gaze giving an everyday moment some tension. Soft light preserves texture in the fur and sand, and the warm orange stands out against the cool pale sand and dark green leaves. The foreground is where the composition could improve most. The broad stretch of blurred sand at the bottom softens the impact of the cat’s approach. A modest crop from the bottom would bring the eye to the cat’s gaze sooner while leaving room in front of its paws.",
+          "ja": "カメラに向かって歩く茶白の猫は、ぴんと立てたしっぽが縦構図によく収まり、真剣なまなざしが何気ない一瞬に緊張感を与えています。柔らかな光が毛並みと砂の質感を残し、温かみのあるオレンジ色が、ひんやりとした淡い砂や深緑の葉を背景に際立ちます。最も改善の余地があるのは、手前の砂の分量です。画面下に広がるぼけた砂が、猫がこちらへ迫ってくる印象を弱めています。前足の先に余白を残しつつ下端を少し切り詰めると、猫の目に視線が向かいやすくなります。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "bd83bd8bafef190183c1949dbba0fcdb3723413d31ceec9b176b54b609100559",
+        "evaluatedAt": "2026-12-12T18:13:24.349Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-5_japan_miyako/00001.jpg",
+        "width": 1371,
+        "height": 1920,
+        "alt": "猫"
+      }
+    },
+    {
+      "id": "26-5_japan_miyako-5d9719434d0a",
+      "title": "佐良浜漁港",
+      "description": "佐良浜漁港@宫古岛",
+      "takenAt": "26.5.2",
+      "tags": [
+        "japan",
+        "ocean",
+        "island"
+      ],
+      "location": {
+        "label": "冲绳县 宫古岛市 佐良浜漁港",
+        "latitude": 24.8419018,
+        "longitude": 125.2127695,
+        "country": "japan"
+      },
+      "sourceHash": "5d9719434d0aa2ad673e8d665e17979a97871b853618996af885258015ef13d1",
+      "aiReview": {
+        "score": 78,
+        "comments": {
+          "zh-CN": "一排渔船贯穿画面，层层叠叠的坡上民居和左侧的铁塔打破了横向构图的单调。明亮的直射光让船身和建筑的细节清晰可见，也让阴影略显生硬。青蓝色的海面与白色船身、浅色民居相衬，带出渔港晴日的清爽气息。整排船有节奏感，但视线扫过港口后缺少一个明确的落点。最值得尝试的是换个机位，让右侧的大船与相邻船只在画面中拉开一点距离，借它醒目的船首聚拢视线，同时保留港口的横向层次。",
+          "en": "The row of fishing boats carries the eye across the frame, while the stepped hillside homes and the tower on the left break up the horizontal composition. Bright, direct light brings out detail in the boats and buildings, though the shadows are a little harsh. The blue-green water sets off the white hulls and pale houses, giving the harbor a crisp, sunny feel. The boats create a pleasing rhythm, but the eye has no clear place to settle after scanning the waterfront. The most worthwhile change would be to shift the viewpoint so the large boat on the right has a little more separation from its neighbors. Its prominent bow could anchor the image while preserving the harbor’s horizontal layers.",
+          "ja": "漁船の列が画面を横切るように視線を導き、斜面に段々と並ぶ家々と左側の鉄塔が、横長の構図に変化をつけています。明るい直射光で船体や建物の細部がよく見える一方、影はやや硬めです。青緑の海に白い船体と淡い色の家々が映え、晴れた漁港の爽やかさが伝わります。船の並びにはリズムがありますが、港を見渡したあとに視線が落ち着く場所が曖昧です。最も試す価値があるのは、撮影位置をずらし、右側の大きな船と隣の船との間に画面上でもう少し間隔をつくることです。港の横方向の重なりを残しながら、目を引く船首を視線の拠り所にできます。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "ef5f18d46ca89aa6bd82db2d8c6fa27e54cc38f51b9e4a6f16d247fa0ed2ef01",
+        "evaluatedAt": "2026-12-12T18:13:59.154Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-5_japan_miyako/00003.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": "佐良浜漁港"
+      }
+    },
+    {
+      "id": "26-5_japan_miyako-2910231c83a9",
+      "title": "シンビジ",
+      "description": "シンビジ@宫古岛",
+      "takenAt": "26.5.2",
+      "tags": [
+        "japan",
+        "ocean",
+        "island"
+      ],
+      "location": {
+        "label": "冲绳县 宫古岛市 シンビジ",
+        "latitude": 24.8617619,
+        "longitude": 125.175004,
+        "country": "japan"
+      },
+      "sourceHash": "2910231c83a934852559c9c650cce65701faee5d7c4a422ef6614954f15cc7af",
+      "aiReview": {
+        "score": 81,
+        "comments": {
+          "zh-CN": "两侧粗粝的岩石把视线引向开阔的海面，前景露出水面的礁石又给目光一个落点，让画面从清浅的近水到远处的白浪有清楚的层次。直射阳光照出海底和细密的水纹，浅水的青绿过渡到远海的深蓝，色彩鲜明，也把海水的通透感表现得很具体。最值得改进的是右侧岩石的视觉重量。它占据的面积较大，最暗处几乎看不到纹理，容易把视线从明亮的浅水拉向画面边缘。拍摄时可以微调机位，让右侧岩石少占一点画面，同时保留两侧岩石的框景作用。清澈的海水和粗粝的岩石形成了有感染力的对照，右侧的大片暗部则削弱了画面的平衡。",
+          "en": "Rugged rock on both sides guides the eye toward open water, while the foreground outcrop gives it a place to land. There’s a clear sense of depth from the transparent shallows to the distant white breakers. Direct sunlight reveals the seabed and fine patterns of rippling light, and the shift from turquoise shallows to deep blue makes the water’s clarity tangible. The biggest improvement would be to reduce the visual weight of the rock on the right. It takes up a large area, and its darkest parts show almost no texture, pulling attention from the luminous shallows toward the edge. A small shift in camera position could give that rock less space while preserving the frame formed by both sides. The contrast between clear water and rough stone gives the image real impact, while the heavy shadow on the right weakens its balance.",
+          "ja": "左右のごつごつした岩が視線を開けた海へ導き、手前で水面から突き出た岩が視線のよりどころになっています。透き通った浅瀬から遠くの白波まで、奥行きがはっきりと感じられます。直射日光が海底と細かな光の揺らぎを浮かび上がらせ、浅瀬の青緑から沖の深い青へと移る鮮やかな色合いが、水の透明感を伝えています。いちばん改善したいのは、右側の岩の存在感です。画面に占める面積が大きく、最も暗い部分では岩の質感がほとんど見えないため、明るい浅瀬から画面の端へ視線が引かれます。撮影位置を少しずらし、左右の岩で海を囲む構図を保ちながら、右の岩が入る範囲を狭めるとよいでしょう。澄んだ海と荒々しい岩肌の対比には見応えがあり、右側の大きな暗部が画面のバランスを弱めています。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "70915617f292762fe0641f8b5efca117fcac56c400f5c5c9b2d1e493efd15fbb",
+        "evaluatedAt": "2026-12-12T18:14:18.684Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-5_japan_miyako/00004.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "シンビジ"
+      }
+    },
+    {
+      "id": "26-5_japan_miyako-29ca3100f7f9",
+      "title": "蝶",
+      "description": "蝶@宫古岛",
+      "takenAt": "26.5.6",
+      "tags": [
+        "japan",
+        "butterfly"
+      ],
+      "location": {
+        "label": "冲绳县 宫古岛市 西平安名崎",
+        "latitude": 24.9096757,
+        "longitude": 125.2570796,
+        "country": "japan"
+      },
+      "sourceHash": "29ca3100f7f948e6defa2654d89b4c0e52927c42b7f83c357e6215c75604b1a0",
+      "aiReview": {
+        "score": 82,
+        "comments": {
+          "zh-CN": "右侧蝴蝶高举的翅膀与左侧高低错落的花朵形成呼应。花茎把视线引向蝴蝶与花心相接的位置，让这个瞬间有了动感。日光照出了深色翅膀的纹理，橙红色的腹部在柔和的绿色背景前格外醒目。最值得改进的是白花的高光。几片花瓣亮得几乎看不出纹理，左侧的亮花也分走了对蝴蝶的注意力。拍摄时稍微降低曝光，有助于保留花瓣层次，让视线更集中在蝴蝶身上。",
+          "en": "The butterfly’s raised wing on the right is balanced by the staggered blossoms on the left. The stems lead the eye to where the butterfly meets the flower’s center, giving the moment a sense of movement. Sunlight reveals the texture of the dark wing, and the orange-red abdomen stands out against the soft green background. The white-petal highlights are the main area for improvement. Several petals are bright enough to lose most of their texture, and the bright flowers on the left pull attention away from the butterfly. A slightly lower exposure at capture would help retain petal detail and keep the eye on the butterfly.",
+          "ja": "右側で高く立ち上がる蝶の翅と、左側に高さを変えて咲く花が、画面のバランスを取っています。茎をたどると、蝶が花の中心に触れるところへ自然に視線が導かれ、その瞬間の動きが伝わります。日差しが暗い翅の質感を浮かび上がらせ、やわらかくぼけた緑の背景に赤橙色の腹部がよく映えています。最も改善したいのは、白い花びらのハイライトです。何枚かの花びらは明るすぎて質感がほとんど見えず、左側の明るい花にも視線が引かれます。撮影時に露出を少し抑えると、花びらの階調が残り、蝶に視線が集まりやすくなります。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "4d83a6818604cf185e351982a80a7e9dd29b3e77e59b1f91c4fe2eae2db16337",
+        "evaluatedAt": "2026-12-12T18:14:34.798Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-5_japan_miyako/00005.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "蝶"
+      }
+    },
+    {
+      "id": "26-5_japan_miyako-05cbb1596bc5",
+      "title": "ヤドカリ",
+      "description": "ヤドカリ@宫古岛",
+      "takenAt": "26.5.2",
+      "tags": [
+        "japan",
+        "animals"
+      ],
+      "location": {
+        "label": "冲绳县 宫古岛市 渡口の浜",
+        "latitude": 24.8121253,
+        "longitude": 125.1795101,
+        "country": "japan"
+      },
+      "sourceHash": "05cbb1596bc56f3d0885e996aa32948f97928410ebe690d3860a5f40a781b05e",
+      "aiReview": {
+        "score": 81,
+        "comments": {
+          "zh-CN": "低机位让视线贴近沙面，略偏右的寄居蟹左侧留有余地，接住了触角伸出的方向。柔和的光线保留了沙粒、蟹钳和壳纹的质感，浅米色的沙与深褐、灰白相间的壳形成克制而清楚的对比。探出的眼柄和细长的触角给安静的画面添了一点试探般的动势。最值得改进的是裁掉少量上方的沙面。左侧的留白有方向感，上方大面积虚化的沙地则稍微削弱了那一瞬的吸引力。",
+          "en": "The low viewpoint brings us down to the sand, and placing the hermit crab just right of center gives its antennae room to extend left. Soft light preserves the texture of the sand, claw, and shell, while the pale beige sand sets off the shell’s dark brown and gray-white pattern without overpowering it. The peeking eyestalks and fine antennae give the quiet frame a sense of tentative movement. The most worthwhile improvement would be a modest crop from the top. The space on the left gives the composition direction, while the broad stretch of blurred sand above slightly weakens the pull of that small gesture.",
+          "ja": "低い視点で砂浜に目線が近づき、中央よりやや右に置かれたヤドカリの左側には、触角が伸びる方向に余白があります。柔らかな光が砂粒やハサミ、貝殻の模様の質感を残し、淡いベージュの砂が、殻の濃い茶色と灰白色の模様を穏やかに引き立てています。のぞいた目と細い触角が、静かな画面に、そっと様子をうかがうような動きを添えています。いちばん改善したいのは、上部の砂地を少し切り詰めることです。左の余白には視線を導く役割があり、上に広がるぼけた砂地は、その小さなしぐさの印象をやや弱めています。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "9a459c8f5747fcbcbab764816265d971531f1a152f92ea2e36e1ce39cdc260df",
+        "evaluatedAt": "2026-12-12T18:15:37.106Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-5_japan_miyako/00009.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "ヤドカリ"
+      }
+    },
+    {
+      "id": "26-5_japan_miyako-326cdb90f89d",
+      "title": "洞窟",
+      "description": "成川井",
+      "takenAt": "26.5.6",
+      "tags": [
+        "japan"
+      ],
+      "location": {
+        "label": "冲绳县 宫古岛市 成川井",
+        "latitude": 24.8358653,
+        "longitude": 125.28947,
+        "country": "japan"
+      },
+      "sourceHash": "326cdb90f89d346e9fac98c20da59d9124e8d3b38a8dbc0bc1baed0f183ba812",
+      "aiReview": {
+        "score": 82,
+        "comments": {
+          "zh-CN": "幽暗而参差的洞顶自然框住被逆光照亮的绿植，垂落的细根把视线从洞口引向地面，让人真切感到自己正站在洞里向外望。岩壁和洞底的暗部仍保留着湿润的质感，鲜亮的绿与沉静的岩石褐色相衬，让洞内外的反差很有感染力。最值得改进的是压低洞口上方那片近乎纯白的高光。它比下方舒展的蕨叶更抢眼，削弱了主体的凝聚力。适度压住那片亮部，视线会更容易停留在岩石与绿意交接的地方。",
+          "en": "The dark, jagged cave ceiling frames the backlit foliage, and the dangling roots draw the eye from the opening down to the floor. It feels like standing inside the cave and looking out. The shadowed walls and floor retain a damp texture, while vivid greens against muted rock browns make the transition from cave to daylight striking. The biggest improvement would be to tame the near-white highlight at the top of the opening. It pulls attention away from the spreading fern below and weakens the focal point. A gentler highlight would let the eye linger where rock meets greenery.",
+          "ja": "暗くギザギザした洞窟の天井が、逆光に浮かぶ緑を自然に縁取り、垂れ下がる細い根が入り口から足元へと視線を導きます。洞窟の中に立って外を眺めているような臨場感があります。岩壁や床の暗部には湿り気を感じさせる質感が残り、鮮やかな緑と落ち着いた岩の茶色の対比が、洞内から外の光へ移る境目を印象づけています。いちばん改善したいのは、入り口上部の白に近いハイライトです。その下で葉を広げるシダよりも目を引き、視線の焦点がぼやけています。そこの明るさを少し抑えると、岩と緑が接するあたりに自然と目がとどまります。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "6f2e92f039f301e1d311f5d41f5252b95d3d064791a0d22990bd20a5de01f5e0",
+        "evaluatedAt": "2026-12-12T18:15:52.557Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-5_japan_miyako/00010.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "洞窟"
+      }
+    },
+    {
+      "id": "26-5_japan_miyako-a10e53ee06be",
+      "title": "蝶",
+      "description": "蝶@宫古岛",
+      "takenAt": "26.5.6",
+      "tags": [
+        "japan",
+        "butterfly"
+      ],
+      "location": {
+        "label": "冲绳县 宫古岛市 間那津ビーチ",
+        "latitude": 24.8626088,
+        "longitude": 125.284524,
+        "country": "japan"
+      },
+      "sourceHash": "a10e53ee06be89169cbb4a990df76925ce01254778f942ab83af40c61c51c84d",
+      "aiReview": {
+        "score": 81,
+        "comments": {
+          "zh-CN": "蝴蝶的侧面轮廓清晰，翅脉、白斑和弯曲的口器都经得起细看。两朵粉花形成一条轻微上扬的斜线，右侧的留白也顺着蝴蝶的朝向展开。明亮的自然光保留了深色翅膀的纹理，却让浅粉色花瓣的高光少了些层次。黑翅、粉花和鲜绿背景的对比很鲜明，让这个短暂的取食瞬间既有生气，又有几分安静。最值得改进的是左侧的大片亮斑。它虽然已经虚化，仍会把视线从蝴蝶身上拉走。略收紧左侧取景，可以让注意力更集中在蝴蝶和花上。",
+          "en": "The butterfly’s profile is crisp, and the wing veins, white spots, and curved proboscis reward a closer look. The two pink blooms form a gently rising diagonal, while the open space on the right follows the direction the butterfly faces. Bright natural light preserves texture in the dark wings but flattens some of the detail in the pale pink petal highlights. The contrast between the black wings, pink flowers, and vivid green background gives this brief feeding moment a lively yet quiet feel. The most worthwhile improvement is to reduce the large bright patch on the left. Even out of focus, it pulls the eye away from the butterfly. A slightly tighter frame on that side would keep attention on the butterfly and the flowers.",
+          "ja": "チョウの横姿がくっきりと写り、翅脈や白い斑点、弧を描く口吻までじっくり見たくなります。ピンクの花二輪が緩やかな右上がりの線をつくり、チョウが向く右側には余白があります。明るい自然光の下でも黒い翅の質感は残っていますが、淡いピンクの花びらは明るい部分の階調がやや乏しくなっています。黒い翅とピンクの花、鮮やかな緑の背景の対比が、蜜を吸うひとときに生き生きとした印象と静けさをもたらしています。最も改善したいのは、画面左側の大きな明るい部分です。ぼけていてもチョウから視線をそらすため、左側を少し切り詰めると、チョウと花に視線が集まりやすくなります。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "2d27736f735dcf0b29c935fa85cdd9ee741d190503434ba6e6921cf0eeaa5e78",
+        "evaluatedAt": "2026-12-12T18:16:09.858Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-5_japan_miyako/00011.jpg",
+        "width": 1920,
+        "height": 1440,
+        "alt": "蝶"
+      }
+    },
+    {
+      "id": "26-5_japan_miyako-b26d0910078e",
+      "title": "ヤドカリ",
+      "description": "ヤドカリ@宫古岛",
+      "takenAt": "26.5.6",
+      "tags": [
+        "japan",
+        "animals"
+      ],
+      "location": {
+        "label": "冲绳县 宫古岛市 西平安名崎",
+        "latitude": 24.9096757,
+        "longitude": 125.2570796,
+        "country": "japan"
+      },
+      "sourceHash": "b26d0910078ea98eba74ba149fb9545beaa28ffce1c7553e790c944d55897a0c",
+      "aiReview": {
+        "score": 82,
+        "comments": {
+          "zh-CN": "贴近地面的视角让寄居蟹显得颇有分量。主体略偏右，左侧的留白顺着触角伸出的方向展开，给画面带来动势。侧光勾勒出螺壳的层层纹路和蟹钳的颗粒质感，暗绿的背景也衬出了蟹身的砖红和壳的乳白。最值得改进的是眼睛附近的光线。眼柄和面部落在阴影里，视线容易停在最亮的螺壳上。稍微提亮眼周的阴影，就能保留壳的立体感，同时让观者更容易与这只寄居蟹的目光相遇。",
+          "en": "The ground-level viewpoint gives the hermit crab a strong presence. It sits just right of center, with room on the left for its antennae to reach into, giving the frame a sense of movement. Side light brings out the ridges of the spiral shell and the pebbled texture of the claw, while the dark green background sets off the brick-red body and creamy shell. The biggest improvement would be to lift the shadows gently around the eyes. The eye stalks and face are shaded, so the gaze tends to settle on the brightest part of the shell. A small local adjustment would preserve the shell’s depth and make it easier to meet the crab’s gaze.",
+          "ja": "地面すれすれの視点が、ヤドカリに確かな存在感を与えています。画面の中央よりやや右に構え、触角が伸びる左側に余白を取ったことで、動きが感じられます。横からの光は巻き貝の殻の筋やハサミの粒立ちを浮かび上がらせ、背景の深い緑が体の赤褐色と殻の乳白色を引き立てています。いちばん改善の余地があるのは、目元の明るさです。目の柄と顔が陰に入っているため、視線は殻の最も明るい部分に留まりがちです。目元の影を少しだけ明るくすると、殻の立体感を保ちながら、ヤドカリの目にも自然と視線が向くでしょう。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "13dcb56b4f825322f4ee4e6ce46906fe1695f655f4e27927c4bad0c06713f1be",
+        "evaluatedAt": "2026-12-12T18:16:25.597Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-5_japan_miyako/00012.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "ヤドカリ"
+      }
+    },
+    {
+      "id": "26-5_japan_miyako-a97ace96d895",
+      "title": "宮古島の空撮",
+      "description": "伊良部大橋から見下ろす宮古島",
+      "takenAt": "26.5.1",
+      "tags": [
+        "japan",
+        "aerial",
+        "ocean",
+        "island"
+      ],
+      "location": {
+        "label": "冲绳县 宫古岛市",
+        "latitude": 24.7907086,
+        "longitude": 125.2406862,
+        "country": "japan"
+      },
+      "sourceHash": "a97ace96d895743e20fbdedfa2eb8e1d1d14b7ad93ec12a7005167ee0b94fa6e",
+      "aiReview": {
+        "score": 81,
+        "comments": {
+          "zh-CN": "跨海大桥从左下方斜切入画，把视线引向弧形白沙滩。近处的青绿浅滩、外海的深蓝和岸上的绿地层次分明。晴朗的日光照出了水下纹理，也让白沙格外醒目，但远处城区的光线略显平，削弱了纵深感。这张航拍最吸引人的地方，是桥的直线与海岸的曲线在开阔水面上形成的呼应。最值得改进的是从底部略裁一点，去掉贴近下缘的深色矩形痕迹，让视线更自然地沿桥走向海岸。",
+          "en": "The bridge enters diagonally from the lower left and leads the eye toward the crescent of white sand. The turquoise shallows, deep blue offshore water, and green shoreline form distinct layers. Clear daylight reveals texture beneath the water and makes the sand stand out, though the light on the distant town feels a little flat and reduces the sense of depth. The strongest feature of this aerial view is the interplay between the straight bridge and the curved coastline across the open water. The most effective improvement would be a slight crop from the bottom to remove the dark rectangular mark near the edge and let the eye follow the bridge more naturally toward shore.",
+          "ja": "左下から斜めに伸びる橋が、弧を描く白い砂浜へと視線を導きます。手前の青緑の浅瀬、沖合の深い青、陸の緑が、はっきりとした層をつくっています。晴天の光が海底の模様を浮かび上がらせ、白砂を際立たせていますが、遠くの街並みは光がやや平板で、奥行きが弱まっています。この空撮で最も印象的なのは、広い水面を背景に、橋の直線と海岸線の曲線が響き合うところです。いちばん効果的な改善は、下端を少しトリミングして縁近くの暗い四角い跡を取り除き、橋から海岸へと視線がより自然に流れるようにすることです。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "80b523a8a8db93ce89c12c82ddff6e74e2c409c55bf0e0f79e7ab202ad961d15",
+        "evaluatedAt": "2026-12-12T18:40:00.923Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-5_japan_miyako/00013.jpg",
+        "width": 1920,
+        "height": 1075,
+        "alt": "宮古島の空撮"
+      }
+    },
+    {
+      "id": "26-5_japan_miyako-5f8ee06edbad",
+      "title": "伊良部大橋",
+      "description": "伊良部大橋の空撮",
+      "takenAt": "26.5.1",
+      "tags": [
+        "japan",
+        "aerial",
+        "ocean",
+        "island"
+      ],
+      "location": {
+        "label": "冲绳县 宫古岛市 伊良部大橋",
+        "latitude": 24.7985783,
+        "longitude": 125.2408791,
+        "country": "japan"
+      },
+      "sourceHash": "5f8ee06edbad7f255a10b4c049e34843c160c54d722da2b110650b9ae72f6d83",
+      "aiReview": {
+        "score": 82,
+        "comments": {
+          "zh-CN": "大桥以微微上扬的斜线横贯画面，重复的桥墩带来节奏，几辆小车则让人感受到大桥的尺度。上方细白的沙洲与桥身呼应，柔和均匀的光线让水面波纹和水下纹理都清晰可辨。海水从明亮的青蓝过渡到深绿，既有层次，也让这张照片带有平静而鲜明的图形感。最值得改进的是下方偏暗的水面占比过大，视线离开桥后容易散开。略裁掉底部，可以保留海面的开阔感，同时让桥与沙洲的呼应更紧凑。",
+          "en": "The bridge rises gently across the frame. Its repeating piers set a rhythm, and the tiny cars give it scale. The thin white sandbar above echoes the bridge, while soft, even light keeps both the surface ripples and underwater textures visible. The shift from bright turquoise to deep green adds depth and gives the photograph a calm, graphic impact. The biggest opportunity is the lower portion, where the dark water takes up enough space for the eye to drift once it leaves the bridge. A modest crop from the bottom would preserve the sense of open water while tightening the relationship between the bridge and the sandbar.",
+          "ja": "橋がわずかに右上がりに画面を横切り、等間隔に並ぶ橋脚がリズムを生み、小さな車が橋のスケールを伝えています。上方の白く細い砂州が橋のラインに呼応し、柔らかく均一な光のおかげで、水面のさざ波と水中の模様がどちらもよく見えます。明るいターコイズから深い緑への移ろいが奥行きを生み、静けさの中にも構図の力強さが感じられます。最も改善の余地があるのは、画面下部の暗い海面の広さです。橋から視線が外れると、そのまま散漫になりがちです。下端を少し詰めれば、海の広がりを残しつつ、橋と砂州の呼応がより引き締まります。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "d82ce55b8006fa4a54963f9ad6d891309bc941705c3d437933167afc349a5989",
+        "evaluatedAt": "2026-12-12T18:40:16.887Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-5_japan_miyako/00014.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": "伊良部大橋"
+      }
+    },
+    {
+      "id": "26-5_japan_miyako-0df5ecb1b926",
+      "title": "シンビジの空撮",
+      "description": "シンビジの空撮",
+      "takenAt": "26.5.2",
+      "tags": [
+        "japan",
+        "aerial",
+        "ocean",
+        "island"
+      ],
+      "location": {
+        "label": "冲绳县 宫古岛市 シンビジ",
+        "latitude": 24.8617619,
+        "longitude": 125.175004,
+        "country": "japan"
+      },
+      "sourceHash": "0df5ecb1b926b4c5e5bcd43ad97819d5148f97e56c3b5a8bfa9fca6c7abd6d25",
+      "aiReview": {
+        "score": 82,
+        "comments": {
+          "zh-CN": "海岸线从右下方的巨石一路延伸到左上方的远岬，视线顺着崖脚深入画面，陡崖的高度和海岸的绵长都表现得很清楚。明亮的青蓝色海水与深绿的植被、灰黑的岩壁形成鲜明对比，近岸水下的斑驳纹理也让色彩更有层次。最值得改进的是光线。偏硬的日光让海面反光格外抢眼，近处崖壁的阴影却吞没了部分岩石纹理。若等到较柔和的侧光照上崖面再拍，岩壁的起伏会更清晰。画面的尺度感和色彩很有冲击力，光线却没有充分表现出主体的质感。",
+          "en": "The shoreline leads the eye from the boulders at lower right to the distant headland at upper left, conveying both the height of the cliffs and the length of the coast. Bright turquoise water contrasts sharply with the deep green vegetation and charcoal rock, while mottled patterns beneath the shallows add subtle variation to the color. The light is the main area for improvement. Hard daylight makes the glare on the water especially prominent, while shadows obscure some of the rock texture on the nearest cliff. Waiting for softer side light to reach the cliff face would give its contours more definition. The scale and color make the image striking, though the light leaves some of the subject’s texture hidden.",
+          "ja": "右下の巨岩から左上の遠い岬へと海岸線が視線を導き、崖の高さと海岸の長い連なりがよく伝わります。鮮やかなターコイズブルーの海は、深緑の植生や黒みがかった岩肌と鮮明な対比をなし、浅瀬の水底に見えるまだら模様が色彩に奥行きを加えています。最も改善の余地があるのは光です。硬い日差しで海面の反射がひときわ目立つ一方、手前の崖では影に岩肌の細部が埋もれています。柔らかな斜光が崖に当たるまで待って撮れば、岩壁の起伏がより明瞭に出るでしょう。スケール感と色彩には強いインパクトがありますが、光のために主題の質感を十分に描き切れていません。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "81a50768351ffebd6552fa2ea8a0927bb5dcfe8fcda2a367945df51d01b3d996",
+        "evaluatedAt": "2026-12-12T18:40:33.057Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-5_japan_miyako/00015.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "シンビジの空撮"
+      }
+    },
+    {
+      "id": "26-5_japan_miyako-4f31dca684b9",
+      "title": "伊良部大橋",
+      "description": "伊良部大橋の空撮",
+      "takenAt": "26.5.2",
+      "tags": [
+        "japan",
+        "aerial",
+        "ocean",
+        "island"
+      ],
+      "location": {
+        "label": "冲绳县 宫古岛市 伊良部大橋",
+        "latitude": 24.810421,
+        "longitude": 125.2183056,
+        "country": "japan"
+      },
+      "sourceHash": "4f31dca684b90dbe8f5a257322eb371298bfb43965f6a06b04f059a8377f6fd9",
+      "aiReview": {
+        "score": 83,
+        "comments": {
+          "zh-CN": "大桥从画面右下方切入，在远处隆起后向左弯去，视线自然随桥延伸到对岸。桥面上的小车提供了清晰的尺度参照。近处的青绿色浅滩与深蓝海面层次分明，明亮的日光也让桥身投在水上的阴影清晰可见。大桥鲜明的走向和开阔的海面让画面很有冲击力，但整体青蓝色略显浓重，连天空和远岸也染上了相近的色调。最值得改进的是稍微降低天空和远岸的青色饱和度，保留海水的鲜明层次，同时让远景更自然、更有纵深。",
+          "en": "The bridge enters from the lower right, rises in the distance, then bends left, naturally carrying the eye to the far shore. Tiny vehicles on the roadway give a clear sense of scale. The turquoise shallows stand out against the deep blue water, and bright daylight makes the bridge’s shadow on the sea easy to see. The bridge’s bold sweep and the expanse of water give the image real impact, though the cyan-blue palette feels a little heavy and gives the sky and distant shore a similar cast. The most worthwhile improvement would be to dial back the cyan saturation slightly in the sky and far shore, preserving the vivid shifts in the water while giving the distance a more natural sense of depth.",
+          "ja": "橋が画面右下から伸び、遠くで盛り上がってから左へカーブするため、視線が自然に対岸まで導かれます。橋の上の小さな車が、橋のスケールを伝えています。手前の浅瀬の青緑と沖の深い青がはっきり分かれ、明るい日差しで海面に落ちる橋の影もよく見えます。橋の大胆な曲線と海の広がりが強い印象を残しますが、全体に青緑がやや強く、空と対岸まで似た色味になっています。最も改善効果が大きいのは、空と対岸の青緑の彩度を少し抑えることです。海の鮮やかな色の変化を保ちながら、遠景に自然な奥行きが出ます。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "af48df9dc9baca6f1123231de2e5136e607e7dbd7ff2d69f5606b2dc60259fa1",
+        "evaluatedAt": "2026-12-12T18:40:48.954Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-5_japan_miyako/00016.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": "伊良部大橋"
+      }
+    },
+    {
+      "id": "26-5_japan_miyako-fcbbbd9202a8",
+      "title": "伊良部大橋の空撮",
+      "description": "伊良部大橋の空撮",
+      "takenAt": "26.5.2",
+      "tags": [
+        "japan",
+        "aerial",
+        "ocean",
+        "island"
+      ],
+      "location": {
+        "label": "冲绳县 宫古岛市 伊良部大橋",
+        "latitude": 24.8012275,
+        "longitude": 125.2300644,
+        "country": "japan"
+      },
+      "sourceHash": "fcbbbd9202a8c404386477495f3ef4f3d0167dfadab4960e0ad06e65c4288918",
+      "aiReview": {
+        "score": 88,
+        "comments": {
+          "zh-CN": "垂直俯拍把桥压缩成画面中央一条狭窄的竖线。左侧青绿海面波光密集，右侧深蓝水域相对平静，两边不同的亮度和纹理让居中构图有了张力。一白一红两辆车既交代了桥与海的尺度，也让视线沿着桥移动。画面的感染力来自简洁的几何构图和鲜明的冷暖色彩点缀。最值得改进的是稍微压低左上角最亮的一片反光，保留波纹的闪烁感，同时让视线更容易回到桥和两辆车上。",
+          "en": "The straight-down view reduces the bridge to a narrow vertical line through the center. Dense glints in the turquoise water on the left and quieter deep blue on the right give the centered composition tension through differences in brightness and texture. The white and red cars establish scale and draw the eye along the bridge. The simple geometry and small accents of white and warm red against the cool water give the image its impact. The most worthwhile adjustment would be to gently tame the brightest reflections in the upper left. That would preserve the sparkle while making it easier for the eye to return to the bridge and the two cars.",
+          "ja": "真上から見下ろすことで、橋は画面の中央を貫く細い縦線として描かれています。左の青緑の海には細かな光の反射が密集し、右の深い青の海は比較的穏やかです。左右の明るさと水面の質感の違いが、中央に橋を置いた構図に緊張感を生んでいます。白と赤の車は橋と海のスケールを伝え、視線を橋に沿って導きます。簡潔な幾何学的構図と、寒色の海に映える白と暖色の赤が、画面に強い印象を与えています。最も改善の余地があるのは、左上のひときわ明るい反射を少し抑えることです。水面のきらめきを残しながら、視線が橋と二台の車に戻りやすくなります。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "b4d197a8b16cc7a81f676135417d78a6295ae6c192c56ec8d83e1d965a0e14d8",
+        "evaluatedAt": "2026-12-12T18:41:04.087Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-5_japan_miyako/00017.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": "伊良部大橋の空撮"
+      }
+    },
+    {
+      "id": "26-5_japan_miyako-f091b929892f",
+      "title": "西平安名崎",
+      "description": "西平安名崎の空撮",
+      "takenAt": "26.5.6",
+      "tags": [
+        "japan",
+        "aerial",
+        "ocean",
+        "island"
+      ],
+      "location": {
+        "label": "冲绳县 宫古岛市 西平安名崎",
+        "latitude": 24.9102596,
+        "longitude": 125.2553844,
+        "country": "japan"
+      },
+      "sourceHash": "f091b929892f55d01a632a9335ef1c9fd07a86297547805f06571c064d1944bf",
+      "aiReview": {
+        "score": 83,
+        "comments": {
+          "zh-CN": "岬角和沿岸公路从左下方斜向远处，把视线带过三座白色风机。风机给开阔的海岸提供了清晰的视觉落点和尺度参照。左侧浅滩的青绿与右侧深海的浓蓝形成鲜明对比，两边海水的色差也衬出了狭长岬角的轮廓。云下的柔光保留了近处岩石和水面的纹理，远岸却因薄雾显得有些平淡。航拍视角带来的开阔感是照片最打动人的地方。最值得改进的是略裁掉顶部一部分天空，让岬角和风机在画面中更突出。",
+          "en": "The headland and coastal road run diagonally from the lower left into the distance, drawing the eye past three white wind turbines. The turbines give the broad coastal scene a clear focal point and a sense of scale. The turquoise shallows on the left contrast vividly with the deep blue water on the right, defining the outline of the narrow headland. Soft light beneath the clouds preserves texture in the foreground rocks and water, while haze leaves the distant coast looking a little flat. The sense of space from the aerial viewpoint is the photograph’s strongest source of impact. The most worthwhile improvement would be to trim a little sky from the top so the headland and turbines have more presence in the frame.",
+          "ja": "岬と海沿いの道が左下から奥へ斜めに伸び、視線を白い風車3基へと導きます。風車は広い海岸風景の中で目を引き、風景のスケールを伝えています。左の浅瀬の青緑と右の深い青の対比が鮮やかで、細長い岬の輪郭が際立ちます。雲の下の柔らかな光は手前の岩や水面の質感を残していますが、遠くの海岸は霞でやや平板に見えます。空撮ならではの広がりが、この写真のいちばんの魅力です。最も効果的な改善は、上端の空を少し切り詰め、岬と風車の存在感を高めることです。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "9c75dd1e84feb048bed80105d4909852859e270db21063aa9a9cd6889f652516",
+        "evaluatedAt": "2026-12-12T18:41:20.151Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-5_japan_miyako/00018.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "西平安名崎"
+      }
+    },
+    {
+      "id": "26-5_japan_miyako-0f270ca99e48",
+      "title": "池間大橋",
+      "description": "西平安名崎から見下ろす池間大橋",
+      "takenAt": "26.5.6",
+      "tags": [
+        "japan",
+        "ocean",
+        "aerial",
+        "island"
+      ],
+      "location": {
+        "label": "冲绳县 宫古岛市 西平安名崎",
+        "latitude": 24.9102596,
+        "longitude": 125.2553844,
+        "country": "japan"
+      },
+      "sourceHash": "0f270ca99e4833a442c1a01d7c2569dfd2c00457d3bb2670a5804dca586f9e6b",
+      "aiReview": {
+        "score": 82,
+        "comments": {
+          "zh-CN": "长桥从右侧斜伸向左侧绿岸，连续的桥墩带出节奏，也给开阔的海面提供了尺度参照。高置的地平线为前景留出充足空间，深蓝外海过渡到青绿浅滩，水下深浅相间的纹理让画面有鲜明的层次。日光照出了浅滩的细节，但桥面与周围水面的明暗反差偏弱。最值得改进的是略裁掉底部一条，减少重复纹理的视觉分量，让视线更快落到桥上。辽阔感和色彩是这张照片最打动人的地方，桥作为主角还可以更鲜明。",
+          "en": "The long bridge angles from the right edge toward the green shore on the left, and its repeating piers give the open water rhythm and scale. The high horizon leaves plenty of room for the foreground, where deep offshore blues give way to turquoise shallows and mottled seabed patterns create a strong sense of depth. Daylight brings out detail in the shallows, but the bridge deck has little tonal contrast against the surrounding water. The most effective change would be to trim a narrow strip from the bottom, reducing the weight of the repeating patterns so the eye lands on the bridge sooner. The expanse and colour make the strongest impression, while the bridge could be more distinct as the main subject.",
+          "ja": "長い橋が画面右端から左の緑豊かな岸へ斜めに伸び、等間隔に並ぶ橋脚が広い海にリズムとスケール感を与えています。水平線を高めに置いたことで手前の海が広く入り、沖の深い青から浅瀬のターコイズへ移る色と、海底の濃淡が奥行きを生んでいます。日中の光で浅瀬の細部はよく見えますが、橋の路面と周囲の水面の明暗差は控えめです。最も効果的な改善は、画面下端を少し切り詰めることです。繰り返す海底模様の存在感が和らぎ、視線が橋に向かいやすくなります。海の広がりと色彩が強く印象に残る一方、主役の橋にはもう少し存在感が欲しいところです。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "ce150ce8bd74ce39f14dc17bbd4930587a60359aabd4f1b2ad5bc7bb5d079d0f",
+        "evaluatedAt": "2026-12-12T18:41:35.911Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-5_japan_miyako/00019.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "池間大橋"
+      }
+    },
+    {
+      "id": "26-5_japan_miyako-e74f70b523dd",
+      "title": "池間大橋の空撮",
+      "description": "池間大橋の空撮",
+      "takenAt": "26.5.6",
+      "tags": [
+        "japan",
+        "ocean",
+        "island",
+        "aerial"
+      ],
+      "location": {
+        "label": "冲绳县 宫古岛市 池間大橋",
+        "latitude": 24.9181996,
+        "longitude": 125.263195,
+        "country": "japan"
+      },
+      "sourceHash": "e74f70b523dd8a125b8c67b4c5b758269b7b258adeb60ab6ea41b1a876ed2227",
+      "aiReview": {
+        "score": 88,
+        "comments": {
+          "zh-CN": "垂直俯拍把几乎居中的桥压成一道贯穿画面的直线，与两侧不规则的水下纹理形成鲜明对比。白、红、深蓝三辆车沿桥错落分布，给画面带来节奏和尺度感。接近画面中心的红车在青绿海水的衬托下格外醒目。左上方的碎光和车辆投下的短影为近乎抽象的画面增添了层次。最值得改进的一点是略微压低左上角最亮的反光，保留水面的闪动，同时让视线更容易回到红车上。",
+          "en": "The straight-down view turns the nearly centered bridge into a line running the full height of the frame, in sharp contrast with the irregular underwater textures on both sides. The staggered white, red, and dark blue cars create rhythm and give a sense of scale. The red car near the middle stands out against the turquoise water. Broken glints in the upper left and the short shadows cast by the cars add depth to an otherwise almost abstract image. The most worthwhile adjustment would be to tone down the brightest reflections in the upper left slightly, preserving the shimmer while making it easier for the eye to return to the red car.",
+          "ja": "真上から見下ろす構図によって、ほぼ中央にある橋が画面の上下を貫く一本の直線となり、両側の不規則な海底の模様と鮮やかな対比を生んでいる。白、赤、濃紺の車が橋の上に間隔を置いて並び、画面にリズムとスケール感を与えている。中央近くの赤い車は、青緑の海に映えてひときわ目を引く。左上に散る水面のきらめきと車が落とす短い影が、抽象画のような画面に奥行きを添えている。いちばん改善したいのは、左上の最も明るい反射を少し抑えること。水面のきらめきを残しながら、視線が赤い車に戻りやすくなる。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "0a8245a1a1f95be33a7d4aeccc3237358516027f827bee3924c83a2f3102e026",
+        "evaluatedAt": "2026-12-12T18:41:50.674Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-5_japan_miyako/00020.jpg",
+        "width": 1920,
+        "height": 1083,
+        "alt": "池間大橋の空撮"
+      }
+    },
+    {
+      "id": "26-5_japan_miyako-153ab91c1c83",
+      "title": "西平安名崎",
+      "description": "池間大橋から見下ろす西平安名崎",
+      "takenAt": "26.5.6",
+      "tags": [
+        "japan",
+        "ocean",
+        "island",
+        "aerial"
+      ],
+      "location": {
+        "label": "冲绳县 宫古岛市 池間大橋",
+        "latitude": 24.9224808,
+        "longitude": 125.2573586,
+        "country": "japan"
+      },
+      "sourceHash": "153ab91c1c8373fb69c7a7cb5ee4e0aefe7fa28ab02d8706f1a1a511578350d6",
+      "aiReview": {
+        "score": 83,
+        "comments": {
+          "zh-CN": "长桥从画面下缘斜切入海，在左侧接上岛岸的弧线，把视线一路引向远方。重复的桥墩强化了纵深，也让桥始终是清晰的主体。海水从前景的深蓝过渡到浅滩的青绿，即使整体色调偏冷，色彩仍有层次。高空视角带来的开阔感是照片最打动人的地方。最值得改进的是光线。云层下的光较平，桥与岸线缺少明暗起伏。如果等到侧光扫过桥面和岛岸，主体会更鲜明，画面的空间感也会更强。",
+          "en": "The bridge cuts diagonally into the water from the bottom edge and meets the curve of the island on the left, carrying the eye into the distance. The repeating piers add depth and keep the bridge clearly established as the subject. The water shifts from deep blue in the foreground to turquoise in the shallows, giving the cool palette a pleasing range. The sense of openness from the aerial viewpoint is the image’s most striking quality. Light is where the photograph could improve most. The light under the clouds is fairly flat, leaving little tonal relief along the bridge and shoreline. Waiting for side light to catch both would give the subject more definition and deepen the sense of space.",
+          "ja": "画面下端から斜めに海を渡る橋が、左手で島の海岸線のカーブにつながり、視線を遠くまで導きます。連なる橋脚が奥行きを生み、橋を主役としてはっきり印象づけています。手前の深い青から浅瀬の青緑へと水の色が移ろい、寒色を基調としながらも色彩に豊かな変化があります。上空から見渡す開放感が、この写真のいちばんの魅力です。最も改善の余地があるのは光です。雲の下では光がやや平板で、橋や海岸線に明暗の起伏が乏しくなっています。橋と海岸に横から光が差すのを待てば、主役がよりくっきりと浮かび上がり、空間の奥行きも増すでしょう。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "808019ab410cfd7f46a3dee8b5135f7fcdc0a6fb5bf0e0d83b57ee49c64bd3fe",
+        "evaluatedAt": "2026-12-12T18:42:05.708Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-5_japan_miyako/00021.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": "西平安名崎"
+      }
+    },
+    {
+      "id": "26-5_japan_miyako-a1096257d95b",
+      "title": "宮古島の空撮",
+      "description": "伊良部大橋から見下ろす宮古島",
+      "takenAt": "26.5.1",
+      "tags": [
+        "japan",
+        "panorama",
+        "aerial",
+        "ocean",
+        "island"
+      ],
+      "location": {
+        "label": "冲绳县 宫古岛市 伊良部大橋",
+        "latitude": 24.8052789,
+        "longitude": 125.2237988,
+        "country": "japan"
+      },
+      "sourceHash": "a1096257d95b69f785682812d17520a7a28b075a71582221c71fe84e39aa388c",
+      "aiReview": {
+        "score": 82,
+        "comments": {
+          "zh-CN": "长桥从画面右下方伸入，临近海岸时轻轻一弯，把视线引向远处的城镇。桥上的车辆给出了尺度，大片海面也让跨海的距离有了实感。晴朗的日光让桥面和岸线清晰可辨，深蓝到青绿的过渡带出了水下纹理，但远处城镇的光线略显平淡。画面最有感染力的是这座桥跨过开阔海面的纵深感。最值得改进的是裁掉上方一部分变化较少的天空，让桥的曲线和海面的色彩更集中地吸引视线。",
+          "en": "The long bridge enters from the lower right and bends gently near the shore, drawing the eye toward the distant town. The cars provide a sense of scale, and the expanse of water makes the crossing feel substantial. Clear daylight keeps the bridge deck and shoreline distinct, while the shift from deep blue to turquoise reveals underwater texture. The light on the distant town is a little flat. The strongest impression is the depth created by the bridge spanning so much open water. The most effective improvement would be to crop some of the relatively uniform sky from the top, giving the bridge’s curve and the water’s colors more weight.",
+          "ja": "画面右下から伸びる長い橋が、岸に近づくところで緩やかに曲がり、遠くの街へと視線を導きます。橋を走る車が大きさの目安になり、広い海面からは橋が渡る距離の長さが伝わります。晴天の光で橋の路面と海岸線がくっきりと見え、濃い青から青緑への変化が水中の模様を浮かび上がらせています。一方、遠くの街に当たる光はやや平板です。最も印象に残るのは、橋が広い海を渡っていく奥行きです。改善するなら、変化の少ない空を上から少しトリミングすると、橋の曲線と海の色により自然と目が向きます。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "f470af39400b8bafc45ebe00fa3fb41e521fde3cc9061d7ffa434629a72e595f",
+        "evaluatedAt": "2026-12-12T18:42:41.215Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-5_japan_miyako/00023.jpg",
+        "width": 1920,
+        "height": 956,
+        "alt": "宮古島の空撮"
+      }
+    },
+    {
+      "id": "26-5_japan_miyako-512f8e641060",
+      "title": "ウミガメ",
+      "description": "ウミガメ@新城海岸",
+      "takenAt": "26.5.3",
+      "tags": [
+        "japan",
+        "ocean",
+        "animals"
+      ],
+      "location": {
+        "label": "冲绳县 宫古岛市 新城海岸",
+        "latitude": 24.7621131,
+        "longitude": 125.4227757,
+        "country": "japan"
+      },
+      "sourceHash": "512f8e641060c79603b56b6dc2329f17209cd605cb7340613a1b9f0d3a51c53e",
+      "aiReview": {
+        "score": 82,
+        "comments": {
+          "zh-CN": "海龟从画面右侧游入，左侧的留白顺着它的游动方向展开。上方的水面波纹和下方海床上的光纹交代了浅水环境，也让人有仿佛与它并游的临场感。青蓝色的水与深褐色的龟壳形成自然的冷暖对比，近距离视角也让脸部的鳞纹清晰可辨。右缘截去了一部分龟壳，下缘截断了近侧前鳍，边缘略显局促。最值得改进的是脸部的光线：眼睛和吻部偏暗，容易被更亮的水面和海床抢走视线。轻微提亮脸部的阴影，就能让眼睛更牢地抓住观者的目光。",
+          "en": "The turtle swims in from the right, with open water to the left giving it room to move. Ripples overhead and patterns of light on the seabed establish the shallow-water setting and make it feel as though you’re swimming alongside it. The turquoise water contrasts naturally with the warm brown shell, and the close viewpoint makes the pattern of scales on its face easy to see. The right edge cuts into the shell and the bottom edge clips the nearer front flipper, making that corner feel a little cramped. The biggest improvement would be to the light on the face. The eye and snout are dark enough that the brighter surface and seabed compete for attention. A slight lift in the facial shadows would help the eye hold the viewer’s gaze.",
+          "ja": "右から泳ぎ入るウミガメの進行方向に、広い余白が取られています。頭上の水面のさざ波と海底に揺れる光の模様が浅瀬の広がりを伝え、ウミガメと並んで泳いでいるような臨場感があります。青緑の水と暖かみのある茶色い甲羅の対比は自然で、近い視点から顔のうろこの模様もよく見えます。右端で甲羅が、下端で手前の前びれが切れているため、右下にはやや窮屈さがあります。最も改善したいのは顔に当たる光です。目と口先が暗く、明るい水面や海底に視線を奪われがちです。顔の影をわずかに持ち上げると、目に視線が留まりやすくなります。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "fdd82c24a050b215116b3e5258ab30e15622c9300c4e516839c0a4dd3c1b02a7",
+        "evaluatedAt": "2026-12-12T18:57:31.291Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-5_japan_miyako/00025.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "ウミガメ"
+      }
+    },
+    {
+      "id": "26-5_japan_miyako-91bf82dc43c6",
+      "title": "ウミガメ",
+      "description": "ウミガメ@宫古岛新城海岸",
+      "takenAt": "26.5.3",
+      "tags": [
+        "japan",
+        "ocean",
+        "animals"
+      ],
+      "location": {
+        "label": "冲绳县 宫古岛市 新城海岸",
+        "latitude": 24.7621131,
+        "longitude": 125.4227757,
+        "country": "japan"
+      },
+      "sourceHash": "91bf82dc43c6e693a283196943c3b1390e706d6ebe28a8aca74de14bd886dcad",
+      "aiReview": {
+        "score": 82,
+        "comments": {
+          "zh-CN": "海龟位于画面右下方，左侧留出的水域给它向左游动的姿态留足了空间。水面波纹、开阔的蓝绿色水体和有纹理的海床拉开了层次。阳光在龟壳和海底投下晃动的光纹，冷调的水色也衬出了龟壳上细微的暖色。展开的前鳍和贴近主体的视角，让人有与海龟擦身而过的感觉。最值得改进的是龟眼的可读性：眼睛陷在阴影里，视线容易先被龟壳上的亮纹吸引。适度提亮眼周的阴影，会让观者更容易与主体建立联系。",
+          "en": "The turtle sits low and right, with open water on the left giving it room to swim into. Ripples at the surface, open turquoise water and the textured seabed give the frame depth. Sunlight casts shifting patterns across the shell and seafloor, and the cool water brings out subtle warm tones in the shell. The outstretched flippers and close viewpoint make it feel as though the turtle is gliding right past you. The most valuable improvement would be to make the eye easier to read. It sits in shadow, so the bright patterns on the shell tend to catch your attention first. Gently lifting the shadows around the eye would strengthen the connection with the turtle.",
+          "ja": "ウミガメを画面の右下に置き、泳いでいく左側に広く余白を取った構図です。水面のさざ波、青緑色に広がる水中、起伏の見える海底が、画面に奥行きを与えています。陽光が甲羅と海底に揺らめく模様を描き、水の冷たい色が甲羅のほのかな暖色を引き立てています。前肢を広げた姿と間近からの視点が、ウミガメがすぐそばをすり抜けていくような臨場感を生んでいます。いちばん改善したいのは、目の見え方です。目が影に沈んでいるため、甲羅の明るい光の模様に先に視線が向きます。目の周りの影を少し明るくすると、ウミガメの表情に引き込まれやすくなるでしょう。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "dc9f28dd3a9a77a5ad6bca79a2b2bbb15a2d2baf6287ec33aead71f1c7b51a59",
+        "evaluatedAt": "2026-12-12T18:57:47.952Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-5_japan_miyako/00026.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "ウミガメ"
+      }
+    },
+    {
+      "id": "26-5_japan_miyako-9e1744a6ccba",
+      "title": "サンゴ",
+      "description": "サンゴ@宫古岛新城海岸",
+      "takenAt": "26.5.3",
+      "tags": [
+        "japan",
+        "animals",
+        "ocean"
+      ],
+      "location": {
+        "label": "冲绳县 宫古岛市 新城海岸",
+        "latitude": 24.7621131,
+        "longitude": 125.4227757,
+        "country": "japan"
+      },
+      "sourceHash": "9e1744a6ccbad35aea67cd142119d56816470abd9341e9a3ad717d8ba558499b",
+      "aiReview": {
+        "score": 81,
+        "comments": {
+          "zh-CN": "构图有很好的纵深感。近处层叠的珊瑚把视线引向中央开阔的蓝色水域，顶部的水面波纹又给画面留出了呼吸空间。透下来的日光勾亮了珊瑚尖端，突出其质感。蓝青色调统一，淡紫色珊瑚和几条亮蓝色小鱼让色彩有了变化。整片礁区有身临其境的感染力，但小鱼分散在密集的纹理之间，视线容易游走，缺少一个明确的落点。最值得改进的是拍摄时换一个角度，让一条鱼或一小群鱼出现在开阔的蓝水前，形成更鲜明的视觉焦点。",
+          "en": "The composition has a strong sense of depth. Layers of foreground coral lead the eye into the open blue water at the center, and the rippled surface gives the frame breathing room. Filtered sunlight catches the coral tips and brings out their texture. The blue-cyan palette holds together, with pale purple coral and flashes of bright blue fish adding variety. The reef feels immersive, but the fish are scattered among dense textures, so the eye tends to wander without a clear place to settle. The most effective improvement would be to change the shooting angle so that one fish or a small group appears against open blue water, giving the scene a clearer focal point.",
+          "ja": "奥行きがよく出た構図です。手前に重なるサンゴが視線を中央の開けた青い水域へ導き、上部に見える水面の波紋が画面にゆとりを与えています。水中に差し込む日光がサンゴの先端を照らし、質感を引き立てています。青からシアンにかけて色調がまとまり、淡い紫のサンゴと鮮やかな青い小魚が変化を添えています。礁全体に臨場感がありますが、小魚が細かな模様の中に点在しているため、視線の落ち着く場所が定まりにくいです。最も効果的な改善は、撮影位置を変え、一匹か小さな群れが開けた青い水を背景に浮かび上がるようにして、視線の焦点を明確にすることです。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "c974d6ea4a872303c6e730b97680d532dec846fa66694ea2702636e8bbc7ff84",
+        "evaluatedAt": "2026-12-12T18:58:04.535Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-5_japan_miyako/00027.jpg",
+        "width": 1536,
+        "height": 1024,
+        "alt": "サンゴ"
+      }
+    },
+    {
+      "id": "26-5_japan_miyako-e98f7ca32470",
+      "title": "サンゴ",
+      "description": "サンゴ@宫古岛新城海岸",
+      "takenAt": "26.5.3",
+      "tags": [
+        "japan",
+        "ocean",
+        "animals"
+      ],
+      "location": {
+        "label": "冲绳县 宫古岛市 新城海岸",
+        "latitude": 24.7621131,
+        "longitude": 125.4227757,
+        "country": "japan"
+      },
+      "sourceHash": "e98f7ca32470d0475980e8261e280bff9d6d85c8ea884274f759c9cad7054c61",
+      "aiReview": {
+        "score": 78,
+        "comments": {
+          "zh-CN": "低机位把枝状珊瑚和波光起伏的水面同时纳入画面，拍出了浅海的层次和临场感。青蓝色的海水与暖米色的珊瑚形成鲜明对比，阳光点亮枝梢，突出了珊瑚的质感。偏右的黑白条纹鱼是最先抓住视线的主体，散布在礁间的小鱼让画面有了动感。最值得改进的是让主鱼与背景分得更开。密集的珊瑚枝条削弱了鱼的轮廓，如果等它游到一小片开阔的蓝水前再按快门，视线就能在它身上停留更久。",
+          "en": "The low viewpoint frames branching coral beneath the rippling surface, giving the shallow reef depth and a sense of immersion. Cyan water contrasts with the warm beige coral, and sunlight picks out the branch tips, bringing out their texture. The black-and-white striped fish just right of center catches the eye first, while smaller fish scattered across the reef give the scene movement. The biggest improvement would be clearer separation between the main fish and its background. Dense coral branches interrupt its outline, and waiting for it to swim in front of a small patch of open blue water would help it hold the viewer’s attention.",
+          "ja": "低い視点から枝状のサンゴと波打つ水面を一緒に捉え、浅瀬の奥行きと水中にいるような臨場感を出しています。青緑の海と暖かみのあるベージュのサンゴの対比が鮮やかで、枝先を照らす日差しがサンゴの質感を引き立てています。中央より少し右にいる白黒の縞模様の魚がまず目を引き、礁のあちこちにいる小魚が画面に動きを与えています。最も改善したいのは、主役の魚を背景から際立たせることです。密集したサンゴの枝に魚の輪郭が紛れるので、青い水がのぞく小さな空間を背にする瞬間を待って撮ると、主役に視線がとどまりやすくなります。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "dfcbab82ae3be170707f54e54b16297800cf5e80d5b20bcf9d871faec6e761bb",
+        "evaluatedAt": "2026-12-12T18:58:51.326Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-5_japan_miyako/00030.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "サンゴ"
+      }
+    }
+  ]
+}

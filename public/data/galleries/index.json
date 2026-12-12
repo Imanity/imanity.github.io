@@ -161,6 +161,11 @@
       "id": "26-4_japan_tokyo",
       "title": "26.4_japan_tokyo",
       "config": "/data/galleries/26-4_japan_tokyo.json"
+    },
+    {
+      "id": "26-5_japan_miyako",
+      "title": "26.5_japan_miyako",
+      "config": "/data/galleries/26-5_japan_miyako.json"
     }
   ]
 }
