@@ -166,6 +166,11 @@
       "id": "26-5_japan_miyako",
       "title": "26.5_japan_miyako",
       "config": "/data/galleries/26-5_japan_miyako.json"
+    },
+    {
+      "id": "26-12_japan_sapporo",
+      "title": "26.12_japan_sapporo",
+      "config": "/data/galleries/26-12_japan_sapporo.json"
     }
   ]
 }

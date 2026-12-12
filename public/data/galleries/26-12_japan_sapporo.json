@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "id": "26-12_japan_sapporo",
+  "title": "26.12_japan_sapporo",
+  "photos": [
+    {
+      "id": "26-12_japan_sapporo-30ad1f12d34c",
+      "title": "エゾリス",
+      "description": "エゾリス@札幌円山公園",
+      "takenAt": "26.12.5",
+      "tags": [
+        "japan",
+        "animals"
+      ],
+      "location": {
+        "label": "北海道 札幌市 円山公園",
+        "latitude": 43.0561226,
+        "longitude": 141.3132226,
+        "country": "japan"
+      },
+      "sourceHash": "30ad1f12d34cf0a0d98271e89f2de88447beb926d040a7884d3f08fb754600b0",
+      "aiReview": {
+        "score": 80,
+        "comments": {
+          "zh-CN": "左侧粗糙的树干稳住了方形构图，松鼠探出的脑袋和向上弯起的尾巴给画面带来了动势。它扒着树皮望向镜头，警觉中透着好奇，让这个冬日片刻生动起来。冷蓝的雪地衬着暖褐色的树皮和落叶，背景虚化后仍保留了季节感。右侧亮雪和散落的叶片有些抢眼，而松鼠的脸落在阴影里，目光的吸引力因此打了折扣。最值得改进的一点是轻微提亮脸部阴影，让眼神更容易抓住观者。",
+          "en": "The rough trunk on the left anchors the square frame, while the squirrel’s peeking head and upward-curving tail give it movement. Clinging to the bark and looking toward the camera, the squirrel seems both alert and curious, bringing this winter moment to life. Cool blue snow sets off the warm brown bark and leaves, and the soft background still conveys the season. The bright snow and scattered leaves on the right compete for attention, while the squirrel’s face sits in shadow, weakening the pull of its gaze. The most effective improvement would be to lift the shadows on its face slightly so the eyes draw the viewer in sooner.",
+          "ja": "左側のごつごつした幹が正方形の構図を支え、ひょいと出した頭と上へ弧を描く尾が画面に動きを生んでいます。樹皮につかまってカメラの方を見つめるリスからは、警戒心と好奇心の両方が伝わり、冬の一瞬が生き生きと感じられます。青みを帯びた雪が樹皮や落ち葉の暖かな茶色を引き立て、ぼけた背景にも季節感が残っています。右側の明るい雪や点在する落ち葉に視線が引かれる一方、リスの顔は影に入っているため、そのまなざしの印象がやや弱まっています。最も効果的な改善は、顔の影をわずかに明るくして、目に視線が向きやすくすることです。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "85e41c2f1dae1ae86b3050ad7d8f281dc9bc377c1996821155c52bb4dd59e07c",
+        "evaluatedAt": "2026-12-12T20:27:15.158Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-12_japan_sapporo/00002.jpg",
+        "width": 1920,
+        "height": 1920,
+        "alt": "エゾリス"
+      }
+    },
+    {
+      "id": "26-12_japan_sapporo-ac320ca3f15d",
+      "title": "エゾリス",
+      "description": "エゾリス@札幌円山公園",
+      "takenAt": "26.12.5",
+      "tags": [
+        "japan",
+        "animals"
+      ],
+      "location": {
+        "label": "北海道 札幌市 円山公園",
+        "latitude": 43.0532711,
+        "longitude": 141.3096285,
+        "country": "japan"
+      },
+      "sourceHash": "ac320ca3f15d7a737245392bb19272ae1a53eb8329b608c25e9c94e4f564d4e0",
+      "aiReview": {
+        "score": 80,
+        "comments": {
+          "zh-CN": "松鼠几乎正对镜头，一只前爪抬起，像是在迈步时突然停住，眼神让这个瞬间有了吸引力。竖起的蓬松尾巴和耳尖勾勒出鲜明的轮廓，前景的积雪给主体留出了呼吸空间。冷灰色的雪与暖棕色的枝叶相衬，保留了冬日林地的质感，不过右侧斜伸的枯枝会从脸部抢走一些注意力。柔和的光线保留了毛发和积雪的细节，但脸部偏暗，眼睛也少了一点神采。最值得改进的是局部提亮脸部，让目光更快抓住观者，同时保留画面安静的冬日氛围。",
+          "en": "The squirrel faces almost straight into the camera, one front paw raised as if it stopped mid-step. Its gaze makes the moment engaging. The upright, bushy tail and pointed ears give it a distinct silhouette, and the foreground snow gives it breathing room. Cool gray snow and warm brown branches convey the texture of a winter woodland, though the diagonal dead branch on the right draws some attention away from the face. The soft light preserves detail in the fur and snow, but the face is a little dark and the eyes lack some sparkle. The single most effective improvement would be to brighten the face selectively so the gaze catches the viewer sooner while preserving the quiet winter mood.",
+          "ja": "リスはほぼ正面からカメラを見つめ、片方の前足を浮かせています。歩きかけてふと立ち止まったような仕草と視線に引き込まれます。ふさふさとした尾が立ち、耳の先もとがっているため、輪郭が印象に残ります。手前の雪は、リスの周りにほどよい余白をつくっています。寒色寄りの灰色の雪と暖かみのある茶色の枝葉が冬の林の質感を伝えていますが、右から斜めに伸びる枯れ枝に少し視線を取られます。柔らかな光で毛並みや雪の細部は残っていますが、顔がやや暗く、目の輝きも控えめです。最も効果的なのは、顔だけを少し明るくすることです。冬の静けさを保ちながら、リスの視線がより早く見る人を引きつけます。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "c560b889aa4c7e540ec2432daec8ecd70b7bd19f1e0b2cdcbb563e45e55af2c8",
+        "evaluatedAt": "2026-12-12T20:27:47.564Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-12_japan_sapporo/00004.jpg",
+        "width": 1813,
+        "height": 1209,
+        "alt": "エゾリス"
+      }
+    },
+    {
+      "id": "26-12_japan_sapporo-078be9228d48",
+      "title": "高島岬日和山灯台",
+      "description": "高島岬日和山灯台@祝津パノラマ展望台",
+      "takenAt": "26.12.6",
+      "tags": [
+        "japan",
+        "ocean"
+      ],
+      "location": {
+        "label": "北海道 小樽市 祝津パノラマ展望台",
+        "latitude": 43.2381647,
+        "longitude": 141.0094786,
+        "country": "japan"
+      },
+      "sourceHash": "078be9228d48baca2a340c1767afb0e500ca1ff4bcd3d18615541bb06318632b",
+      "aiReview": {
+        "score": 81,
+        "comments": {
+          "zh-CN": "岬角的斜线把视线引向右侧的灯塔，左侧开阔的海面衬出它的孤立感。远岸在薄雾中若隐若现，给画面添了一层纵深。阴天的光线压低了反差，红白灯塔在灰蓝海水和褐色草坡之间依然醒目，画面有一种清冷、安静的感染力。最值得改进的是下缘的取舍：暗沉的草坡占了较多篇幅，右下角的弯道和车辆也会分散注意力。可以从底部略裁一点，保留岬角的走势，让视线更容易停在灯塔上。",
+          "en": "The diagonal of the headland leads the eye to the lighthouse on the right, while the open water on the left makes it feel isolated. The hazy far shore adds a layer of depth. The overcast light softens contrast, and the red-and-white lighthouse still stands out against the blue-gray sea and brown grass, giving the image a quiet, chilly mood. The lower edge is where the framing could improve most. The dark slope takes up a fair amount of space, and the bend in the road and the car at lower right draw the eye away. A slight crop from the bottom would preserve the sweep of the headland and help the eye settle on the lighthouse.",
+          "ja": "岬の斜めのラインが右側の灯台へと視線を導き、左に広がる海がぽつんと立つ灯台の孤立感を際立たせています。霞んだ対岸が見えることで、画面に奥行きも生まれています。曇り空の光でコントラストは穏やかですが、青灰色の海と茶色い草地の中で赤と白の灯台がよく映え、ひんやりとした静けさが伝わります。いちばん改善の余地があるのは画面下端の処理です。暗い斜面の占める面積がやや大きく、右下のカーブと車にも視線が引かれます。下を少し詰めると、岬のラインを残しながら、灯台に視線が留まりやすくなります。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "dc7f30de1e9d788bee2125119ab5b1eebb8ba37b0a8aa8a8cacd4082aaaef236",
+        "evaluatedAt": "2026-12-12T20:28:03.011Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-12_japan_sapporo/00005.jpg",
+        "width": 1920,
+        "height": 1348,
+        "alt": "高島岬日和山灯台"
+      }
+    },
+    {
+      "id": "26-12_japan_sapporo-c0d5944de92f",
+      "title": "祝津マリンランド",
+      "description": "祝津マリンランド",
+      "takenAt": "26.12.6",
+      "tags": [
+        "japan",
+        "ocean"
+      ],
+      "location": {
+        "label": "北海道 小樽市 祝津マリンランド",
+        "latitude": 43.2366523,
+        "longitude": 141.0104871,
+        "country": "japan"
+      },
+      "sourceHash": "c0d5944de92f36807784392a09d339cb5bea23cd4689436220fd598e57b395e7",
+      "aiReview": {
+        "score": 81,
+        "comments": {
+          "zh-CN": "积雪车辙从画面下方弯向海边，与右侧摩天轮的圆形轮廓形成呼应。阴天的漫射光让轮辐在浅灰天空下清晰可见，黄座舱和轮心的红色点缀在冷灰色的海雪之间格外醒目。摩天轮本有游乐场的热闹意味，放在这条冷清的冬日海岸边，却透出一股寂寥。最值得改进的是轮底附近的视觉干扰。饱和的蓝色篷布比周围的车辆和杂物更抢眼，视线容易从轮心被拉到画面下方。局部降低篷布的饱和度，就能保留现场感，同时让主体更集中。",
+          "en": "The snowy tire tracks curve from the foreground toward the sea, echoing the circular outline of the Ferris wheel on the right. Soft overcast light keeps the spokes legible against the pale gray sky, and the yellow gondolas and red accents at the hub stand out against the cool grays of sea and snow. A ride associated with crowds feels unexpectedly lonely on this quiet winter coast. The clearest improvement would be to reduce the distraction at the wheel’s base. The saturated blue tarp draws the eye downward more insistently than the surrounding cars and clutter. Locally desaturating it would preserve the sense of place and keep attention on the wheel.",
+          "ja": "雪の残る轍が手前から海へ向かって弧を描き、右側の観覧車の丸い輪郭と呼応しています。曇天の柔らかな光で、淡い灰色の空に観覧車の骨組みがくっきりと浮かび、海と雪の冷たい灰色の中で、黄色いゴンドラと中心部の赤がよく映えます。にぎわいを連想させる観覧車が、静かな冬の海辺ではどこか寂しげに見えます。最も改善の余地があるのは観覧車の足元です。鮮やかな青いシートが周囲の車や雑多な物よりも目立ち、視線を下へ引っ張ります。シートだけ彩度を少し落とせば、その場の雰囲気を保ちながら、観覧車に視線を集めやすくなります。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "a71fc7fff7c2e94d56752bae56b9c3273a00126abef5deaf7746f788651a68ee",
+        "evaluatedAt": "2026-12-12T20:28:19.070Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-12_japan_sapporo/00006.jpg",
+        "width": 1920,
+        "height": 1920,
+        "alt": "祝津マリンランド"
+      }
+    },
+    {
+      "id": "26-12_japan_sapporo-dd368b8fc71f",
+      "title": "洋上風車",
+      "description": "高島岬",
+      "takenAt": "26.12.6",
+      "tags": [
+        "japan",
+        "ocean"
+      ],
+      "location": {
+        "label": "北海道 小樽市 高島岬",
+        "latitude": 43.2368125,
+        "longitude": 141.015991,
+        "country": "japan"
+      },
+      "sourceHash": "dd368b8fc71fab18eefc21513fb2c7e1df0bbd18b44db4902ffe9741cc0be9d2",
+      "aiReview": {
+        "score": 78,
+        "comments": {
+          "zh-CN": "深色礁石、层层水纹和雾中的风机拉开了画面的纵深，沿地平线排列的风机也形成了清晰的横向节奏。柔和的漫射光淡化了远处工业设施的轮廓，冷青色海面与暖灰粉色天空的搭配克制而协调。主船和向左拖出的尾迹给安静的画面带来动感，但船身偏小，桅杆又与后方的风机重叠，削弱了视觉焦点。最值得改进的是拍摄时机。等主船驶到两座风机之间的空隙再按快门，船的轮廓会更清楚，视线也更容易落在它身上。整张照片有鲜明的冷清氛围，第一眼的冲击力稍弱。",
+          "en": "Dark rocks, bands of rippling water, and turbines in the haze give the frame depth, while the row of turbines sets a clear rhythm along the horizon. Soft, diffuse light mutes the distant industrial structures, and the cool teal water pairs well with the warm pink-gray sky. The main boat and its wake trailing left bring motion to the quiet scene, but the boat is small in the frame and its mast overlaps a turbine, weakening the focal point. The biggest improvement would come from timing the shot for when the boat passes through a gap between turbines. A cleaner silhouette would draw the eye more readily. The image has a distinct, chilly stillness, with less immediate impact.",
+          "ja": "暗い岩場、幾重にも重なる波紋、霞の中の風車が画面に奥行きを与え、地平線に並ぶ風車が横方向のリズムをつくっています。柔らかな拡散光で遠くの工業施設の輪郭が淡くなり、青緑の海と、ほのかにピンクがかった暖色寄りの灰色の空が穏やかに調和しています。手前の船と左へ伸びる航跡が静かな風景に動きを加えていますが、船が画面の中で小さく、マストが背後の風車と重なるため、視線の行き先がやや曖昧です。最も改善したいのはシャッターを切るタイミングです。船が風車の間に入る瞬間を捉えれば、輪郭がすっきりし、自然に目が向きます。ひんやりとした静けさが印象に残る一方、ひと目で引きつける力はやや控えめです。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "6db24e350ebdd44353ca0b0859cb3f61b9ca7692f8414d618077df9ba69c9cab",
+        "evaluatedAt": "2026-12-12T20:28:35.772Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-12_japan_sapporo/00007.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": "洋上風車"
+      }
+    }
+  ]
+}
