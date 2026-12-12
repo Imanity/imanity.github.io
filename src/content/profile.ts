@@ -5,6 +5,8 @@ export type ProfileExperienceText = {
   organization: string
   location?: string
   summary: string[]
+  /** Short introduction used in the homepage history. */
+  brief: string
   highlights: string[]
 }
 
@@ -59,6 +61,7 @@ export const profile = {
           title: '株式会社ロボトラック',
           organization: '自动驾驶系统开发工程师 (全栈)',
           location: '东京, 日本',
+          brief: '在东京从事自动驾驶数据可视化与路测平台开发。',
           summary: [
             '参与司内新一代自动驾驶数据可视化平台、路测平台开发。',
             '基于 React、Three.js、WebSocket 等完成自驾场景渲染、传感器数据可视化平台搭建。',
@@ -70,6 +73,7 @@ export const profile = {
           title: '株式会社ロボトラック',
           organization: '自動運転システム開発エンジニア（フルスタック）',
           location: '日本・東京',
+          brief: '東京で自動運転データの可視化と路上試験プラットフォームを開発しています。',
           summary: [
             '社内の次世代自動運転データ可視化プラットフォームと路上試験プラットフォームの開発に参加。',
             'React、Three.js、WebSocket などで、自動運転シーンの描画とセンサーデータ可視化プラットフォームを構築。',
@@ -81,6 +85,7 @@ export const profile = {
           title: 'RoboTruck Inc.',
           organization: 'Autonomous Driving Systems Engineer (Full Stack)',
           location: 'Tokyo, Japan',
+          brief: 'Developing autonomous driving visualization and road-testing platforms in Tokyo.',
           summary: [
             "Working on the company's next-generation autonomous driving data visualization and road-testing platforms.",
             'Built autonomous driving scene rendering and a sensor data visualization platform with React, Three.js and WebSocket.',
@@ -97,6 +102,7 @@ export const profile = {
           title: '快手',
           organization: '特效研发工程师 (技术美术)',
           location: '北京, 中国',
+          brief: '维护自研图形引擎，开发水体渲染、辉光等特效，并参与特效性能优化。',
           summary: [
             '使用及维护司内自研图形引擎，针对业务涉及模型制作、骨骼动画、图形渲染等常见场景提供技术支持。',
             '完成水体渲染、辉光后处理等复杂渲染效果开发。',
@@ -108,6 +114,7 @@ export const profile = {
           title: '快手（Kuaishou）',
           organization: 'エフェクト開発エンジニア（テクニカルアーティスト）',
           location: '中国・北京',
+          brief: '独自の描画エンジンを保守し、水面やグローなどのエフェクト開発と性能最適化に携わりました。',
           summary: [
             '社内の独自グラフィックスエンジンを使用・保守し、モデリング、スケルタルアニメーション、レンダリングなど現場でよくある場面を技術面で支援。',
             '水面レンダリングやグローのポストエフェクトなど、複雑な描画効果を開発。',
@@ -119,6 +126,7 @@ export const profile = {
           title: 'Kuaishou',
           organization: 'Effects R&D Engineer (Technical Artist)',
           location: 'Beijing, China',
+          brief: 'Maintained an in-house graphics engine, developed water and bloom effects, and worked on effects performance.',
           summary: [
             "Used and maintained the company's in-house graphics engine, supporting common production work such as modelling, skeletal animation and rendering.",
             'Developed complex rendering effects such as water rendering and bloom post-processing.',
@@ -135,6 +143,7 @@ export const profile = {
           title: '清华大学 硕士研究生',
           organization: '软件学院 计算机辅助设计图形学与可视化研究所',
           location: '北京, 中国',
+          brief: '在软件学院研究多模态医学图像配准，结合传统数学方法与深度学习。',
           summary: [
             '研究通过传统数学方法及深度学习方法实现三维 CT 图像与三维 MRI / 二维 DSA 等不同模态医学图像之间配准。',
           ],
@@ -144,6 +153,7 @@ export const profile = {
           title: '清華大学 修士課程',
           organization: 'ソフトウェア学院 CAD・グラフィックス・可視化研究所',
           location: '中国・北京',
+          brief: 'ソフトウェア学院で、数理的手法と深層学習による異種医用画像の位置合わせを研究しました。',
           summary: [
             '従来の数理的手法と深層学習により、3 次元 CT 画像と 3 次元 MRI・2 次元 DSA など異なるモダリティの医用画像の位置合わせを研究。',
           ],
@@ -153,6 +163,7 @@ export const profile = {
           title: "Tsinghua University, Master's degree",
           organization: 'School of Software, Institute of CAD, Graphics and Visualization',
           location: 'Beijing, China',
+          brief: 'Researched multimodal medical image registration using mathematical methods and deep learning at the School of Software.',
           summary: [
             'Researched registration between 3D CT images and other medical imaging modalities such as 3D MRI and 2D DSA, using both classical mathematical methods and deep learning.',
           ],
@@ -167,6 +178,7 @@ export const profile = {
           title: '清华大学 本科',
           organization: '软件学院',
           location: '北京, 中国',
+          brief: '在清华大学软件学院完成本科学习。',
           summary: [],
           highlights: [],
         },
@@ -174,6 +186,7 @@ export const profile = {
           title: '清華大学 学士課程',
           organization: 'ソフトウェア学院',
           location: '中国・北京',
+          brief: '清華大学ソフトウェア学院で学部課程を修了しました。',
           summary: [],
           highlights: [],
         },
@@ -181,6 +194,7 @@ export const profile = {
           title: "Tsinghua University, Bachelor's degree",
           organization: 'School of Software',
           location: 'Beijing, China',
+          brief: 'Completed undergraduate studies at Tsinghua’s School of Software.',
           summary: [],
           highlights: [],
         },

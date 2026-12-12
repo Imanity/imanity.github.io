@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { ArrowRight, ArrowUpRight, Clock, Mail, MapPin } from 'lucide-react'
 import { formatPhotoDateTime, type Photo } from '@imanity/tabi-gallery'
 import { GithubIcon } from '../components/ui/GithubIcon'
-import { profile } from '../content/profile'
+import { isCurrentPeriod, profile } from '../content/profile'
 import { projects } from '../content/projects'
 import { type LoadedGallery, useGallery } from '../gallery/GalleryProvider'
 import { createRandomPhotoRanks, sortPhotos } from '../gallery/sortPhotos'
@@ -132,6 +132,9 @@ export function HomePage() {
   const [firstName, ...restOfName] = profile.name.split(' ')
   const current = profile.experiences[0]
   const currentText = current ? localize(current.text) : null
+  const previousExperiences = profile.experiences.filter(
+    (experience) => !isCurrentPeriod(experience.period),
+  )
 
   return (
     <div className="home">
@@ -275,37 +278,64 @@ export function HomePage() {
         </header>
 
         <div className="home-now">
-          {current && currentText ? (
-            <a className="card now-card" href="/about">
-              <span aria-hidden="true" className="card-corner">
-                <ArrowUpRight size={16} strokeWidth={2} />
-              </span>
-              <p className="label">{t.home.current}</p>
-              <h3>{currentText.title}</h3>
-              <p className="now-card-role">{currentText.organization}</p>
-              <p className="now-card-meta">
-                <span>
-                  <Clock aria-hidden="true" size={14} strokeWidth={2} />
-                  {formatPeriod(current.period)}
+          <div className="home-background">
+            {current && currentText ? (
+              <a className="card now-card" href="/about">
+                <span aria-hidden="true" className="card-corner">
+                  <ArrowUpRight size={16} strokeWidth={2} />
                 </span>
-                {currentText.location ? (
+                <p className="label">{t.home.current}</p>
+                <h3>{currentText.title}</h3>
+                <p className="now-card-role">{currentText.organization}</p>
+                <p className="now-card-meta">
                   <span>
-                    <MapPin aria-hidden="true" size={14} strokeWidth={2} />
-                    {currentText.location}
+                    <Clock aria-hidden="true" size={14} strokeWidth={2} />
+                    {formatPeriod(current.period)}
                   </span>
+                  {currentText.location ? (
+                    <span>
+                      <MapPin aria-hidden="true" size={14} strokeWidth={2} />
+                      {currentText.location}
+                    </span>
+                  ) : null}
+                </p>
+                {currentText.highlights.length > 0 ? (
+                  <ul className="chip-list">
+                    {currentText.highlights.map((highlight) => (
+                      <li className="chip" key={highlight}>
+                        {highlight}
+                      </li>
+                    ))}
+                  </ul>
                 ) : null}
-              </p>
-              {currentText.highlights.length > 0 ? (
-                <ul className="chip-list">
-                  {currentText.highlights.map((highlight) => (
-                    <li className="chip" key={highlight}>
-                      {highlight}
-                    </li>
-                  ))}
-                </ul>
-              ) : null}
-            </a>
-          ) : null}
+              </a>
+            ) : null}
+
+            {previousExperiences.length > 0 ? (
+              <section aria-labelledby="history-title" className="card now-card history-card">
+                <header className="history-card-head">
+                  <h3 id="history-title">{t.home.history}</h3>
+                  <a className="link-arrow" href="/about">
+                    {t.home.fullHistory}
+                    <ArrowRight aria-hidden="true" size={15} strokeWidth={2} />
+                  </a>
+                </header>
+                <ol className="home-history">
+                  {previousExperiences.map((experience) => {
+                    const text = localize(experience.text)
+
+                    return (
+                      <li key={experience.period}>
+                        <span className="home-history-period">{formatPeriod(experience.period)}</span>
+                        <h4>{text.title}</h4>
+                        <p>{text.brief}</p>
+                      </li>
+                    )
+                  })}
+                </ol>
+              </section>
+            ) : null}
+          </div>
 
           <a className="card now-card" href="/projects">
             <span aria-hidden="true" className="card-corner">

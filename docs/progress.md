@@ -1,5 +1,22 @@
 # 项目进度
 
+## 2026-12-13 · 首页经历摘要
+
+- 在首页近况左栏的「目前」卡片下增加「过往经历」，按时间倒序展示快手、清华硕士与本科三段简短介绍，填补项目列表扩充后的留白。
+- 摘要维护在 `profile.experiences[].text.*.brief`，中日英三语齐全；完整经历入口跳转 `/about`，手机端按顺序纵向展示。
+- 验证：生产构建、三语切换、390px 布局及完整经历链接通过，无横向溢出；简介页仍显示四段完整经历。
+
+## 2026-12-13 · Projects 内容更新
+
+- 已执行 `git pull --ff-only`，主页 main 更新至 `051c907`。
+- 盘点 `D:/Projects` 的当前项目，Projects 从 4 项扩充至 8 项，补充 Tentaikansoku、Remote Dashboard、Yuuyake、DenshaNihongo 的中日英介绍与详情。
+- SuumoViz 改为首都圈买房与租房新版介绍，主要入口使用实际 VM 部署，保留东京 Pages 版链接；Tamatamatori 更新为最多四目标的构图搜索，并记录 VM 服务版。
+- 加入 SuumoViz VM 实图、Tentaikansoku 实拍验收图和明确标注的 Dashboard 演示图。后台采集与数据准备项目按实际阶段说明。
+- 来源与截图维护规则见 [Projects 内容维护](projects.md)。
+- 验证：`npm run build` 与 `git diff --check` 通过；浏览器核对八个详情页、三语切换、六张项目图片加载及 390px 列表布局，无横向溢出，页面无控制台错误。
+
+以下保留 2026-11-03 的阶段记录。
+
 > 依据当前仓库代码整理，更新于 2026-11-03。
 
 ## 当前阶段

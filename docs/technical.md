@@ -68,8 +68,8 @@ GitHub Pages 直接访问 `/photos` 等路径时会先返回 `public/404.html`�
 
 - 界面文案：`src/i18n/messages.ts`（中日英三份，键必须一致）
 - 个人资料：`src/content/profile.ts`（`text` 与每段经历的 `text` 按语言填写）
-- 项目列表与详情：`src/content/projects.ts`（`slug` 决定详情页地址，`links` 的第一项为主要入口；`text`、链接名与截图说明按语言填写）
-- 项目截图：`public/assets/projects/<slug>.webp`（1440×900 视口截图，WebP），在 `projects.ts` 的 `image` 中登记尺寸、替代文字与图注
+- 项目列表与详情：`src/content/projects.ts` 与 `src/content/projectCatalog.ts`（前者定义类型与顺序；`slug` 决定详情页地址，`links` 的第一项为主要入口；`text`、链接名与截图说明按语言填写）
+- 项目截图：`public/assets/projects/` 中的 WebP / JPEG，在项目的 `image` 中登记真实尺寸、替代文字与图注；来源、部署状态与本次盘点见 [Projects 内容维护](projects.md)
 - 图库清单：`public/data/galleries/index.json`
 - 照片配置：`public/data/galleries/*.json`
 - 标签和国家词表：`public/data/gallery-taxonomy.json`

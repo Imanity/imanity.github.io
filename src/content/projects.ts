@@ -1,4 +1,5 @@
 import type { Localized } from '../i18n/locales'
+import { denshaNihongo, remoteDashboard, suumoviz, tentaikansoku, yuuyake } from './projectCatalog'
 
 export type ProjectLink = {
   /** site: 在线地址；repo: 源码仓库；page: 本站内的页面 */
@@ -112,9 +113,9 @@ export const projects: Project[] = [
               'Open-Meteo 七天逐小时云量与降水、潮汐、NOAA 极光预报、流星雨密度估算、彗星目录，以及 ISS 与天宫空间站的过境轨迹。',
           },
           {
-            title: '反向推算',
+            title: '构图约束搜索',
             description:
-              '找时间、找机位或两者都找：地图画出按 DEM 通视区分的对齐线与候选机位，结果可试看、存为机位或导出 .ics 日历。',
+              '指定最多四个地面或天体目标在画面里的位置，按机位、日期、月相和天空条件搜索；结合 DEM 通视检查结果，可试看、存为机位或导出 .ics 日历。',
           },
           {
             title: '机位保存与分享',
@@ -132,7 +133,7 @@ export const projects: Project[] = [
           'Astronomy Engine 本地计算星历，satellite.js（SGP4）推算空间站轨道；反向推算在 Web Worker 中逐日求解。',
           '推算结果与山中湖钻石富士实拍时刻对照，中位差约 1 分钟。',
           'GitHub Actions 每 3 小时更新空间站轨道与彗星目录，测试通过后发布到 GitHub Pages。',
-          '双部署：GitHub Pages 为纯前端版；本地 Node 服务额外提供文件机位库与 Agent 对话。',
+          'GitHub Pages 提供纯前端版；Node 服务版提供文件机位库与 Agent 对话，也已在 GCP VM 运行并接入 Remote Dashboard。',
         ],
         credits: [
           '地图：OpenFreeMap、OpenMapTiles、OpenStreetMap',
@@ -175,9 +176,9 @@ export const projects: Project[] = [
               'Open-Meteo の 7 日間・1 時間ごとの雲量と降水、潮汐、NOAA のオーロラ予報、流星群の出現数の見積もり、彗星カタログ、ISS と天宮の通過軌道。',
           },
           {
-            title: '逆算',
+            title: '構図条件の検索',
             description:
-              '時刻・撮影地・その両方を求められます。地図には DEM による見通しを区別した整列線と候補地が描かれ、結果は試し見、撮影地として保存、.ics カレンダーへの書き出しができます。',
+              '地上・天体の対象を最大4つ指定し、画面内の位置、撮影地、日付、月相、空の条件から検索。DEM の見通しも確認し、結果を試写、撮影地として保存、.ics カレンダーへ書き出せます。',
           },
           {
             title: '撮影地の保存と共有',
@@ -195,7 +196,7 @@ export const projects: Project[] = [
           'Astronomy Engine で天体暦をローカル計算し、satellite.js（SGP4）で宇宙ステーションの軌道を推算。逆算は Web Worker で日ごとに解く。',
           '逆算結果を山中湖のダイヤモンド富士の実写時刻と照合し、差の中央値は約 1 分。',
           'GitHub Actions が 3 時間ごとに宇宙ステーションの軌道と彗星カタログを更新し、テスト通過後に GitHub Pages へ公開。',
-          '2 つのデプロイ形態：GitHub Pages はフロントエンドのみ、ローカルの Node サーバー版はファイル式の撮影地ライブラリとエージェントチャットを追加。',
+          'GitHub Pages はフロントエンドのみ。Node サーバー版はファイル式の撮影地ライブラリとエージェントチャットを提供し、GCP VM でも稼働して Remote Dashboard に接続済み。',
         ],
         credits: [
           '地図：OpenFreeMap、OpenMapTiles、OpenStreetMap',
@@ -239,9 +240,9 @@ export const projects: Project[] = [
               'Seven-day hourly cloud cover and precipitation from Open-Meteo, tides, NOAA aurora forecasts, meteor shower rate estimates, a comet catalogue, and ISS and Tiangong passes.',
           },
           {
-            title: 'Reverse planning',
+            title: 'Composition search',
             description:
-              'Solve for the time, the spot, or both. The map draws alignment lines and candidate spots, marked by DEM line of sight; results can be previewed, saved as shots or exported to an .ics calendar.',
+              'Set frame positions for up to four ground or celestial targets and search by location, date, moon phase and sky conditions. Check DEM line of sight, preview results, save shots or export an .ics calendar.',
           },
           {
             title: 'Save and share shots',
@@ -259,7 +260,7 @@ export const projects: Project[] = [
           'Astronomy Engine computes ephemerides locally and satellite.js (SGP4) propagates station orbits; reverse planning solves day by day in a Web Worker.',
           'Solved times were checked against photos of Diamond Fuji at Lake Yamanaka: the median difference is about one minute.',
           'GitHub Actions refreshes station orbits and the comet catalogue every three hours and publishes to GitHub Pages once the tests pass.',
-          'Two deployments: GitHub Pages serves the front end only, while a local Node server adds a file-based shot library and agent chat.',
+          'GitHub Pages serves the front-end edition. The Node server adds a file-based shot library and agent chat, and also runs on a GCP VM monitored by Remote Dashboard.',
         ],
         credits: [
           'Maps: OpenFreeMap, OpenMapTiles, OpenStreetMap',
@@ -270,206 +271,11 @@ export const projects: Project[] = [
       },
     },
   },
-  {
-    slug: 'suumoviz',
-    name: 'Suumoviz',
-    status: 'active',
-    period: '2026.9 - Present',
-    tags: ['Python', 'React', 'TypeScript', 'GitHub Actions'],
-    links: [
-      {
-        kind: 'site',
-        label: { 'zh-CN': '查看地图', ja: '地図を見る', en: 'View map' },
-        href: 'https://imanity.github.io/suumoviz/',
-      },
-      { kind: 'repo', label: githubLabel, href: 'https://github.com/Imanity/suumoviz' },
-    ],
-    image: {
-      src: '/assets/projects/suumoviz.webp',
-      width: 1440,
-      height: 900,
-      alt: {
-        'zh-CN': '东京都中古マンション单价均价的分区着色地图，左侧为类别、维度、时间轴与走势',
-        ja: '東京都の中古マンションの平米単価平均を地域別に塗り分けた地図。左に種別・指標・タイムライン・推移',
-        en: 'Choropleth map of the average price per m² of used condos in Tokyo, with category, metric, timeline and trend on the left',
-      },
-      caption: {
-        'zh-CN': '中古マンション单价均价，按区市町村着色',
-        ja: '中古マンションの平米単価平均（区市町村別）',
-        en: 'Average price per m² of used condos, by municipality',
-      },
-    },
-    text: {
-      'zh-CN': {
-        summary: 'SUUMO 东京在售房源采集与房价地图可视化。',
-        overview: [
-          '每天自动采集一次东京都 SUUMO 在售房源（中古／新築マンション、新築／中古一戸建て）的列表页，按区域统计价格，在地图上分区着色展示。',
-          '地图随缩放在区市町村、町・大字、丁目・字三级区域间切换，可选单价或总价的均价、中位数以及在售套数作为着色维度；拖动时间轴回看任意一天，点击区域查看走势。',
-          '采集遵守 robots.txt，单连接、每 5 秒 1 页，按 7 天轮转每天只扫约 1/7 的列表页；网页只发布按区域汇总的数字，不发布单条房源。',
-        ],
-        features: [
-          {
-            title: '克制的采集',
-            description:
-              '每次运行前重新读取 robots.txt，请求间隔不少于 5 秒；遇到 403、429 或验证码立即停止，并冷却 24 小时（7 天内再次触发为 72 小时）。',
-          },
-          {
-            title: '7 天轮转',
-            description:
-              '全量约 700 个列表页，每天约 100 页，每 7 天覆盖全部房源一次；按地址升序分页，轮转不易漂移。',
-          },
-          {
-            title: '房源状态与事件',
-            description:
-              '维护房源状态表，生成新挂牌、调价与下架事件；最后一次被扫到后 9 天内算在售，下架超过 90 天移入归档，历史统计保持不变。',
-          },
-          {
-            title: '地址到区域',
-            description:
-              '列表页地址经国交省「位置参照情報」对应到町丁目，再关联 e-Stat 2020 国勢調査小地域边界。',
-          },
-          {
-            title: '分区着色地图',
-            description:
-              '地理院タイル淡色底图上按连续色阶着色，三级区域随缩放切换，也可固定粒度；无数据或样本不足的区域不着色。',
-          },
-          {
-            title: '时间轴与走势',
-            description:
-              '按日期还原当天的在售状态，沿时间轴查看变化；点击区域显示当前维度的走势，侧栏列出地图范围内的区域排行。',
-          },
-          {
-            title: '数据保护',
-            description:
-              '采集结果逐行编码混淆后存放在 data 分支，每天的差异与明文一样小；样本少于 3 套的区域不显示价格，避免暴露单套房源。',
-          },
-        ],
-        implementation: [
-          'Python 3.12 采集包：列表页解析、限速抓取、轮转计划、合并统计与编码；pytest 测试完全离线，ruff 检查。',
-          'GitHub Actions 每天日本时间 03:17 定时采集，提交 data 分支后重新构建并发布 Pages。',
-          '前端为 Vite + React + MapLibre GL JS；区域边界由 mapshaper 简化为三级共用边线的 TopoJSON。',
-        ],
-        credits: [
-          '底图：地理院タイル（国土地理院）',
-          '地址对照：大字・町丁目レベル位置参照情報（国土交通省）',
-          '区域边界：国勢調査 2020 年小地域境界データ（総務省統計局 e-Stat）',
-          '房源：SUUMO 列表页，网页只展示按区域汇总的统计值',
-        ],
-      },
-      ja: {
-        summary: 'SUUMO の東京の売り物件を収集し、価格を地図で可視化。',
-        overview: [
-          '東京都の SUUMO の売り物件（中古・新築マンション、新築・中古一戸建て）の一覧ページを毎日自動で収集し、地域ごとに価格を集計して、地図に塗り分けて表示します。',
-          '地図はズームに応じて区市町村、町・大字、丁目・字の 3 階層を切り替え、平米単価または総額の平均・中央値、掲載件数を色分けの指標に選べます。タイムラインで任意の日を振り返り、地域をクリックすると推移を表示します。',
-          '収集は robots.txt に従い、1 接続・5 秒に 1 ページのペースで、7 日間のローテーションにより毎日一覧ページの約 1/7 だけを巡回します。Web では地域ごとの集計値のみを公開し、個別の物件は公開しません。',
-        ],
-        features: [
-          {
-            title: '控えめな収集',
-            description:
-              '実行のたびに robots.txt を読み直し、リクエスト間隔は 5 秒以上。403・429・CAPTCHA に遭遇したらすぐに停止し、24 時間（7 日以内の再発時は 72 時間）休止します。',
-          },
-          {
-            title: '7 日間ローテーション',
-            description:
-              '全体で約 700 の一覧ページを 1 日約 100 ページずつ巡回し、7 日で全物件を一巡。住所の昇順でページ分けするため、ローテーションがずれにくい。',
-          },
-          {
-            title: '物件の状態とイベント',
-            description:
-              '物件の状態表を保持し、新規掲載・価格変更・掲載終了のイベントを生成。最後に確認されてから 9 日以内を掲載中とみなし、終了から 90 日を超えた物件はアーカイブへ移して、過去の集計を保ちます。',
-          },
-          {
-            title: '住所から地域へ',
-            description:
-              '一覧ページの住所を国土交通省「位置参照情報」で町丁目に対応付け、e-Stat の 2020 年国勢調査小地域境界と結び付けます。',
-          },
-          {
-            title: '塗り分け地図',
-            description:
-              '地理院タイルの淡色地図の上に連続カラースケールで塗り分け。3 階層はズームで切り替わり、粒度の固定も可能。データがない、または件数が少ない地域は塗りません。',
-          },
-          {
-            title: 'タイムラインと推移',
-            description:
-              '日付ごとにその日の掲載状況を復元し、タイムラインで変化を追えます。地域をクリックすると現在の指標の推移を表示し、サイドバーには地図範囲内の地域ランキングを表示します。',
-          },
-          {
-            title: 'データ保護',
-            description:
-              '収集結果は行ごとに難読化して data ブランチに保存し、日々の差分は平文と同じくらい小さく保ちます。3 件未満の地域は価格を表示せず、個別の物件が特定されないようにしています。',
-          },
-        ],
-        implementation: [
-          'Python 3.12 の収集パッケージ：一覧ページの解析、レート制限付き取得、ローテーション計画、マージと集計、難読化。pytest は完全オフラインで実行し、ruff で検査。',
-          'GitHub Actions が毎日日本時間 03:17 に収集し、data ブランチへコミットしたあと Pages を再ビルドして公開。',
-          'フロントエンドは Vite + React + MapLibre GL JS。地域境界は mapshaper で 3 階層が境界線を共有する TopoJSON に簡略化。',
-        ],
-        credits: [
-          '地図：地理院タイル（国土地理院）',
-          '住所対照：大字・町丁目レベル位置参照情報（国土交通省）',
-          '地域境界：国勢調査 2020 年小地域境界データ（総務省統計局 e-Stat）',
-          '物件：SUUMO の一覧ページ。Web では地域ごとの集計値のみを表示',
-        ],
-      },
-      en: {
-        summary: 'Collects Tokyo for-sale listings from SUUMO and maps prices by area.',
-        overview: [
-          'Every day it collects the SUUMO listing pages for homes for sale across Tokyo (used and new condos, new and used houses), aggregates prices by area and colours them on a map.',
-          'The map switches between three levels (municipality, town and chōme) as you zoom. Colour by the average or median price per m² or total price, or by the number of listings; scrub the timeline to any past day and click an area to see its trend.',
-          'Collection follows robots.txt with a single connection at one page every five seconds, and a seven-day rotation visits only about a seventh of the listing pages each day. The site publishes per-area aggregates only, never individual listings.',
-        ],
-        features: [
-          {
-            title: 'Polite collection',
-            description:
-              'Re-reads robots.txt on every run and waits at least five seconds between requests. A 403, 429 or CAPTCHA stops the run at once and pauses collection for 24 hours (72 hours if it happens again within seven days).',
-          },
-          {
-            title: 'Seven-day rotation',
-            description:
-              'About 700 listing pages in total, roughly 100 a day, covering every listing once a week. Pages are sorted by address so the rotation stays stable.',
-          },
-          {
-            title: 'Listing states and events',
-            description:
-              'Keeps a table of listing states and records new listings, price changes and removals. A listing counts as on sale for nine days after it was last seen; listings gone for over 90 days move to an archive so past statistics stay unchanged.',
-          },
-          {
-            title: 'From address to area',
-            description:
-              "Addresses are matched to chōme with MLIT's location reference data, then linked to the 2020 census small-area boundaries from e-Stat.",
-          },
-          {
-            title: 'Choropleth map',
-            description:
-              'Areas are coloured on a continuous scale over the GSI pale base map. The three levels switch with zoom or can be fixed; areas with no data or too few listings stay blank.',
-          },
-          {
-            title: 'Timeline and trends',
-            description:
-              'Rebuilds what was on sale on each date so you can follow changes along the timeline. Clicking an area shows the trend for the current metric, and the sidebar ranks the areas in view.',
-          },
-          {
-            title: 'Data protection',
-            description:
-              "Collected data is obfuscated line by line on a data branch, keeping daily diffs as small as plain text. Areas with fewer than three listings show no price, so single homes can't be identified.",
-          },
-        ],
-        implementation: [
-          'Python 3.12 collector: listing parsing, rate-limited fetching, rotation planning, merging, statistics and obfuscation; pytest runs fully offline, checked with ruff.',
-          'GitHub Actions collects daily at 03:17 Japan time, commits to the data branch, then rebuilds and publishes Pages.',
-          'Front end in Vite + React + MapLibre GL JS; area boundaries are simplified with mapshaper into a TopoJSON whose three levels share edges.',
-        ],
-        credits: [
-          'Base map: GSI Tiles (Geospatial Information Authority of Japan)',
-          'Address matching: ōaza and chōme location reference data (MLIT)',
-          'Area boundaries: 2020 Census small-area boundary data (Statistics Bureau, e-Stat)',
-          'Listings: SUUMO listing pages; the site shows per-area aggregates only',
-        ],
-      },
-    },
-  },
+  tentaikansoku,
+  suumoviz,
+  remoteDashboard,
+  yuuyake,
+  denshaNihongo,
   {
     slug: 'tabi-gallery',
     name: 'Tabi Gallery',

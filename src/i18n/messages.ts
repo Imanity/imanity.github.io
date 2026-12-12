@@ -39,6 +39,8 @@ const zhCN = {
     nowEyebrow: 'Now',
     nowTitle: '近况',
     current: '目前',
+    history: '过往经历',
+    fullHistory: '完整经历',
     projects: '项目',
   },
   photos: {
@@ -168,6 +170,8 @@ const ja: Messages = {
     nowEyebrow: 'Now',
     nowTitle: '近況',
     current: '現在',
+    history: 'これまでの経歴',
+    fullHistory: '経歴の詳細',
     projects: 'プロジェクト',
   },
   photos: {
@@ -295,6 +299,8 @@ const en: Messages = {
     nowEyebrow: 'Now',
     nowTitle: "What I'm up to",
     current: 'Currently',
+    history: 'Previously',
+    fullHistory: 'Full background',
     projects: 'Projects',
   },
   photos: {
