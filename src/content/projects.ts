@@ -1,5 +1,13 @@
 import type { Localized } from '../i18n/locales'
-import { denshaNihongo, remoteDashboard, suumoviz, tentaikansoku, yuuyake } from './projectCatalog'
+import {
+  denshaNihongo,
+  hoshizoraMieru,
+  keshikiEngine,
+  remoteDashboard,
+  suumoviz,
+  tentaikansoku,
+  yuuyake,
+} from './projectCatalog'
 
 export type ProjectLink = {
   /** site: 在线地址；repo: 源码仓库；page: 本站内的页面 */
@@ -53,7 +61,7 @@ export const projects: Project[] = [
     name: 'Tamatamatori',
     status: 'active',
     period: '2026.11 - Present',
-    tags: ['React', 'TypeScript', 'WebGL'],
+    tags: ['React', 'TypeScript', 'MapLibre', 'KeshikiEngine', 'MCP'],
     links: [
       {
         kind: 'site',
@@ -68,22 +76,22 @@ export const projects: Project[] = [
       height: 900,
       alt: {
         'zh-CN':
-          '山中湖机位的钻石富士预览：太阳落在富士山顶，左侧地图画出机位与日月方位线，下方为镜头与时间轴',
-        ja: '山中湖から見たダイヤモンド富士のプレビュー。太陽が富士山頂に沈み、左の地図には撮影地と太陽・月の方位線、下にはレンズ設定とタイムライン',
-        en: 'Preview of Diamond Fuji from Lake Yamanaka: the sun sets on the summit, the map on the left shows the camera spot and sun and moon bearings, with lens settings and a timeline below',
+          'Tamatamatori 工作区：左侧地图上的机位与拍摄方向，中间是蓝调时刻的东京塔预览，右侧为图层与标注，下方为镜头参数',
+        ja: 'Tamatamatori の作業画面。左の地図に撮影地と方向、中央にブルーアワーの東京タワーのプレビュー、右にレイヤーとラベル、下にレンズ設定',
+        en: 'Tamatamatori workspace: camera spot and direction on the map, a blue-hour preview of Tokyo Tower, layers and labels on the right, lens settings below',
       },
       caption: {
-        'zh-CN': '山中湖机位，2027-02-14 16:23 的钻石富士预览',
-        ja: '山中湖から、2027-02-14 16:23 のダイヤモンド富士',
-        en: 'Diamond Fuji from Lake Yamanaka, 2027-02-14 16:23',
+        'zh-CN': '线上版 · 2027-01-16 17:20 的东京塔预览（模拟画面）',
+        ja: '公開版 · 2027-01-16 17:20 の東京タワー（シミュレーション）',
+        en: 'Live app · Tokyo Tower on 2027-01-16 at 17:20 (simulated view)',
       },
     },
     text: {
       'zh-CN': {
-        summary: '摄影机位规划工具：地图选机位，预览地形、日月与星空。',
+        summary: '摄影机位规划工具：在地图上选机位、预览画面，也能从想要的画面反推机位与时刻。',
         overview: [
-          '面向风光与星空摄影的拍摄规划 Web App。在地图上放置机位、设定朝向与镜头，选好拍摄时刻，就能在预览中看到这个机位实际的山体轮廓与水面，以及太阳、月亮、星空和银河在画面里的位置。',
-          '预览以真实 DEM 高程渲染地形，相机按机位高程加离地高度定位，匹配焦距、画幅与横竖幅；日月、星点和深空天体与地形共享深度，可以直接判断是否会被山体遮挡。',
+          '面向风光与星空摄影的拍摄规划 Web App。在地图上放置机位、设定朝向与镜头，选好拍摄时刻，就能在预览中看到这个机位实际的山体、水面、建筑与树林，以及太阳、月亮、星空和银河在画面里的位置。',
+          '预览由与 HoshizoraMieru 共用的渲染库 KeshikiEngine 绘制，天空与地面都按物理亮度计算，可以在肉眼所见与相机照片之间切换。相机按机位高程加离地高度定位，匹配焦距、画幅与横竖幅，日月星辰会不会被山或楼挡住一看便知。',
           '除了“给定时间看画面”，也能反过来推算：在画面里放下日月的期望位置，列出天体落到该处的日期与时刻；或在地图上选定山顶、地标，求出能让日月落在它顶部的机位，例如钻石富士。',
         ],
         features: [
@@ -93,9 +101,9 @@ export const projects: Project[] = [
               '在 OpenFreeMap 底图上放置机位、拖动方向把手，扇形实时显示水平视场；支持地点搜索、定位和直接粘贴经纬度。',
           },
           {
-            title: '真实地形预览',
+            title: '山体、建筑与树林',
             description:
-              '以 Mapterhorn DEM 渲染山体、OpenMapTiles 水体显示水面，长焦时按视场细化地形网格；可开启周边约 5 km 的建筑体块与地标精模参与遮挡。',
+              '真实高程生成山体与水面，加上推算的积雪、附近的建筑与桥梁、示意的树林，以及东京塔、晴空塔等 22 处自制地标精模，一起参与遮挡；日本部分城市使用实测模型。',
           },
           {
             title: '日月与天象',
@@ -105,22 +113,22 @@ export const projects: Project[] = [
           {
             title: '星空与深空',
             description:
-              '亮星、88 星座连线与银河全景纹理，M31、M42、马头等深空目标提供影像参考，区分未改机与 Hα 改机的相机响应，可叠加光污染图集。',
+              '亮星、88 星座、银河与银河拱桥，15 个深空目标可搜索并一键朝向；相机可自动或手动曝光，并对比普通、改机与窄带三种相机的差别，可叠加当地光污染。',
           },
           {
             title: '天气与动态目标',
             description:
-              'Open-Meteo 七天逐小时云量与降水、潮汐、NOAA 极光预报、流星雨密度估算、彗星目录，以及 ISS 与天宫空间站的过境轨迹。',
+              '按预报显示云、云海、雨雪与雨后的湿地面，提示雷暴、彩虹与日月晕的位置；另有潮汐、极光、流星雨数量估算、彗星，以及 ISS 与天宫的过境轨迹。',
           },
           {
             title: '构图约束搜索',
             description:
-              '指定最多四个地面或天体目标在画面里的位置，按机位、日期、月相和天空条件搜索；结合 DEM 通视检查结果，可试看、存为机位或导出 .ics 日历。',
+              '指定最多四个地面或天体目标在画面里的位置，按机位、日期、月相和天空条件搜索；搜索后自动检查树林、水面与建筑，未见遮挡的排在前面，可试看、存为机位或导出 .ics 日历。',
           },
           {
             title: '机位保存与分享',
             description:
-              '机位保存位置、方向、镜头、时间与图层设置，可通过链接或分享码分享，打开后先预览、确认后才应用。',
+              '机位保存位置、方向、镜头、时间与图层设置，可通过链接或分享码分享，打开后先预览、确认后才应用；整个机位库可以导出与导入。',
           },
           {
             title: '面向 AI 的接口',
@@ -129,24 +137,25 @@ export const projects: Project[] = [
           },
         ],
         implementation: [
-          'React 19 + TypeScript + Vite；MapLibre GL JS 固定为 6.16.0，并通过补丁支持远山地形 LOD 与空间投影。',
+          'React 19 + TypeScript + Vite；地图用 MapLibre GL JS，拍摄预览于 2026 年 12 月改由 KeshikiEngine（WebGL2）绘制。',
           'Astronomy Engine 本地计算星历，satellite.js（SGP4）推算空间站轨道；反向推算在 Web Worker 中逐日求解。',
           '推算结果与山中湖钻石富士实拍时刻对照，中位差约 1 分钟。',
+          '界面支持中文、英语与日语，构建时检查三语词条是否齐全。',
           'GitHub Actions 每 3 小时更新空间站轨道与彗星目录，测试通过后发布到 GitHub Pages。',
           'GitHub Pages 提供纯前端版；Node 服务版提供文件机位库与 Agent 对话，也已在 GCP VM 运行并接入 Remote Dashboard。',
         ],
         credits: [
           '地图：OpenFreeMap、OpenMapTiles、OpenStreetMap',
-          '高程：Mapterhorn DEM',
-          '天文：Astronomy Engine、HYG 星表、ESO/S. Brunier 银河全景',
+          '地面：Mapterhorn、EOxCloudless、Overture Maps、国土交通省 PLATEAU',
+          '天文：Astronomy Engine、HYG 星表、NASA/GSFC Deep Star Maps',
           '环境：Open-Meteo、NOAA SWPC、World Atlas 2015 光污染图集',
         ],
       },
       ja: {
-        summary: '撮影計画ツール：地図で撮影地を選び、地形・太陽と月・星空をプレビュー。',
+        summary: '撮影計画ツール：地図で撮影地を選んでプレビュー。撮りたい構図から場所と時刻を逆算することもできます。',
         overview: [
-          '風景・星景写真のための撮影計画 Web アプリです。地図上に撮影地を置き、向きとレンズを決めて撮影時刻を選ぶと、その場所から見える実際の山の稜線や水面、そして太陽・月・星空・天の川が画面のどこに来るかをプレビューできます。',
-          'プレビューは実際の DEM 標高データで地形を描画し、カメラは撮影地の標高に地上高を加えた位置に置かれ、焦点距離・センサーサイズ・縦横を反映します。太陽・月・星・深宇宙天体は地形と深度を共有するので、山に隠れるかどうかをそのまま確認できます。',
+          '風景・星景写真のための撮影計画 Web アプリです。地図上に撮影地を置き、向きとレンズを決めて撮影時刻を選ぶと、その場所から見える実際の山、水面、建物、森林と、太陽・月・星空・天の川が画面のどこに来るかをプレビューできます。',
+          'プレビューは HoshizoraMieru と共用の描画ライブラリ KeshikiEngine が描きます。空も地面も物理的な輝度で計算し、肉眼の見え方とカメラの写り方を切り替えられます。カメラは撮影地の標高に地上高を加えた位置に置かれ、焦点距離・センサーサイズ・縦横を反映。太陽や月、星が山や建物に隠れるかどうかをひと目で確認できます。',
           '「時刻を決めて画面を見る」だけでなく、逆算もできます。画面に太陽や月を置きたい位置を指定すると、そこに来る日付と時刻を一覧にします。地図で山頂やランドマークを選べば、太陽や月がその真上に来る撮影地（ダイヤモンド富士など）を求めます。',
         ],
         features: [
@@ -156,9 +165,9 @@ export const projects: Project[] = [
               'OpenFreeMap の地図に撮影地を置き、方向ハンドルをドラッグすると、水平画角が扇形でリアルタイムに表示されます。地名検索、現在地、緯度経度の貼り付けにも対応。',
           },
           {
-            title: '実地形のプレビュー',
+            title: '山・建物・森林',
             description:
-              'Mapterhorn DEM で山を、OpenMapTiles の水域で水面を描画し、望遠では画角に合わせて地形メッシュを細かくします。周囲約 5 km の建物ボリュームやランドマークの精密モデルも遮蔽に加えられます。',
+              '実際の標高から山と水面を描き、推定した積雪、周囲の建物や橋、イメージとしての森林、東京タワーや東京スカイツリーなど自作のランドマーク精密モデル22か所を加えて遮蔽を判定。日本の一部都市では実測モデルを使います。',
           },
           {
             title: '太陽・月と天文現象',
@@ -168,22 +177,22 @@ export const projects: Project[] = [
           {
             title: '星空と深宇宙',
             description:
-              '輝星、88 星座の線、天の川のパノラマに加え、M31・M42・馬頭星雲などの深宇宙天体を画像で参照できます。無改造機と Hα 改造機の写り方を切り替えられ、光害マップも重ねられます。',
+              '輝星、88 星座、天の川とそのアーチに対応し、15 の深宇宙天体を検索してワンクリックで向けられます。露出は自動・手動を選べ、無改造・改造・ナローバンドの写り方を比較可能。現地の光害も重ねられます。',
           },
           {
             title: '天気と動く対象',
             description:
-              'Open-Meteo の 7 日間・1 時間ごとの雲量と降水、潮汐、NOAA のオーロラ予報、流星群の出現数の見積もり、彗星カタログ、ISS と天宮の通過軌道。',
+              '予報に基づいて雲、雲海、雨雪、雨上がりの濡れた地面を表示し、雷雨や虹・暈の位置も案内。潮汐、オーロラ、流星群の出現数の見積もり、彗星、ISS と天宮の通過軌道にも対応します。',
           },
           {
             title: '構図条件の検索',
             description:
-              '地上・天体の対象を最大4つ指定し、画面内の位置、撮影地、日付、月相、空の条件から検索。DEM の見通しも確認し、結果を試写、撮影地として保存、.ics カレンダーへ書き出せます。',
+              '地上・天体の対象を最大4つ指定し、画面内の位置、撮影地、日付、月相、空の条件から検索。検索後は森林・水面・建物を自動で確認し、遮るものが見当たらない候補を先に表示。試写、保存、.ics カレンダーへの書き出しができます。',
           },
           {
             title: '撮影地の保存と共有',
             description:
-              '撮影地には位置・方向・レンズ・時刻・レイヤー設定が含まれ、リンクや共有コードで共有できます。開くとまずプレビューが表示され、確認してから適用されます。',
+              '撮影地には位置・方向・レンズ・時刻・レイヤー設定が含まれ、リンクや共有コードで共有できます。開くとまずプレビューが表示され、確認してから適用。ライブラリ全体の書き出しと読み込みにも対応します。',
           },
           {
             title: 'AI 向けのインターフェース',
@@ -192,25 +201,26 @@ export const projects: Project[] = [
           },
         ],
         implementation: [
-          'React 19 + TypeScript + Vite。MapLibre GL JS は 6.16.0 に固定し、パッチで遠景地形の LOD と空間投影に対応。',
+          'React 19 + TypeScript + Vite。地図は MapLibre GL JS、撮影プレビューは 2026 年 12 月に KeshikiEngine（WebGL2）へ移行。',
           'Astronomy Engine で天体暦をローカル計算し、satellite.js（SGP4）で宇宙ステーションの軌道を推算。逆算は Web Worker で日ごとに解く。',
           '逆算結果を山中湖のダイヤモンド富士の実写時刻と照合し、差の中央値は約 1 分。',
+          'UI は中国語・英語・日本語に対応し、ビルド時に3言語の文言が揃っているか確認。',
           'GitHub Actions が 3 時間ごとに宇宙ステーションの軌道と彗星カタログを更新し、テスト通過後に GitHub Pages へ公開。',
           'GitHub Pages はフロントエンドのみ。Node サーバー版はファイル式の撮影地ライブラリとエージェントチャットを提供し、GCP VM でも稼働して Remote Dashboard に接続済み。',
         ],
         credits: [
           '地図：OpenFreeMap、OpenMapTiles、OpenStreetMap',
-          '標高：Mapterhorn DEM',
-          '天文：Astronomy Engine、HYG 星表、ESO/S. Brunier 天の川パノラマ',
+          '地上：Mapterhorn、EOxCloudless、Overture Maps、国土交通省 PLATEAU',
+          '天文：Astronomy Engine、HYG 星表、NASA/GSFC Deep Star Maps',
           '環境：Open-Meteo、NOAA SWPC、World Atlas 2015 光害アトラス',
         ],
       },
       en: {
         summary:
-          'A shot-planning tool: pick a spot on the map and preview the terrain, sun, moon and stars.',
+          'A shot-planning tool: pick a spot on the map and preview the view, or start from the picture you want and find where and when to take it.',
         overview: [
-          'A planning web app for landscape and astrophotography. Place a camera on the map, set the direction and lens, choose a time, and the preview shows the real ridgelines and water from that spot, plus where the sun, moon, stars and Milky Way will sit in the frame.',
-          'The preview renders terrain from real DEM elevation data. The camera sits at the ground elevation plus its height above ground and matches the focal length, sensor and orientation. The sun, moon, stars and deep-sky objects share depth with the terrain, so you can see directly whether a mountain will block them.',
+          'A planning web app for landscape and astrophotography. Place a camera on the map, set the direction and lens, choose a time, and the preview shows the real mountains, water, buildings and woodland from that spot, plus where the sun, moon, stars and Milky Way will sit in the frame.',
+          'KeshikiEngine, the rendering library shared with HoshizoraMieru, draws the preview. Sky and ground are computed as physical brightness, and you can switch between what the eye sees and what a camera records. The camera sits at the ground elevation plus its height above ground and matches the focal length, sensor and orientation, so you can tell at a glance whether a mountain or building will block the sun, moon or stars.',
           'It also works backwards. Mark where you want the sun or moon in the frame and it lists the dates and times it will be there; or pick a summit or landmark on the map and it finds the spots where the sun or moon lines up on top of it, such as Diamond Fuji.',
         ],
         features: [
@@ -220,9 +230,9 @@ export const projects: Project[] = [
               'Drop a camera on the OpenFreeMap base map and drag the direction handle; a wedge shows the horizontal field of view live. Search for places, use your location or paste coordinates.',
           },
           {
-            title: 'Real terrain preview',
+            title: 'Mountains, buildings and woodland',
             description:
-              'Mountains come from the Mapterhorn DEM and water from OpenMapTiles; at long focal lengths the terrain mesh is refined to the field of view. Buildings within about 5 km and detailed landmark models can join the occlusion.',
+              'Real elevation data shapes the mountains and water, joined by estimated snow, nearby buildings and bridges, illustrative woodland and 22 hand-built landmarks such as Tokyo Tower and Tokyo Skytree. All of them count towards occlusion, and some Japanese cities use surveyed models.',
           },
           {
             title: 'Sun, moon and sky events',
@@ -232,22 +242,22 @@ export const projects: Project[] = [
           {
             title: 'Stars and deep sky',
             description:
-              'Bright stars, all 88 constellation figures and a Milky Way panorama, plus image references for deep-sky targets such as M31, M42 and the Horsehead. Switch between stock and Hα-modified camera response and overlay a light-pollution atlas.',
+              'Bright stars, all 88 constellations, the Milky Way and its arch, plus 15 deep-sky targets you can search for and aim at in one click. Expose automatically or by hand, compare stock, modified and narrowband cameras, and overlay local light pollution.',
           },
           {
             title: 'Weather and moving targets',
             description:
-              'Seven-day hourly cloud cover and precipitation from Open-Meteo, tides, NOAA aurora forecasts, meteor shower rate estimates, a comet catalogue, and ISS and Tiangong passes.',
+              'Shows forecast clouds, seas of cloud, rain, snow and wet ground, with hints for thunderstorms and where rainbows or halos would appear. Also covers tides, aurora, meteor counts, comets, and ISS and Tiangong passes.',
           },
           {
             title: 'Composition search',
             description:
-              'Set frame positions for up to four ground or celestial targets and search by location, date, moon phase and sky conditions. Check DEM line of sight, preview results, save shots or export an .ics calendar.',
+              'Set frame positions for up to four ground or celestial targets and search by location, date, moon phase and sky conditions. Results are checked against woodland, water and buildings, with clear views listed first; preview them, save shots or export an .ics calendar.',
           },
           {
             title: 'Save and share shots',
             description:
-              'A shot stores the position, direction, lens, time and layer settings, and can be shared as a link or a code. Opening one shows a preview first and applies it only after you confirm.',
+              'A shot stores the position, direction, lens, time and layer settings, and can be shared as a link or a code. Opening one shows a preview first and applies it only after you confirm. The whole library can be exported and imported.',
           },
           {
             title: 'Built for AI assistants',
@@ -256,21 +266,24 @@ export const projects: Project[] = [
           },
         ],
         implementation: [
-          'React 19 + TypeScript + Vite; MapLibre GL JS is pinned to 6.16.0 and patched for distant-terrain LOD and spatial projection.',
+          'React 19 + TypeScript + Vite, with MapLibre GL JS for the map. The shooting preview moved to KeshikiEngine (WebGL2) in December 2026.',
           'Astronomy Engine computes ephemerides locally and satellite.js (SGP4) propagates station orbits; reverse planning solves day by day in a Web Worker.',
           'Solved times were checked against photos of Diamond Fuji at Lake Yamanaka: the median difference is about one minute.',
+          'The interface comes in Chinese, English and Japanese, and the build checks that all three are complete.',
           'GitHub Actions refreshes station orbits and the comet catalogue every three hours and publishes to GitHub Pages once the tests pass.',
           'GitHub Pages serves the front-end edition. The Node server adds a file-based shot library and agent chat, and also runs on a GCP VM monitored by Remote Dashboard.',
         ],
         credits: [
           'Maps: OpenFreeMap, OpenMapTiles, OpenStreetMap',
-          'Elevation: Mapterhorn DEM',
-          'Astronomy: Astronomy Engine, HYG star catalogue, ESO/S. Brunier Milky Way panorama',
+          'Ground: Mapterhorn, EOxCloudless, Overture Maps, MLIT PLATEAU',
+          'Astronomy: Astronomy Engine, HYG star catalogue, NASA/GSFC Deep Star Maps',
           'Environment: Open-Meteo, NOAA SWPC, World Atlas 2015 of artificial night sky brightness',
         ],
       },
     },
   },
+  hoshizoraMieru,
+  keshikiEngine,
   tentaikansoku,
   suumoviz,
   remoteDashboard,

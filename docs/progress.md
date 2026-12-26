@@ -1,5 +1,13 @@
 # 项目进度
 
+## 2026-12-26 · Projects 新增两项并更新三项
+
+- 新增 HoshizoraMieru 与 KeshikiEngine，Projects 增至 10 项；两者排在 Tamatamatori 之后。
+- Tamatamatori 换新截图，介绍改为由 KeshikiEngine 绘制预览，去掉已不成立的 MapLibre 补丁与 ESO 银河全景说明。
+- Yuuyake 改为已上线的推测、回顾与看板，加入线上链接与截图；DenshaNihongo 改为已完成的学习应用，加入截图，不放入口。
+- 截图参数、公开边界与核对来源见 [Projects 内容维护](projects.md)。
+- 验证：`npm run build` 通过；浏览器检查列表、十个详情页与首页，三种语言各在 1440 px 与 390 px 宽度下打开，图片均载入、无横向溢出、控制台无错误。
+
 ## 2026-12-13 · 首页经历摘要
 
 - 在首页近况左栏的「目前」卡片下增加「过往经历」，按时间倒序展示快手、清华硕士与本科三段简短介绍，填补项目列表扩充后的留白。
