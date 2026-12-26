@@ -1599,12 +1599,15 @@ a.card:hover .card-corner {
   display: grid;
   align-content: start;
   gap: 10px;
+  container-type: inline-size;
 }
 
+/* Long one-word names shrink with their column so they never reach the thumbnail. */
 .project-card h2 {
   margin: 0;
   color: var(--text);
-  font-size: 1.6rem;
+  font-size: clamp(1.15rem, 13cqi, 1.6rem);
+  overflow-wrap: anywhere;
   font-weight: 660;
   letter-spacing: -0.025em;
   line-height: 1.2;
