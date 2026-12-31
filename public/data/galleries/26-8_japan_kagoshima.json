@@ -347,46 +347,6 @@
       }
     },
     {
-      "id": "26-8_japan_kagoshima-c44e6809956a",
-      "title": "流星とひまわり畑",
-      "description": "ペルセウス座流星群",
-      "takenAt": "26.8.12",
-      "tags": [
-        "japan",
-        "astrophotography",
-        "astronomy",
-        "mountain",
-        "flower"
-      ],
-      "location": {
-        "label": "鹿児島 指宿市 西大山駅南のひまわり畑群",
-        "latitude": 31.1826128,
-        "longitude": 130.5838904,
-        "country": "japan"
-      },
-      "sourceHash": "c44e6809956af07453adf807238471eed74b68f4e58a9643518163e34db97309",
-      "aiReview": {
-        "score": 83,
-        "comments": {
-          "zh-CN": "这张照片的强项是把向日葵花田、山体剪影、银河与多道流星串成了一个完整的夜景，既有地面尺度，也有天空的壮阔感。山峰落在左侧，和偏右的银河形成平衡；几道明亮的斜向光迹带来节奏与动势，主体表达鲜明。天空占据大部分画面是合理的，但光迹分布较散，视线会在多个亮点之间游移。光线保留了夜色的克制，地平线的微光勾出山形，黄绿色花田与冷色天空也形成了有趣的色彩对照。不过，前景向日葵整体偏暗，花盘和叶片挤成一片，底部几朵较大的虚焦花又增加了视觉重量，使花田的陪衬作用没有充分发挥。最值得改进的是前景的明暗组织：适度提亮中景花朵、保留底部阴影层次，让花田成为通向山峰和银河的引导。整体有很强的现场氛围和视觉吸引力，但局部层次还不足以让这个丰富场景显得同样精炼。",
-          "en": "The photograph’s strength is its integration of a sunflower field, mountain silhouette, Milky Way and multiple meteor streaks into a coherent night landscape, combining a sense of earthly scale with the vastness of the sky. The mountain on the left balances the Milky Way to the right, while several bright diagonal trails add rhythm and movement, giving the subject a clear identity. Devoting most of the frame to the sky works, although the widely scattered trails pull the eye between several bright points. The restrained light preserves the nighttime atmosphere, a faint horizon glow defines the mountain, and the yellow-green field makes an appealing colour contrast with the cool sky. However, the sunflowers are too dark overall: flower heads and leaves merge together, and several large, blurred blooms at the bottom add visual weight, limiting the field’s supporting role. The most valuable improvement would be better tonal organization in the foreground: gently lift the middle-distance flowers while retaining shadow detail below, allowing the field to lead toward the mountain and Milky Way. The image has strong atmosphere and visual appeal, but its local tonal separation does not yet make this rich scene feel equally refined.",
-          "ja": "この写真の長所は、ひまわり畑、山のシルエット、天の川、複数の流星の軌跡を一つの夜景としてまとめ、地上のスケール感と空の雄大さを両立させていることです。左側の山と右寄りの天の川が釣り合い、明るい斜めの軌跡がリズムと動きを生んで、被写体の魅力が明確に伝わります。空を大きく取った構図は適切ですが、軌跡が広く散らばっているため、視線が複数の明点の間を行き来します。控えめな光は夜の雰囲気を保ち、地平線の淡い明かりが山の形を浮かび上がらせています。黄緑色の花畑と寒色の空の対比も魅力的です。一方、ひまわりは全体に暗く、花と葉が重なって見え、画面下部の大きくぼけた花も視覚的な重さを加えているため、花畑が脇役として十分に生きていません。最も改善したいのは前景の明暗の整理です。中景の花を穏やかに明るくし、下部の暗部にも階調を残すことで、花畑から山、天の川へと視線を導けます。現場の空気感と視覚的な訴求力は強いものの、豊かな要素を洗練された一枚にまとめるには、部分ごとの階調の分離に改善の余地があります。"
-        },
-        "provider": "codex-cli",
-        "model": "default",
-        "promptHash": "0a2a6427cbb75e79d42ae101e5fddce4be281c29380fa91236d4e505aad07bb7",
-        "imageHash": "3bb2e17dc2dff688aa82bc0783095501aedd6d59806909a84ce4895e149919b1",
-        "evaluatedAt": "2026-11-15T18:34:33.957Z",
-        "version": 2
-      },
-      "image": {
-        "src": "/assets/photos/26-8_japan_kagoshima/00014.jpg",
-        "width": 1920,
-        "height": 1253,
-        "alt": "流星とひまわり畑"
-      }
-    },
-    {
       "id": "26-8_japan_kagoshima-cf6543ea22ec",
       "title": "鹿児島市の全景",
       "description": "城山公園展望台",
@@ -421,6 +381,46 @@
         "width": 1920,
         "height": 924,
         "alt": "鹿児島市の全景"
+      }
+    },
+    {
+      "id": "26-8_japan_kagoshima-4a970170421a",
+      "title": "流星とひまわり畑",
+      "description": "ペルセウス座流星群",
+      "takenAt": "26.8.12",
+      "tags": [
+        "japan",
+        "flower",
+        "astrophotography",
+        "mountain",
+        "astronomy"
+      ],
+      "location": {
+        "label": "鹿児島 指宿市 西大山駅南のひまわり畑群",
+        "latitude": 31.1826128,
+        "longitude": 130.5838904,
+        "country": "japan"
+      },
+      "sourceHash": "4a970170421abc876a25879bf426fc82a7e2dc45be00c5c2a3fc26b43be17a6c",
+      "aiReview": {
+        "score": 88,
+        "comments": {
+          "zh-CN": "低地平线给星空留出了充足空间，左下方的锥形山峰与右上方斜向延伸的银河形成漂亮的平衡。散布在天空中的流星轨迹长短、明暗各异，其中靠近画面中央的长流星尤其醒目，让静谧的风景有了瞬间的动势。银河暗红色的星云、山体的冷蓝和向日葵的暗金色搭配得很自然，远处地平线的微光也拉开了空间层次。最值得改进的是前景的光线。向日葵是这张照片区别于常见星野作品的关键，但花盘和叶片大多陷在暗部，近处几朵较大的花又比较模糊，削弱了花海与流星雨相遇的感染力。若能在保留夜色的前提下，适度提亮中景花朵并增强局部明暗层次，画面的独特性会更加突出。",
+          "en": "The low horizon gives the sky ample room, and the conical peak at lower left beautifully balances the diagonal sweep of the Milky Way toward the upper right. The meteor trails vary in length and brightness, with the long streak near the center lending a sudden sense of motion to an otherwise still landscape. The muted reds of the nebulae, cool blue of the mountain and deep gold of the sunflowers sit naturally together. A faint glow along the distant horizon adds depth. The foreground lighting is the main area for improvement. The sunflowers are what set this photograph apart from more familiar nightscapes, yet most of the flower heads and leaves sink into shadow, and several large blooms close to the camera are quite soft. That weakens the impact of seeing a meteor shower over a field of sunflowers. Gently lifting the midground blooms and bringing out more tonal separation there, while preserving the darkness of the night, would make the photograph’s most distinctive feature stand out.",
+          "ja": "地平線を低く置いて星空にたっぷりと余白を与え、左下の円錐形の山と右上へ斜めに伸びる天の川が美しく釣り合っています。空に散らばる流星の軌跡には長さや明るさに変化があり、とりわけ画面中央近くの長い一筋が、静かな風景に一瞬の動きを与えています。星雲の落ち着いた赤、山の冷たい青、ひまわりの深い黄金色が自然に調和し、遠くの地平線に沿う淡い光も奥行きを生んでいます。最も改善したいのは前景の光です。この写真をほかの星景写真と一線を画すものにしているのはひまわりですが、花も葉も大半が暗部に沈み、手前の大きな花も数輪がかなりぼけています。そのため、ひまわり畑の上に流星が降り注ぐ光景の魅力がやや弱まっています。夜の暗さを保ちながら、中景の花を少し明るくして細かな明暗の差を引き出すと、この写真ならではの魅力がさらに際立つでしょう。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "17662d5c4b6ddf16936d53ebe10e19bad8e340a12d756f0928b2539252b4f9f2",
+        "evaluatedAt": "2026-12-31T10:06:16.209Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-8_japan_kagoshima/00017.jpg",
+        "width": 1920,
+        "height": 1253,
+        "alt": "流星とひまわり畑"
       }
     }
   ]

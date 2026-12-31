@@ -171,6 +171,11 @@
       "id": "26-12_japan_sapporo",
       "title": "26.12_japan_sapporo",
       "config": "/data/galleries/26-12_japan_sapporo.json"
+    },
+    {
+      "id": "26-12_japan_hokkaido",
+      "title": "26.12_japan_hokkaido",
+      "config": "/data/galleries/26-12_japan_hokkaido.json"
     }
   ]
 }

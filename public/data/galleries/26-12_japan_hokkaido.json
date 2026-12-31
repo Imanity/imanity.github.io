@@ -1,0 +1,453 @@
+{
+  "version": 1,
+  "id": "26-12_japan_hokkaido",
+  "title": "26.12_japan_hokkaido",
+  "photos": [
+    {
+      "id": "26-12_japan_hokkaido-4133b802ec60",
+      "title": "冬の天の川@ハルニレの木",
+      "description": "ハルニレの木@豊頃",
+      "takenAt": "26.12.30",
+      "tags": [
+        "japan",
+        "panorama",
+        "astrophotography"
+      ],
+      "location": {
+        "label": "北海道 丰顷町 ハルニレの木",
+        "latitude": 42.8025171,
+        "longitude": 143.5246611,
+        "country": "japan"
+      },
+      "sourceHash": "4133b802ec6011fdda1b06b2e751a1dc9b7fe4464d974588fadf9a19f8ef104f",
+      "aiReview": {
+        "score": 82,
+        "comments": {
+          "zh-CN": "极低的地平线把绝大部分画面留给星空，横跨天际的暗红色星云与下方辽阔的雪原形成了很有感染力的尺度对比。地平线中央的孤树虽小，却是很重要的视觉支点，右下角的雪路也为画面增加了纵深。雪地的冷灰色、远处城镇的暖光和星云的暗红色彼此呼应，色彩克制，传达出冬夜的寂静与辽远。最值得改进的是天空的明暗层次。右侧地平线上的光晕向上扩散，占据了相当大的面积，星云本身却偏暗，第一眼反而容易被地面的亮光吸引。建议适度压低右侧光晕，针对性地加强星云与周围暗部的局部反差，同时保留夜空自然的暗调。这样能让星空更明确地成为画面的主角。",
+          "en": "The very low horizon gives most of the frame to the sky, and the arc of deep red nebulosity above the broad snowfield creates a compelling sense of scale. The tiny lone tree at the center of the horizon is an important visual anchor, while the snowy track at lower right adds depth. The cool gray snow, warm town lights and muted reds in the sky form a restrained palette that conveys the stillness and vastness of a winter night. The biggest opportunity for improvement is the tonal balance of the sky. The glow on the right spreads a long way above the horizon, while the nebulae are faint enough that the lights on the ground tend to catch the eye first. Slightly taming that glow and selectively increasing local contrast between the nebulae and the surrounding darkness would give the starry sky a clearer lead while preserving the natural darkness of the night.",
+          "ja": "地平線を思い切って低く置き、画面の大半を星空に割いた構図が印象的です。空を横切る暗赤色の星雲の弧と、その下に広がる雪原の対比から、雄大なスケールが伝わってきます。地平線の中央に立つ小さな一本の木が視線のよりどころになり、右下の雪道も画面に奥行きを与えています。雪の冷たいグレー、遠くの街明かりの暖色、星雲のほのかな赤が調和し、抑えた色彩が冬の夜の静けさと広がりをよく表しています。最も改善したいのは、空の明暗のバランスです。右側の地平線から光がかなり上まで広がり、星雲が淡いこともあって、第一印象では地上の明かりに目を引かれます。右側の光のにじみを少し抑え、星雲と周囲の暗部とのコントラストを局所的に高めると、夜空の自然な暗さを保ちながら、主役の星空をより鮮明に印象づけられるでしょう。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "f8f8aeb6fce81ee7daae92e723b87126ac750d2f8f9662c71c65996c467dc781",
+        "evaluatedAt": "2026-12-31T09:38:05.576Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-12_japan_hokkaido/00001.jpg",
+        "width": 1920,
+        "height": 1245,
+        "alt": "冬の天の川@ハルニレの木"
+      }
+    },
+    {
+      "id": "26-12_japan_hokkaido-b9ad8f661404",
+      "title": "朝霧の中のタンチョウ",
+      "description": "@音羽橋",
+      "takenAt": "26.12.29",
+      "tags": [
+        "japan",
+        "birds",
+        "dawn-glow"
+      ],
+      "location": {
+        "label": "北海道 鹤居村 音羽橋",
+        "latitude": 43.1877767,
+        "longitude": 144.3340874,
+        "country": "japan"
+      },
+      "sourceHash": "b9ad8f661404e99e52d3d024300759c160fbb0eb3920eeb41e2bf9b2e573284f",
+      "aiReview": {
+        "score": 92,
+        "comments": {
+          "zh-CN": "这张照片最出色的地方，是让两只鹤在如此辽阔的冬景中依然成为视线的归宿。河道与雪岸交错延伸，右侧覆满雾凇的树林沿对角线向左下方收拢，将目光引向画面中下部那片明亮的水雾。两只鹤的剪影彼此分离，姿态略有不同，身后若隐若现的鹤群又增添了一层空间纵深。透过水雾的淡杏色暖光与雪地、树影中的蓝紫色形成细腻的冷暖关系，色彩克制，既能感到空气的严寒，也能感到光的温度。主体在画面中占比很小，却恰好传达出自然环境的广袤与生命的安静。最值得改进的是前景的取舍。底部偏亮的大片水面和左下角突出的深色枯草稍微分散了对双鹤的注意力。可以尝试从底部裁去约一成，保留一条暖色水面作为呼应，让画面的视觉重心更凝聚。整体是一幅氛围深厚、值得反复观看的冬日风景作品。",
+          "en": "The photograph’s greatest achievement is making two cranes the resting point for the eye in such an expansive winter landscape. The river and snowbanks weave across the frame, while the frost-covered woodland on the right slopes diagonally down to the left, guiding the eye toward the luminous mist in the lower middle of the image. The two cranes are clearly separated in silhouette, with subtly different postures, and the barely visible flock behind them adds another layer of depth. Pale apricot light filtering through the mist plays beautifully against the blue-violet tones of the snow and shaded trees. The restrained palette conveys both the bitter cold of the air and the warmth of the light. The birds’ small scale gives the landscape its vastness and the scene its sense of quiet life. The foreground is the one area I would reconsider. The broad, bright stretch of water at the bottom and the prominent dark reeds in the lower left draw some attention away from the pair. I would try cropping roughly 10% from the bottom, retaining a narrow band of warm water to echo the light around the cranes and bring the composition into tighter focus. This is a deeply atmospheric winter landscape that rewards repeated viewing.",
+          "ja": "この写真のいちばんの魅力は、これほど広大な冬景色の中で、最後に視線が二羽の鶴に落ち着くことです。川の流れと雪の積もった岸が幾重にも交差し、右手の霧氷に覆われた林が左下へと斜めに下がって、画面中央やや下の明るい川霧へと目を導きます。二羽のシルエットは重ならず、それぞれの立ち姿にわずかな違いがあり、背後にかすかに浮かぶ鶴の群れがさらに奥行きを生んでいます。霧を透かす淡い杏色の光と、雪面や木陰の青紫との取り合わせが繊細です。色彩が抑えられているからこそ、空気の厳しい冷たさと光のぬくもりが同時に伝わります。鶴が画面の中で小さく写っていることも、自然の広がりと、そこに息づく命の静けさを感じさせます。最も見直したいのは前景の取り方です。下部に広がる明るい水面と左下に突き出た黒い枯れ草に、二羽から少し視線がそれます。下端を一割ほど切り、鶴の周囲の光と呼応する暖色の水面を細く残すと、構図がさらに引き締まるでしょう。深い情感があり、繰り返し眺めたくなる冬の風景写真です。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "30a371d4436cc158f371a43fb6772c270a2efc03bfcbdd3b0decb5397c003810",
+        "evaluatedAt": "2026-12-31T09:38:29.762Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-12_japan_hokkaido/00002.jpg",
+        "width": 1920,
+        "height": 1200,
+        "alt": "朝霧の中のタンチョウ"
+      }
+    },
+    {
+      "id": "26-12_japan_hokkaido-5de6bc113dc0",
+      "title": "タンチョウ",
+      "description": "タンチョウ@鶴見台",
+      "takenAt": "26.12.29",
+      "tags": [
+        "japan",
+        "birds"
+      ],
+      "location": {
+        "label": "北海道 鹤居村 鶴見台",
+        "latitude": 43.1781584,
+        "longitude": 144.3196034,
+        "country": "japan"
+      },
+      "sourceHash": "5de6bc113dc048d7cf74fe0a7a1a558b9fbd9cb61a45a3d4df28b21637f6f20d",
+      "aiReview": {
+        "score": 82,
+        "comments": {
+          "zh-CN": "左侧丹顶鹤舒展的双翼是画面最有感染力的部分，扇形展开的飞羽与黑色羽缘形成漂亮的节奏。右侧另一只鹤抬脚走来，隔着一片雪地与左侧呼应，让画面有了互动感。柔和的逆光透过翼尖，勾出淡淡的暖色，与蓝灰色的雪地形成细腻的冷暖对比，整体安静而不失动感。最值得改进的是左侧两只鹤的重叠。前景的翅膀遮住了后方鹤的大半个身体，露出的头颈和双腿在视觉上有些脱节，削弱了两只鹤相对而舞的表现力。如果能捕捉到它们稍稍错开、又仍保持展翅姿态的瞬间，画面会更有张力。",
+          "en": "The outstretched wings of the red-crowned crane on the left give the photograph much of its impact. The fanned flight feathers and black trailing edges create a beautiful rhythm. Across a stretch of snow, a third crane steps toward the pair, giving the scene a sense of interaction. Soft backlight shines through the wingtips, adding a hint of warmth against the blue-gray snow. The scene feels quiet yet full of movement. The main weakness is the overlap between the two cranes on the left. The foreground wing hides most of the rear bird’s body, leaving its head and neck looking disconnected from its legs. That makes it harder to appreciate the interplay of the two birds’ poses. Catching them slightly farther apart while the wings were still spread would give the dance more visual force.",
+          "ja": "画面左でタンチョウが大きく広げた翼が、何よりも目を引きます。扇状に開いた風切羽と翼の後縁の黒が、美しいリズムを生んでいます。雪原を隔てた右の一羽が左の二羽に向かって一歩踏み出し、三羽の間にやり取りが感じられます。柔らかな逆光が翼の先を透かし、ほのかな暖色が青みを帯びたグレーの雪と繊細な対比をなしています。静けさの中に動きが感じられる一枚です。最も惜しいのは、左の二羽の重なりです。手前の翼が奥の一羽の胴体をほとんど隠しているため、頭から首にかけての部分と両脚が離れて見え、向かい合って舞う二羽の動きがやや伝わりにくくなっています。翼を広げたまま二羽の位置がもう少しずれる瞬間を捉えられれば、舞の迫力がさらに増したでしょう。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "a93b4dd9f7f3900a183c3a0de67714c00adfaa0aca52294d296852e7f0e14b07",
+        "evaluatedAt": "2026-12-31T09:38:48.408Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-12_japan_hokkaido/00003.jpg",
+        "width": 1920,
+        "height": 1200,
+        "alt": "タンチョウ"
+      }
+    },
+    {
+      "id": "26-12_japan_hokkaido-4c5fc00b6a6a",
+      "title": "タンチョウ",
+      "description": "タンチョウ@鶴見台",
+      "takenAt": "26.12.29",
+      "tags": [
+        "japan",
+        "birds"
+      ],
+      "location": {
+        "label": "北海道 鹤居村 鶴見台",
+        "latitude": 43.1781584,
+        "longitude": 144.3196034,
+        "country": "japan"
+      },
+      "sourceHash": "4c5fc00b6a6a94f489486fa81a522ef5c2ea3ed4f78e885d64019a9b4259bbb6",
+      "aiReview": {
+        "score": 82,
+        "comments": {
+          "zh-CN": "最精彩的是两只丹顶鹤落地时的动作呼应。前方成鹤的双翼舒展，飞羽像扇骨一样清晰分开，后方幼鹤双脚尚未触雪，形成了很有节奏的先后关系。左侧留白顺应了它们的运动方向，虚化的树林也衬出了白色的翼尖。侧逆光赋予羽毛轻盈的透光感，蓝灰色的雪地与黑白羽色协调，冬日的清冷气息很自然。不过，成鹤的头颈和胸部偏暗，眼神不够突出。最值得改进的是两只鹤的轮廓分离度：成鹤右侧的黑色飞羽与幼鹤的左翼连成一片，幼鹤的喙也几乎碰到前方的翅膀。若能从连拍中选出两者稍微错开、喙前露出一线雪地的瞬间，双鹤落地的姿态会更清楚，画面也会更有感染力。",
+          "en": "The strongest element is the interplay between the two red-crowned cranes as they land. The adult’s wings spread wide, individual flight feathers fanning out like the ribs of a folding fan, while the juvenile’s feet are still clear of the snow. That slight difference in timing gives the image a lovely rhythm. The open space on the left leads into their movement, and the blurred woodland sets off the white wingtips. Light from behind and to one side gives the feathers an airy translucence. The blue-gray snow complements the black and white plumage and conveys the winter chill naturally. The adult’s head, neck and breast are a little dark, leaving the eye hard to read. The biggest improvement would come from separating the birds’ silhouettes. The adult’s black flight feathers on the right merge with the juvenile’s left wing, and the juvenile’s bill nearly touches the wing ahead. A frame from the sequence with the birds slightly farther apart and a sliver of snow visible in front of the bill would make both landing gestures clearer and the image more compelling.",
+          "ja": "いちばんの見どころは、着地する二羽のタンチョウの動きが呼応しているところです。手前の成鳥は両翼を大きく広げ、風切羽が扇の骨のように一本ずつ開いています。後ろの幼鳥はまだ両足が雪面から浮いていて、このわずかな時間差が画面に心地よいリズムを生んでいます。左側の余白は二羽の進む方向にゆとりを与え、ぼけた林が白い翼の先を引き立てています。斜め後ろからの光に羽が透けて軽やかに見え、青みがかったグレーの雪と白黒の羽色が調和し、冬の冷気が自然に伝わってきます。ただ、成鳥の頭から首、胸にかけてはやや暗く、目の表情が読み取りにくいです。最も改善したいのは、二羽の輪郭の重なりです。画面右に広がる成鳥の黒い風切羽が幼鳥の左側の翼と一続きに見え、幼鳥のくちばしも手前の翼に触れそうです。連写の中に、二羽の間隔がもう少し開き、くちばしの先に雪面がわずかにのぞく一枚があれば、それぞれの着地の姿勢がより明瞭になり、さらに印象深い写真になるでしょう。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "ee893bc6ff966c919f069a8a6677c6aee7a56c4f5481f0d0964470c2a1910145",
+        "evaluatedAt": "2026-12-31T09:39:10.185Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-12_japan_hokkaido/00004.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "タンチョウ"
+      }
+    },
+    {
+      "id": "26-12_japan_hokkaido-2068c9735274",
+      "title": "タンチョウ",
+      "description": "タンチョウ@鶴見台",
+      "takenAt": "26.12.29",
+      "tags": [
+        "japan",
+        "birds"
+      ],
+      "location": {
+        "label": "北海道 鹤居村 鶴見台",
+        "latitude": 43.1781584,
+        "longitude": 144.3196034,
+        "country": "japan"
+      },
+      "sourceHash": "2068c97352746c95fac9131d9d2ddb4fa4e6e6f4c97c99c327a96cd9a09870be",
+      "aiReview": {
+        "score": 79,
+        "comments": {
+          "zh-CN": "两只丹顶鹤落在画面偏左下方，一只挺颈远望，一只低头侧身，姿态的高低变化让静止的画面有了节奏。右侧的大片留白顺着鹤喙的朝向展开，很好地传达了雪原的开阔与寂静。柔和的侧光勾勒出白羽的层次，雪面的细碎质感也保留得不错。冷灰蓝的环境色与黑白羽毛十分协调，两抹暗红色的鹤顶成为克制而醒目的点缀。最值得改进的是画面上方的背景。虚化后的深色树干和零散的建筑轮廓仍然比较抢眼，分散了对双鹤的注意力。建议裁去上方约六分之一，保留右侧的呼吸空间，让雪原的简洁感更突出。整体气氛优雅宁静，但两只鹤之间缺少更鲜明的互动，感染力主要来自环境与姿态的组合。",
+          "en": "The two red-crowned cranes sit low and left in the frame, one standing tall and looking into the distance, the other turned sideways with its head lowered. The difference in their postures gives the still scene a pleasing rhythm. The generous space to the right follows the direction of their bills and conveys the expanse and silence of the snowfield. Soft side light brings out layers in the white plumage while preserving fine texture in the snow. The cool blue-gray surroundings harmonize with the black and white feathers, and the two dark red crowns make subtle but distinct accents. The upper background is the main area for improvement. Even out of focus, the dark tree trunks and scattered outlines of buildings draw attention away from the cranes. Cropping roughly a sixth off the top while keeping the space on the right would emphasize the simplicity of the snowfield. The overall mood is graceful and quiet, though with little visible interaction between the birds, the photograph draws most of its emotional impact from the interplay of posture and setting.",
+          "ja": "画面のやや左下に二羽のタンチョウを配し、一羽は首を伸ばして遠くを見つめ、もう一羽は横を向いて頭を下げています。この姿勢の高低差が、静かな画面に心地よいリズムを生んでいます。くちばしの向く右側に大きく余白を取ったことで、雪原の広がりと静けさがよく伝わります。柔らかな斜光が白い羽毛の重なりを浮かび上がらせ、雪面の細かな質感もよく残っています。青みを帯びたグレーの風景に白黒の羽がなじみ、頭頂部の落ち着いた赤が控えめながらも目を引きます。最も改善したいのは画面上部の背景です。ぼけていても暗い木の幹や点在する建物の輪郭が目立ち、二羽から視線がそれます。右側の余白は生かしつつ、上部を画面の高さの6分の1ほど切り詰めると、雪原の簡潔な美しさがより際立つでしょう。全体に優雅で穏やかな雰囲気が漂いますが、二羽の間に目立ったやりとりはなく、見る人の心を引くのは主にその立ち姿と風景の取り合わせです。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "490bba84eebc6af153243a297945c70caa3cea212aa56eaa20c4cab078515867",
+        "evaluatedAt": "2026-12-31T09:39:31.239Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-12_japan_hokkaido/00005.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "タンチョウ"
+      }
+    },
+    {
+      "id": "26-12_japan_hokkaido-677b222a811e",
+      "title": "アカゲラ",
+      "description": "アカゲラ@豊頃駅",
+      "takenAt": "26.12.31",
+      "tags": [
+        "japan",
+        "birds"
+      ],
+      "location": {
+        "label": "北海道 丰顷町 豊頃駅",
+        "latitude": 42.8174165,
+        "longitude": 143.5388124,
+        "country": "japan"
+      },
+      "sourceHash": "677b222a811e5a29eea7b276256964038b4e6a7a46191fbf9530ca051b8fc78f",
+      "aiReview": {
+        "score": 73,
+        "comments": {
+          "zh-CN": "啄木鸟略偏左的位置与向右上方延伸的树干形成了稳定的构图，鸟喙前方留有适当的空间，浅色天空也让头部轮廓格外清楚。黑白相间的羽纹与后脑、尾下的两抹红色相互呼应，是画面最吸引人的地方。柔和的散射光保留了胸前蓬松的羽毛质感，但光线较平，眼部略显松软，缺少一点神采。整体冷色调传达出冬日的安静，姿态也很自然，不过瞬间本身的戏剧性有限。最值得改进的是前景的处理：左侧零散的虚枝和右下方粗大的虚化树枝占据了不少画面，尤其后者与栖枝近乎平行，削弱了主线条的力度。拍摄时若能稍微移动机位，避开这些遮挡，主体会更加突出。",
+          "en": "The woodpecker sits slightly left of centre, balanced by the trunk rising to the upper right. There’s enough room in front of the bill, and the pale sky gives the head a clean outline. The black-and-white wing markings and the two accents of red on the nape and beneath the tail are the strongest visual draw. Soft, diffuse light preserves the fluffy texture of the breast, though the lighting is fairly flat and a little softness around the eye takes some life out of the portrait. The cool palette conveys winter stillness, and the pose feels natural, though the moment itself offers little drama. The main improvement would be to simplify the foreground. Stray blurred twigs on the left and a thick out-of-focus branch across the lower right take up considerable space. The latter runs almost parallel to the perch, weakening the main diagonal. A small shift in viewpoint to clear those distractions would give the bird more prominence.",
+          "ja": "画面の中央よりやや左にいるキツツキと、右上へ伸びる幹が安定した構図をつくっています。くちばしの先にはほどよい余白があり、淡い空を背景に頭部の輪郭がくっきりと浮かびます。白黒の鮮やかな翼の模様に、後頭部と尾の下の赤が呼応しているところが、いちばんの見どころです。柔らかな拡散光が胸のふわりとした羽毛の質感をよく伝えていますが、光にやや抑揚がなく、目元の描写も少し甘いため、表情の生き生きとした感じが弱まっています。寒色寄りの色調には冬の静けさが漂い、姿も自然ですが、瞬間としてのドラマ性は控えめです。最も改善したいのは前景の整理です。左端に散らばるぼけた小枝と右下を横切る太い前ぼけの枝が画面を大きく占め、特に後者は鳥のとまる幹とほぼ平行に走るため、構図の軸となる斜線の力を弱めています。撮影位置を少しずらしてこれらの枝を避けられれば、鳥の存在感がさらに増すでしょう。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "70dc39437bbe242e6f53e8394f9ae14725c0b20483031f785e66ed524e188aa6",
+        "evaluatedAt": "2026-12-31T09:39:52.474Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-12_japan_hokkaido/00006.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "アカゲラ"
+      }
+    },
+    {
+      "id": "26-12_japan_hokkaido-d1fabc2a5cee",
+      "title": "シジュウカラ",
+      "description": "シジュウカラ@帯廣神社",
+      "takenAt": "26.12.31",
+      "tags": [
+        "japan",
+        "birds"
+      ],
+      "location": {
+        "label": "北海道 带广市 帯廣神社",
+        "latitude": 42.9314791,
+        "longitude": 143.2092977,
+        "country": "japan"
+      },
+      "sourceHash": "d1fabc2a5cee577cf7637809dfe510a00581b8d15cca2390c66583b4eadffdbf",
+      "aiReview": {
+        "score": 78,
+        "comments": {
+          "zh-CN": "小鸟略偏左，低头望向右下方，视线前方的留白让姿态显得自然。翅膀上细密的羽纹清晰可辨，橄榄黄的背羽、蓝灰色的飞羽与深绿色针叶形成协调而克制的色彩关系。柔和的光线保留了白色脸颊和胸羽的层次，但黑色头部与暗背景的分离度稍弱，眼神也不够突出。画面有一种安静、亲近的观察感，不过瞬间本身比较平常。最值得改进的是前景遮挡：下方密集的针叶掩住了腹部、双脚和大半截尾羽，削弱了鸟的完整轮廓。拍摄时若能稍微改变机位，透过枝叶间隙露出更多身体，同时保留少量针叶作为前景，画面会更有凝聚力。",
+          "en": "The bird sits slightly left of center, and the open space ahead of its downward glance gives the pose a natural ease. Fine feather patterns are clearly resolved across the wing, while the olive-yellow back and blue-gray flight feathers form a restrained, harmonious palette with the deep green needles. Soft light preserves subtle detail in the white cheek and breast, though the black head blends a little into the dark background and the eye lacks prominence. The photograph has a quiet intimacy, but the moment itself is fairly ordinary. The most worthwhile improvement would be to reduce foreground obstruction. Dense needles across the lower frame conceal the belly, feet and much of the tail, weakening the bird’s silhouette. A slight shift in viewpoint to reveal more of the body through a gap in the branches, while retaining a few foreground needles, would give the composition a stronger focus.",
+          "ja": "鳥を中央よりやや左に置き、右下に向けた視線の先に余白を取ったことで、自然なくつろぎが感じられます。翼の細かな羽模様までよく描写され、背のオリーブがかった黄色と風切羽の青みのある灰色が、深緑の針葉と落ち着いた調和を見せています。柔らかな光が白い頬や胸の羽毛の階調を丁寧に残していますが、黒い頭部は暗い背景にやや溶け込み、目の印象も少し弱めです。間近でそっと見守るような親密さがある一方、捉えた瞬間そのものは比較的平凡です。最も改善したいのは、前景の葉の重なりです。画面下部に密集した針葉が腹部や足、尾羽の大半を隠し、鳥のシルエットを曖昧にしています。撮影位置を少しずらし、手前の葉を適度に残しながら枝の隙間からもう少し体が見えるようにすると、より鳥に視線が集まる構図になるでしょう。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "7a69cbda930940ddcaef3976e8a8ac4131006e90e710ff6d9465980358415554",
+        "evaluatedAt": "2026-12-31T09:40:12.463Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-12_japan_hokkaido/00007.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "シジュウカラ"
+      }
+    },
+    {
+      "id": "26-12_japan_hokkaido-40066b8a488d",
+      "title": "シジュウカラ",
+      "description": "シジュウカラ@円山公園",
+      "takenAt": "26.12.26",
+      "tags": [
+        "japan",
+        "birds"
+      ],
+      "location": {
+        "label": "北海道 札幌市 円山公園",
+        "latitude": 43.0548566,
+        "longitude": 141.3139844,
+        "country": "japan"
+      },
+      "sourceHash": "40066b8a488dc168ec071e0e22622e7d96c83b5dd3b3d3bbbb753f89e74403a1",
+      "aiReview": {
+        "score": 72,
+        "comments": {
+          "zh-CN": "小鸟位于画面右下方，朝左的视线有充足的延伸空间，斜向的栖枝也与尾羽的走势形成呼应。蓬松的胸羽、抓紧树枝的脚爪和眼中微弱的高光，让这只小鸟显得生动而安静。深褐色背景、灰白羽毛与背部的橄榄绿搭配含蓄，枝头的红芽为冬日画面添了一点暖意。光线柔和，但整体偏暗，黑色头羽中的眼睛不够醒目。最值得改进的是拍摄角度。鸟头上方伸出的枝条和横在胸前的细枝削弱了主体轮廓，背景中央的亮带也有些抢眼。若能稍微移动机位，让鸟头落在更均匀的背景上，并避开胸前的枝条，画面的感染力会明显提升。",
+          "en": "The bird sits low on the right, with ample room to look left, and the diagonal perch echoes the sweep of its tail. The fluffed breast feathers, feet curled around the branch and faint catchlight give the bird a quiet sense of life. Deep browns, grey-white plumage and an olive-green back form a restrained palette, with the red buds adding a touch of warmth to the winter scene. The light is soft, though the exposure is a little dark overall, and the eye is hard to distinguish against the black cap. The most worthwhile improvement would be a change of viewpoint. Twigs appear to sprout from the bird’s head, another crosses its breast, and the bright central strip of background competes for attention. Shifting slightly to place the head against a more even background and clear the twig from the breast would give the portrait considerably more impact.",
+          "ja": "画面の右下に鳥を置き、左を向く視線の先に十分な余白を取っています。斜めに伸びる止まり枝も尾羽の流れと呼応しています。ふっくらとした胸の羽毛、枝をしっかりつかむ足、瞳にかすかに宿る光から、静かな中にも生き生きとした気配が伝わります。深い茶色の背景に灰白色の羽毛と背中のオリーブグリーンがなじみ、枝先の赤い芽が冬景色にほのかな暖かみを添えています。光は柔らかいものの、全体にやや暗く、黒い頭羽に瞳が埋もれ気味です。最も改善の余地があるのは撮影位置です。頭から生えているように見える小枝や胸に重なる枝が鳥の輪郭を乱し、背景中央の明るい帯にも目を引かれます。少し位置を変え、頭の背景がより均一になり、胸に枝が重ならない角度を選べれば、鳥の存在感がぐっと増すでしょう。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "4a2e01de76a3f5de6a149785fa3157f79ab57ea9d8a1d32848b8225d22d38a60",
+        "evaluatedAt": "2026-12-31T09:40:31.616Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-12_japan_hokkaido/00008.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "シジュウカラ"
+      }
+    },
+    {
+      "id": "26-12_japan_hokkaido-c1b7007ccba3",
+      "title": "朝霧と樹氷",
+      "description": "@音羽橋",
+      "takenAt": "26.12.29",
+      "tags": [
+        "japan",
+        "dawn-glow"
+      ],
+      "location": {
+        "label": "北海道 鹤居村 音羽橋",
+        "latitude": 43.1877767,
+        "longitude": 144.3340874,
+        "country": "japan"
+      },
+      "sourceHash": "c1b7007ccba3dc94dfcec163b23b8eef668a16f22484fe20b5104b2789bded0b",
+      "aiReview": {
+        "score": 88,
+        "comments": {
+          "zh-CN": "河道从右下方蜿蜒至左侧雾气深处，雪岸的曲线与右侧覆满白霜的树林形成很好的呼应，视线自然地从近景进入山谷。最动人的是光线与色彩的关系：天空的杏粉色落在水面上，与雪地的冷蓝、树林的灰紫形成细腻的冷暖对照，升腾的河雾又柔化了远近层次。画面传达出严寒中难得的温柔与静谧。最值得改进的是右侧树林的影调。它占据了相当大的面积，中下部却略显沉闷，细密的霜枝与暗色树干有些混在一起。若能局部稍微提亮霜枝，保留树干的深色，让树冠之间多一些明暗层次，画面的视觉重量会更均衡，雾气的轻盈感也会更加突出。",
+          "en": "The river winds from the lower right into the mist on the left, with the curve of the snowy bank playing beautifully against the frost-covered woodland on the right. The eye travels naturally from the foreground into the valley. The most affecting quality is the interplay of light and colour. The apricot pink of the sky is reflected in the water, setting up a delicate contrast with the cool blue snow and violet-grey trees. Rising mist softens the transitions between planes. There’s a remarkable tenderness and stillness to this bitterly cold scene. The main opportunity for improvement lies in the tones of the woodland on the right. It occupies a substantial part of the frame, yet its middle and lower reaches feel a little heavy, with fine frosted branches merging into dark trunks. Selectively lifting the frost while keeping the trunks dark would give the tree crowns more tonal separation, balance the composition and make the mist feel even lighter.",
+          "ja": "右下から左奥の霧の中へと蛇行する川。その雪岸の曲線が、右手の霜をまとった樹林とうまく呼応し、手前から谷の奥へと自然に視線を導いています。とりわけ心を引かれるのは、光と色の重なりです。空の淡い杏色がかったピンクが水面に映り、雪の冷たい青や木々の紫がかったグレーと繊細な対比を生んでいます。川面から立ちのぼる霧が遠近の境目をやわらげ、厳しい寒さの中に、どこか優しさと静けさが感じられます。最も改善の余地があるのは、右側の樹林の階調です。画面のかなりの面積を占める一方で、中央から下にかけてやや重く、霜のついた細い枝が暗い幹に埋もれ気味です。幹の暗さは残しながら、霜の部分だけをわずかに明るくして樹冠ごとの明暗の差を引き出すと、画面の左右の重みがより釣り合い、霧の軽やかさも一層際立つでしょう。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "76ae89b614ef18a38a781921514c8473106ebc02d0905cb4d23dd127161f587a",
+        "evaluatedAt": "2026-12-31T09:40:52.109Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-12_japan_hokkaido/00009.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "朝霧と樹氷"
+      }
+    },
+    {
+      "id": "26-12_japan_hokkaido-1b0e00c5534f",
+      "title": "幣舞橋の冬",
+      "description": "冬の彫像@幣舞橋",
+      "takenAt": "26.12.30",
+      "tags": [
+        "japan",
+        "sunset"
+      ],
+      "location": {
+        "label": "北海道 釧路市 幣舞橋",
+        "latitude": 42.9819053,
+        "longitude": 144.3866158,
+        "country": "japan"
+      },
+      "sourceHash": "1b0e00c5534f4d5c64e30bdd4f392d2817582f2163670582b613391801e6c4df",
+      "aiReview": {
+        "score": 86,
+        "comments": {
+          "zh-CN": "最出彩的是太阳与雕像的精准重合。明亮的日轮恰好衬在躯干后方，举起的双臂则伸入较暗的天空，姿态清晰而富有张力。逆光沿着手臂勾出细亮的金边，深蓝灰色的天空与橙金色的光晕形成克制而动人的冷暖对比。右侧双头路灯与底部栏杆交代了环境，也让雕像的柔美曲线与建筑的硬朗线条形成呼应。画面有一种安静、略带神话色彩的感染力。最值得改进的是构图的视觉权重：路灯几乎贯穿整个画面，顶部造型又相当醒目，使视线容易离开雕像，左上方的大面积留白也因此显得稍空。拍摄时若能在保留日轮与雕像重合关系的前提下，尝试让路灯更靠近右边缘，主体会更加凝聚。",
+          "en": "The strongest feature is the precise alignment of the sun and the statue. The bright solar disc sits directly behind the torso, while the raised arms extend into darker sky, giving the pose clarity and tension. Backlighting traces a fine golden rim along the arms, and the deep blue-gray sky makes a restrained, moving contrast with the amber glow. The twin lanterns on the right and the railing below establish the setting, their rigid architectural lines playing against the figure’s graceful curves. The image has a quiet, almost mythic quality. The main area for improvement is the distribution of visual weight. The lamppost spans almost the entire frame, and its ornate top draws the eye away from the statue, leaving the broad expanse of sky at upper left feeling a little empty. If the alignment of the sun and statue could be preserved, a viewpoint placing the lamppost closer to the right edge would give the subject greater visual focus.",
+          "ja": "最も印象的なのは、太陽と彫像がぴたりと重なる位置取りです。明るい太陽が胴体の背後に収まり、掲げた両腕は暗い空を背景に浮かび上がるため、ポーズが明瞭で緊張感もあります。逆光が腕の輪郭を細く金色に縁取り、深いブルーグレーの空と橙色を帯びた光のにじみが、控えめながら心に残る寒暖の対比を生んでいます。右の二灯式の街灯と下部の欄干は場所の雰囲気を伝え、その硬質な線が彫像のしなやかな曲線を引き立てています。静かで、どこか神話を思わせる一枚です。最も改善の余地があるのは、構図の中の視覚的な重みの配分です。街灯が画面のほぼ全高を占め、上部の装飾にも目を引かれるため、彫像から視線がそれやすく、左上の広い余白もやや間延びして感じられます。太陽と彫像の重なりを保ちながら、街灯をもう少し右端に寄せられる撮影位置を探ると、主題がさらに際立つでしょう。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "906aa5d39007b653cea795ecefd07d45e42588b7e1197d4f4c61a24930714d02",
+        "evaluatedAt": "2026-12-31T09:41:12.940Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-12_japan_hokkaido/00010.jpg",
+        "width": 1536,
+        "height": 1920,
+        "alt": "幣舞橋の冬"
+      }
+    },
+    {
+      "id": "26-12_japan_hokkaido-b7283d6aa091",
+      "title": "釧路の夕日",
+      "description": "@幣舞橋",
+      "takenAt": "26.12.30",
+      "tags": [
+        "japan",
+        "sunset"
+      ],
+      "location": {
+        "label": "北海道 釧路市 幣舞橋",
+        "latitude": 42.9812303,
+        "longitude": 144.3853283,
+        "country": "japan"
+      },
+      "sourceHash": "b7283d6aa09175826fefb74ec7cc55811d6817fd588be4cb6e3386f74d986304",
+      "aiReview": {
+        "score": 87,
+        "comments": {
+          "zh-CN": "横幅构图很好地利用了河道的纵深，两岸向远处收拢，左侧低悬的太阳与右侧体量较大的建筑形成了漂亮的视觉平衡。最精彩的是光线，阳光擦过建筑立面，点亮一排窗户，又在微微起伏的水面上留下断续的金色倒影。橙暖的夕照与蓝灰色的天空、积雪和深蓝的河水相互映衬，冬日港口的清冷与短暂的暖意都很鲜明。岸边细小的人影也让建筑有了尺度感。最值得改进的是下方的取景，画面底部中央有一大片接近黑色、纹理很少的水面，略显沉重。建议从底部裁去约8%，保留右侧建筑倒影的主体，让视线更集中在两岸的光影呼应上。整体是一张光线时机出色、气氛沉静而有感染力的城市风景照。",
+          "en": "The wide composition makes excellent use of the river’s depth. The banks converge in the distance, and the low sun on the left beautifully balances the mass of the building on the right. The light is the strongest element. It skims the facade, lights up a row of windows and leaves broken gold reflections on the gently rippling water. The warm orange glow plays against the blue-grey sky, snow and deep blue river, conveying both the chill of a winter harbour and a fleeting warmth. Tiny figures along the bank give the building a sense of scale. The framing at the bottom offers the most room for improvement. A broad expanse of nearly black water with little texture weighs down the lower centre. I’d crop about 8% from the bottom, keeping most of the building’s reflection on the right and drawing more attention to the way the light connects the two banks. The beautifully timed light gives this cityscape a quiet emotional pull.",
+          "ja": "横長の構図が川の奥行きをよく生かしています。両岸が遠くに向かって狭まり、左に低く浮かぶ太陽と右の大きな建物が絶妙なバランスを保っています。とりわけ見事なのは光です。斜めから差す日差しが建物の壁面をかすめ、横一列に並ぶ窓を照らし、さざ波の立つ水面に途切れ途切れの金色の光を落としています。暖かなオレンジ色の光が青灰色の空や雪、深い青の川に映え、冬の港の冷たさと、つかの間のぬくもりがともに伝わってきます。岸辺の小さな人影からは建物の大きさも実感できます。最も改善の余地があるのは画面下部の切り取り方です。中央下に黒に近い、表情の乏しい水面が広がり、やや重く感じられます。下端を画面の高さの8％ほど切り詰めると、右の建物の映り込みをほぼ残しながら、両岸の光の呼応に視線を集められそうです。光のタイミングを見事に捉えた、静かに心を引きつける都市風景です。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "5f6f506248738d6cb9f00383d09c1b170fd2d32a5916d23cb8124d6c954eb656",
+        "evaluatedAt": "2026-12-31T09:41:34.060Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-12_japan_hokkaido/00011.jpg",
+        "width": 1920,
+        "height": 944,
+        "alt": "釧路の夕日"
+      }
+    },
+    {
+      "id": "26-12_japan_hokkaido-c5e580cae76b",
+      "title": "釧路の光の軌跡",
+      "description": "車のライトの光跡@釧路",
+      "takenAt": "26.12.30",
+      "tags": [
+        "japan",
+        "night"
+      ],
+      "location": {
+        "label": "北海道 釧路市 花時計",
+        "latitude": 42.9796487,
+        "longitude": 144.386251,
+        "country": "japan"
+      },
+      "sourceHash": "c5e580cae76b2e26990d575097b9db73102b19f2b302562f1e2ff4afdadd751f",
+      "aiReview": {
+        "score": 82,
+        "comments": {
+          "zh-CN": "俯拍视角很好地展现了环岛与桥梁的空间关系。红白车轨绕过雪地中央的树，再沿桥面伸向城市深处，形成流畅而有纵深感的构图。静止的树与奔流的灯光构成鲜明对照，是画面最有感染力的地方。深蓝夜空、冷色积雪与橙黄街灯的搭配很有冬夜气息，水面倒影也丰富了中景。不过，左侧体量庞大的楼房和刺眼的白色广告牌分散了注意力，右侧密集的白色车轨也有些过曝，损失了线条层次。最值得改进的是高光控制，适当缩短曝光时间，或用较暗的一帧补回高光细节，让车轨保留更多彼此分离的线条，同时减弱广告牌的视觉干扰。整体是一张动感出色、冬夜氛围鲜明的城市夜景。",
+          "en": "The elevated viewpoint shows how the roundabout connects to the bridge. Red and white light trails sweep around the tree on the snow-covered island and continue across the bridge into the city, giving the composition a graceful flow and considerable depth. The contrast between the still tree and the rushing lights is the most compelling part of the photograph. The deep blue sky, cool snow and amber streetlights evoke a winter night, while reflections on the water enrich the middle distance. The bulky building and glaring white billboard on the left compete for attention, and the dense white trails on the right are somewhat overexposed, losing definition. The most worthwhile improvement would be to control the highlights. A slightly shorter exposure or a darker frame blended into the brightest areas could preserve more individual strands of light and make the billboard less distracting. Overall, this is a dynamic cityscape with a distinctive winter atmosphere.",
+          "ja": "高い位置からの撮影で、ロータリーと橋の位置関係がよく伝わります。赤と白の光跡が雪に覆われた中央島の木を回り込み、橋を渡って街の奥へと続くことで、構図に滑らかな流れと奥行きが生まれています。静かに立つ木と勢いよく流れる光の対比が、この写真のいちばんの魅力です。深い青の夜空と青みを帯びた雪に、暖かなオレンジ色の街灯が映え、冬の夜の空気が伝わってきます。水面の反射も中景に表情を添えています。一方、左側の大きなビルと白くまぶしい看板に目を奪われやすく、右側に集中する白い光跡もやや露出過多で、一本一本の線がつぶれています。最も改善したいのはハイライトの処理です。露光時間を少し短くするか、明るい部分に露出を抑えた別カットを合成すると、光跡の細かな線を残しながら看板の存在感も抑えられます。躍動感と冬の夜ならではの情緒が際立つ都市夜景です。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "10e43ffce6f576a15ac5b17f7795ab180c5361dedd2944de3eedc6ff05b8e0c5",
+        "evaluatedAt": "2026-12-31T09:41:57.400Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-12_japan_hokkaido/00012.jpg",
+        "width": 1920,
+        "height": 1189,
+        "alt": "釧路の光の軌跡"
+      }
+    }
+  ]
+}

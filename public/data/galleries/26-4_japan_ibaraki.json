@@ -119,43 +119,6 @@
       }
     },
     {
-      "id": "26-4_japan_ibaraki-95b5675550c7",
-      "title": "ネモフィラ畑",
-      "description": "国営ひたち海浜公園",
-      "takenAt": "26.4.21",
-      "tags": [
-        "japan",
-        "flower"
-      ],
-      "location": {
-        "label": "茨城县 常陆那珂市 国営ひたち海浜公園",
-        "latitude": 36.4037637,
-        "longitude": 140.6008172,
-        "country": "japan"
-      },
-      "sourceHash": "95b5675550c7e9b22fd33693bcf69e462cf816c3a9639806ef3aec1bbb0259b1",
-      "aiReview": {
-        "score": 83,
-        "comments": {
-          "zh-CN": "低机位让前景的花瓣清晰可辨，花朵沿着缓坡逐渐汇成一片蓝色，画面因此有了纵深。右侧松树舒展的枝冠牢牢抓住视线，左侧开阔的天空为它留出了呼吸空间。阴天的柔光保留了花瓣的层次，花海与天空的冷蓝彼此呼应，深绿的松树则让画面有了重心，营造出静谧而开阔的氛围。最值得改进的是松树下部的暗部层次：树干和内侧枝条几乎融成一团，削弱了主体的形态。局部略提阴影，就能让枝干更清楚，同时保留松树的沉稳感。",
-          "en": "The low viewpoint makes individual foreground petals easy to pick out, then gives the frame depth as the flowers merge into a sweep of blue up the gentle slope. The pine’s spreading canopy holds the eye on the right, with open sky on the left giving it room to breathe. Soft overcast light preserves the gradation in the petals. The cool blues of the field and sky echo each other, while the deep green pine gives the image weight and helps create a quiet, expansive mood. The most worthwhile improvement is in the shadows beneath the canopy. The trunk and inner branches nearly merge into one dark mass, weakening the shape of the main subject. A slight local lift would make the branching structure clearer while preserving the pine’s visual weight.",
-          "ja": "低い視点から撮ることで、手前の花びら一枚一枚が見え、緩やかな斜面の奥に向かって花が青い広がりへと溶け合うにつれ、画面に奥行きが生まれています。右側に大きく枝を広げた松が視線を引きつけ、左側の開けた空が構図に余白を与えています。曇り空の柔らかな光は花びらの微妙な色の濃淡を残しています。花畑と空の涼しげな青が響き合い、松の深緑が画面を引き締め、静けさと広がりを感じさせます。最も改善の余地があるのは、松の枝葉の下の暗部です。幹と内側の枝が一つの黒いかたまりに見えかけていて、主役である松の形が伝わりにくくなっています。その部分の影をわずかに持ち上げると、松の存在感を保ちながら、枝ぶりがよりはっきり見えるでしょう。"
-        },
-        "provider": "codex-cli",
-        "model": "default",
-        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
-        "imageHash": "0a313964274dee5f7f1695d897b23701a68f1b1a602d1a9d45cbe6dbdf6ce82f",
-        "evaluatedAt": "2026-12-07T16:19:39.422Z",
-        "version": 2
-      },
-      "image": {
-        "src": "/assets/photos/26-4_japan_ibaraki/00004.jpg",
-        "width": 1920,
-        "height": 1283,
-        "alt": "ネモフィラ畑"
-      }
-    },
-    {
       "id": "26-4_japan_ibaraki-1e34365a3cf8",
       "title": "ネモフィラ畑",
       "description": "国営ひたち海浜公園",
@@ -227,6 +190,43 @@
         "width": 1920,
         "height": 1280,
         "alt": "ネモフィラ"
+      }
+    },
+    {
+      "id": "26-4_japan_ibaraki-73542ee67b1d",
+      "title": "ネモフィラ畑",
+      "description": "国営ひたち海浜公園",
+      "takenAt": "26.4.21",
+      "tags": [
+        "japan",
+        "flower"
+      ],
+      "location": {
+        "label": "茨城县 常陆那珂市 国営ひたち海浜公園",
+        "latitude": 36.4037637,
+        "longitude": 140.6008172,
+        "country": "japan"
+      },
+      "sourceHash": "73542ee67b1d896b12ac85ea673a18d6a298ad281bb3ca9917b8791d258f28a6",
+      "aiReview": {
+        "score": 82,
+        "comments": {
+          "zh-CN": "低机位让前景的蓝色花朵铺满画面，花朵由近及远逐渐缩小，顺着起伏的山坡延伸，空间纵深感很强。右侧横向舒展的松树与左上方的天空留白形成了漂亮的不对称平衡，树冠的轮廓也给连绵的花海提供了明确的视觉支点。阴天的柔光保留了花瓣的细节，浅蓝的天空与浓郁的花色相互呼应，营造出安静而略带梦幻的氛围。不过，整体蓝调偏重，松树下半部的暗部尤其沉，树干与枝叶几乎融成一片，使画面右侧略显压抑。最值得改进的是局部提亮松树的阴影，适度恢复枝干和松针的层次，同时保留其深色轮廓。这样既能维持花海与松树之间鲜明的明暗对比，也能让主体更有立体感。",
+          "en": "The low viewpoint fills the foreground with blue flowers that gradually diminish in size as they recede over the rolling hillside, creating a strong sense of depth. The spreading pine on the right balances beautifully against the open sky in the upper left, and its distinctive silhouette gives the uninterrupted field of flowers a clear visual anchor. Soft overcast light preserves detail in the petals, while the pale blue sky echoes the richer blues of the flowers, creating a quiet, almost dreamlike atmosphere. The blue cast is a little heavy, however, and the shadows in the lower half of the pine are particularly dense. The trunk and foliage nearly merge, making the right side feel slightly oppressive. The most worthwhile improvement would be to lift the shadows selectively in the pine, recovering some separation between branches and needles while retaining its dark outline. This would give the tree more dimension without sacrificing the striking tonal contrast between the pine and the flowers.",
+          "ja": "低い撮影位置から手前いっぱいに青い花を捉え、起伏のある丘の奥へ向かうにつれて花が小さくなっていくことで、豊かな奥行きが生まれています。右側に大きく枝を広げる松と左上の空の余白が美しい非対称のバランスを作り、特徴的な樹冠の輪郭が、一面の花畑の中で視線を引き留めています。曇天の柔らかな光が花びらの細部を描き出し、淡い空の青と花の濃い青が響き合って、静かでどこか幻想的な雰囲気を醸し出しています。ただ、全体に青みがやや強く、特に松の下半分は影が深く沈んでいます。幹と枝葉がほとんど一体になり、画面右側に少し圧迫感があります。最も改善したいのは、松の暗部を部分的に持ち上げ、濃いシルエットを保ちながら枝や松葉の重なりをもう少し見せることです。花畑と松の鮮やかな明暗の対比を生かしたまま、主役の松に立体感が加わるでしょう。"
+        },
+        "provider": "codex-cli",
+        "model": "default",
+        "promptHash": "f62ff93391c01629db4791c2e36899e1ae2d15a2dff2124fccd035f0d308744d",
+        "imageHash": "eda42c7a88c1d3f275f2334bb06ee9fb9be299b7abbac297256add310e608b24",
+        "evaluatedAt": "2026-12-31T10:00:30.785Z",
+        "version": 2
+      },
+      "image": {
+        "src": "/assets/photos/26-4_japan_ibaraki/00007.jpg",
+        "width": 1920,
+        "height": 1200,
+        "alt": "ネモフィラ畑"
       }
     }
   ]
