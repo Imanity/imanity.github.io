@@ -4,6 +4,7 @@ import { About } from '../pages/About'
 import { HomePage } from '../pages/Home'
 import { NotFound } from '../pages/NotFound'
 import { PhotoDetailPage } from '../pages/PhotoDetailPage'
+import { PhotoFootprintPage } from '../pages/PhotoFootprintPage'
 import { Photos } from '../pages/Photos'
 import { ProjectDetailPage } from '../pages/ProjectDetailPage'
 import { Projects } from '../pages/Projects'
@@ -34,6 +35,15 @@ export const photoDetailRoute: AppRoute = {
   path: '/photos/:photoId',
   id: 'photoDetail',
   component: PhotoDetailPage,
+  navPath: '/photos',
+}
+
+export const photoFootprintPath = '/photos/footprint'
+
+export const photoFootprintRoute: AppRoute = {
+  path: photoFootprintPath,
+  id: 'photoFootprint',
+  component: PhotoFootprintPage,
   navPath: '/photos',
 }
 
@@ -72,6 +82,10 @@ export function resolveRoute(path: string) {
 
   if (route) {
     return route
+  }
+
+  if (path === photoFootprintPath) {
+    return photoFootprintRoute
   }
 
   if (getPhotoIdFromPath(path)) {

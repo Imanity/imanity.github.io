@@ -5,6 +5,8 @@ import {
   PhotoTagFilter,
   usePhotoSearch,
 } from '@imanity/tabi-gallery'
+import { Footprints } from 'lucide-react'
+import { photoFootprintPath } from '../app/routes'
 import { PageHeader } from '../components/ui/PageHeader'
 import { useGallery } from '../gallery/GalleryProvider'
 import { getGalleryStats } from '../gallery/galleryStats'
@@ -137,6 +139,12 @@ function PhotoBrowser() {
 
           <aside className="photo-sidebar" aria-label={t.photos.filtersLabel}>
             <PhotoMapFilter
+              actions={
+                <a className="footprint-link" href={photoFootprintPath}>
+                  <Footprints aria-hidden="true" size={14} strokeWidth={1.9} />
+                  {t.routes.photoFootprint.label}
+                </a>
+              }
               locale={locale}
               onClear={clearMapSelection}
               onSelectPhotos={selectMapPhotos}

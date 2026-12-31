@@ -16,6 +16,7 @@ const zhCN = {
     about: { label: '简介', title: '个人简介' },
     notFound: { label: '404', title: '未找到' },
     photoDetail: { label: '照片详情', title: '照片详情' },
+    photoFootprint: { label: '足迹', title: '足迹' },
     projectDetail: { label: '项目详情', title: '项目详情' },
   },
   theme: {
@@ -147,6 +148,7 @@ const ja: Messages = {
     about: { label: '紹介', title: 'プロフィール' },
     notFound: { label: '404', title: 'ページが見つかりません' },
     photoDetail: { label: '写真の詳細', title: '写真の詳細' },
+    photoFootprint: { label: '足あと', title: '足あと' },
     projectDetail: { label: 'プロジェクトの詳細', title: 'プロジェクトの詳細' },
   },
   theme: {
@@ -276,6 +278,7 @@ const en: Messages = {
     about: { label: 'About', title: 'About' },
     notFound: { label: '404', title: 'Not found' },
     photoDetail: { label: 'Photo', title: 'Photo' },
+    photoFootprint: { label: 'Footprint', title: 'Footprint' },
     projectDetail: { label: 'Project', title: 'Project' },
   },
   theme: {

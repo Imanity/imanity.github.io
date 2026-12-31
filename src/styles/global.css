@@ -21,6 +21,11 @@
   --warning: #cf9419;
   --header-bg: rgb(247 246 242 / 74%);
   --map-tile-filter: none;
+  --footprint-tile-filter: grayscale(1) contrast(0.62) brightness(1.24);
+  --heat-1: #e8895c;
+  --heat-2: #d24d28;
+  --heat-3: #a53015;
+  --heat-4: #6f1a09;
   --shadow-sm: 0 1px 2px rgb(20 21 24 / 5%), 0 1px 1px rgb(20 21 24 / 3%);
   --shadow-md: 0 1px 2px rgb(20 21 24 / 4%), 0 10px 28px -8px rgb(20 21 24 / 14%);
   --shadow-lg: 0 2px 6px rgb(20 21 24 / 5%), 0 28px 60px -16px rgb(20 21 24 / 24%);
@@ -72,6 +77,11 @@
     --warning: #e8b13f;
     --header-bg: rgb(12 13 15 / 72%);
     --map-tile-filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.85) saturate(0.5);
+    --footprint-tile-filter: invert(1) grayscale(1) brightness(0.78) contrast(0.9);
+    --heat-1: #8f3418;
+    --heat-2: #e0552c;
+    --heat-3: #ffa477;
+    --heat-4: #ffe9d6;
     --shadow-sm: 0 1px 2px rgb(0 0 0 / 30%);
     --shadow-md: 0 1px 2px rgb(0 0 0 / 30%), 0 12px 30px -10px rgb(0 0 0 / 60%);
     --shadow-lg: 0 2px 6px rgb(0 0 0 / 30%), 0 30px 70px -18px rgb(0 0 0 / 75%);
@@ -99,6 +109,11 @@
   --warning: #e8b13f;
   --header-bg: rgb(12 13 15 / 72%);
   --map-tile-filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.85) saturate(0.5);
+  --footprint-tile-filter: invert(1) grayscale(1) brightness(0.78) contrast(0.9);
+  --heat-1: #8f3418;
+  --heat-2: #e0552c;
+  --heat-3: #ffa477;
+  --heat-4: #ffe9d6;
   --shadow-sm: 0 1px 2px rgb(0 0 0 / 30%);
   --shadow-md: 0 1px 2px rgb(0 0 0 / 30%), 0 12px 30px -10px rgb(0 0 0 / 60%);
   --shadow-lg: 0 2px 6px rgb(0 0 0 / 30%), 0 30px 70px -18px rgb(0 0 0 / 75%);
@@ -1854,7 +1869,8 @@ a.card:hover .card-corner {
    ========================================================================== */
 
 .photo-browser,
-.photo-detail-page {
+.photo-detail-page,
+.footprint-page {
   --tg-text: var(--text);
   --tg-heading: var(--text);
   --tg-muted: var(--muted);
@@ -2235,6 +2251,71 @@ a.card:hover .card-corner {
 .tg-map-notice {
   color: var(--muted);
   background: color-mix(in srgb, var(--surface) 92%, transparent);
+}
+
+/* ==========================================================================
+   Photo footprint
+   ========================================================================== */
+
+.footprint-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 28px;
+  margin-block: -5px;
+  padding: 0 11px 0 9px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--text-2);
+  background: var(--surface-2);
+  font-size: 0.78rem;
+  font-weight: 560;
+  transition:
+    color 200ms ease,
+    border-color 200ms ease;
+}
+
+.footprint-link svg {
+  color: var(--accent);
+}
+
+.footprint-link:hover {
+  border-color: var(--line-strong);
+  color: var(--text);
+}
+
+/* The map takes the full window width and the height left below the header. */
+.site-main:has(> .footprint-page) {
+  width: calc(100% - var(--gutter) * 2);
+  padding: 18px 0 var(--gutter);
+}
+
+.footprint-page {
+  --tg-heat-1: var(--heat-1);
+  --tg-heat-2: var(--heat-2);
+  --tg-heat-3: var(--heat-3);
+  --tg-heat-4: var(--heat-4);
+}
+
+.footprint-page .tg-footprint {
+  height: calc(100dvh - var(--header-h) - 18px - var(--gutter));
+  min-height: 480px;
+}
+
+.footprint-page .tg-footprint-heading {
+  align-items: center;
+}
+
+.footprint-page .tg-footprint-heading h1 {
+  margin: 0;
+  color: var(--text);
+  font-size: 1.3rem;
+  font-weight: 680;
+  letter-spacing: -0.02em;
+}
+
+.footprint-page .tg-leaflet-map-canvas .leaflet-tile-pane {
+  filter: var(--footprint-tile-filter);
 }
 
 /* ==========================================================================
